@@ -113,10 +113,11 @@ On an RTX 5080 Laptop GPU, each command of step 3 takes 1 to 7 minutes for CIFAR
 about 5 minutes for each class order with 10 tasks, and step 4 about 45 minutes. Feature selection takes about 10 minutes for CIFAR-100
 and several hours for ImageNet-1k.
 
-The class-incremental results on CIFAR-100, the simulations, and Tables IV and V for CIFAR-100 were recomputed with
-this code. They agree with the paper, up to 0.01 in the last digit of a few cells. The files `imagenet*.csv`, Table IV for
-CIFAR-10 and ImageNet, and the full comparison behind Table S2 were computed with earlier versions of the same scripts and converted
-to the present format. Training on a GPU is not exactly repeatable: a new run of the adapters gave 90.81% instead of 90.78%.
+The class-incremental results on CIFAR-100 and ImageNet-1k, the simulations, Table IV for CIFAR-10 and CIFAR-100, Table IV
+for PPCA on ImageNet-1k, and Table V were recomputed with this code. They agree with the paper, up to 0.01 in the last digit of
+a few cells. The other methods of Table IV on ImageNet-1k (`results/selection/imagenet.csv`) and the full comparison behind
+Table S2, with 10 repetitions, were computed with earlier versions of the same scripts and converted to the present format.
+Training on a GPU is not exactly repeatable: a new run of the adapters gave 90.81% instead of 90.78%.
 
 ## Files
 
