@@ -1,0 +1,3001 @@
+repetition,first task,features,classifier,constant,average,final,chosen by
+0,2,"ViT-B/16, adapted",PPCA r=20,0.0,95.8095,94.21,(i) (v)
+0,2,"ViT-B/16, adapted",PPCA r=20,0.03,96.0003,94.46,
+0,2,"ViT-B/16, adapted",PPCA r=20,0.1,96.4027,94.98,
+0,2,"ViT-B/16, adapted",PPCA r=20,0.3,96.9007,95.57,
+0,2,"ViT-B/16, adapted",PPCA r=20,1.0,97.455,96.3,(iv)
+0,2,"ViT-B/16, adapted",PPCA r=20,3.0,97.6182,96.47,
+0,2,"ViT-B/16, adapted",PPCA r=20,10.0,97.772,96.66,
+0,2,"ViT-B/16, adapted",PPCA r=20,30.0,97.6928,96.46,
+0,2,"ViT-B/16, adapted",PPCA r=20,100.0,97.465,96.05,(ii) (iii)
+0,2,"ViT-B/16, adapted",PPCA r=100,0.0,95.9877,94.33,(i) (v)
+0,2,"ViT-B/16, adapted",PPCA r=100,0.03,96.3132,94.77,
+0,2,"ViT-B/16, adapted",PPCA r=100,0.1,96.723,95.29,
+0,2,"ViT-B/16, adapted",PPCA r=100,0.3,97.2883,96.05,
+0,2,"ViT-B/16, adapted",PPCA r=100,1.0,97.5592,96.45,(iv)
+0,2,"ViT-B/16, adapted",PPCA r=100,3.0,97.753,96.64,
+0,2,"ViT-B/16, adapted",PPCA r=100,10.0,97.7993,96.73,
+0,2,"ViT-B/16, adapted",PPCA r=100,30.0,97.6617,96.45,
+0,2,"ViT-B/16, adapted",PPCA r=100,100.0,97.4357,96.02,(ii) (iii)
+0,2,"ViT-B/16, adapted",full covariance,0.03,97.0863,95.69,(i) (v)
+0,2,"ViT-B/16, adapted",full covariance,0.1,97.2192,95.95,
+0,2,"ViT-B/16, adapted",full covariance,0.3,97.3702,96.18,
+0,2,"ViT-B/16, adapted",full covariance,1.0,97.5425,96.45,
+0,2,"ViT-B/16, adapted",full covariance,3.0,97.6917,96.6,(iv)
+0,2,"ViT-B/16, adapted",full covariance,10.0,97.8082,96.72,
+0,2,"ViT-B/16, adapted",full covariance,30.0,97.6488,96.44,
+0,2,"ViT-B/16, adapted",full covariance,100.0,97.4357,96.02,(ii) (iii)
+0,2,"ViT-B/16, adapted",FeCAM,0.1,95.7863,93.49,(i) (v)
+0,2,"ViT-B/16, adapted",FeCAM,0.3,96.1028,93.96,
+0,2,"ViT-B/16, adapted",FeCAM,1.0,96.4613,94.54,
+0,2,"ViT-B/16, adapted",FeCAM,3.0,97.0965,95.47,(iv)
+0,2,"ViT-B/16, adapted",FeCAM,10.0,97.414,95.92,
+0,2,"ViT-B/16, adapted",FeCAM,30.0,97.4722,95.99,
+0,2,"ViT-B/16, adapted",FeCAM,100.0,97.3057,95.77,(ii) (iii)
+0,2,"ViT-B/16, adapted",shared covariance,0.001,97.9807,96.92,(i) (v)
+0,2,"ViT-B/16, adapted",shared covariance,0.003,97.9812,96.91,
+0,2,"ViT-B/16, adapted",shared covariance,0.01,97.9987,96.91,
+0,2,"ViT-B/16, adapted",shared covariance,0.03,98.0245,96.91,
+0,2,"ViT-B/16, adapted",shared covariance,0.1,98.109,96.97,(iv)
+0,2,"ViT-B/16, adapted",shared covariance,0.3,98.1402,97.08,
+0,2,"ViT-B/16, adapted",shared covariance,1.0,98.0765,97.02,
+0,2,"ViT-B/16, adapted",shared covariance,3.0,97.9063,96.79,(ii) (iii)
+0,2,"ViT-B/16, adapted",ridge,1e-05,97.991,97.08,
+0,2,"ViT-B/16, adapted",ridge,3e-05,97.991,97.08,
+0,2,"ViT-B/16, adapted",ridge,0.0001,97.991,97.08,(i) (v)
+0,2,"ViT-B/16, adapted",ridge,0.0003,97.9923,97.07,
+0,2,"ViT-B/16, adapted",ridge,0.001,97.9903,97.06,
+0,2,"ViT-B/16, adapted",ridge,0.003,97.9848,97.07,(iv)
+0,2,"ViT-B/16, adapted",ridge,0.01,98.0155,97.09,
+0,2,"ViT-B/16, adapted",ridge,0.03,98.0735,97.13,
+0,2,"ViT-B/16, adapted",ridge,0.1,98.0838,97.09,(ii) (iii)
+0,2,ViT-B/16,PPCA r=20,0.0,94.2238,92.04,
+0,2,ViT-B/16,PPCA r=20,0.03,94.4737,92.31,
+0,2,ViT-B/16,PPCA r=20,0.1,94.9582,92.87,
+0,2,ViT-B/16,PPCA r=20,0.3,95.7293,93.83,
+0,2,ViT-B/16,PPCA r=20,1.0,96.527,94.76,(i) (v)
+0,2,ViT-B/16,PPCA r=20,3.0,96.791,95.08,
+0,2,ViT-B/16,PPCA r=20,10.0,96.8293,95.08,(iv)
+0,2,ViT-B/16,PPCA r=20,30.0,96.7488,94.94,
+0,2,ViT-B/16,PPCA r=20,100.0,96.2887,94.21,(ii) (iii)
+0,2,ViT-B/16,PPCA r=100,0.0,94.5412,92.31,(i) (v)
+0,2,ViT-B/16,PPCA r=100,0.03,95.1822,93.09,
+0,2,ViT-B/16,PPCA r=100,0.1,95.7967,93.85,
+0,2,ViT-B/16,PPCA r=100,0.3,96.5705,94.89,
+0,2,ViT-B/16,PPCA r=100,1.0,96.8973,95.22,(iv)
+0,2,ViT-B/16,PPCA r=100,3.0,97.0,95.35,
+0,2,ViT-B/16,PPCA r=100,10.0,96.8853,95.16,
+0,2,ViT-B/16,PPCA r=100,30.0,96.7295,94.96,
+0,2,ViT-B/16,PPCA r=100,100.0,96.2955,94.24,(ii) (iii)
+0,2,ViT-B/16,full covariance,0.03,96.3398,94.37,(i) (v)
+0,2,ViT-B/16,full covariance,0.1,96.5163,94.69,
+0,2,ViT-B/16,full covariance,0.3,96.7252,94.98,
+0,2,ViT-B/16,full covariance,1.0,96.9453,95.26,
+0,2,ViT-B/16,full covariance,3.0,96.9762,95.31,(iv)
+0,2,ViT-B/16,full covariance,10.0,96.9098,95.17,
+0,2,ViT-B/16,full covariance,30.0,96.7137,94.91,
+0,2,ViT-B/16,full covariance,100.0,96.3033,94.25,(ii) (iii)
+0,2,ViT-B/16,FeCAM,0.1,94.1155,91.09,
+0,2,ViT-B/16,FeCAM,0.3,94.6063,91.84,
+0,2,ViT-B/16,FeCAM,1.0,95.3502,92.88,
+0,2,ViT-B/16,FeCAM,3.0,95.9913,93.74,
+0,2,ViT-B/16,FeCAM,10.0,96.3168,94.23,(i) (v)
+0,2,ViT-B/16,FeCAM,30.0,96.4122,94.29,(iv)
+0,2,ViT-B/16,FeCAM,100.0,96.0998,93.92,(ii) (iii)
+0,2,ViT-B/16,shared covariance,0.001,97.3027,96.03,
+0,2,ViT-B/16,shared covariance,0.003,97.3383,96.05,
+0,2,ViT-B/16,shared covariance,0.01,97.4045,96.06,(i) (v)
+0,2,ViT-B/16,shared covariance,0.03,97.4552,96.03,
+0,2,ViT-B/16,shared covariance,0.1,97.4948,96.07,
+0,2,ViT-B/16,shared covariance,0.3,97.5307,96.07,(iv)
+0,2,ViT-B/16,shared covariance,1.0,97.4767,96.0,
+0,2,ViT-B/16,shared covariance,3.0,97.3172,95.79,(ii) (iii)
+0,2,ViT-B/16,ridge,1e-05,97.3292,96.2,
+0,2,ViT-B/16,ridge,3e-05,97.3292,96.2,
+0,2,ViT-B/16,ridge,0.0001,97.3312,96.21,
+0,2,ViT-B/16,ridge,0.0003,97.342,96.21,
+0,2,ViT-B/16,ridge,0.001,97.354,96.22,
+0,2,ViT-B/16,ridge,0.003,97.3733,96.25,
+0,2,ViT-B/16,ridge,0.01,97.4947,96.29,(i) (v)
+0,2,ViT-B/16,ridge,0.03,97.5605,96.29,(iv)
+0,2,ViT-B/16,ridge,0.1,97.5905,96.34,(ii) (iii)
+0,2,DINOv3,PPCA r=20,0.0,97.3027,96.53,
+0,2,DINOv3,PPCA r=20,0.03,97.6455,96.99,
+0,2,DINOv3,PPCA r=20,0.1,98.0978,97.51,(i) (v)
+0,2,DINOv3,PPCA r=20,0.3,98.6237,98.21,
+0,2,DINOv3,PPCA r=20,1.0,99.11,98.8,
+0,2,DINOv3,PPCA r=20,3.0,99.2975,99.0,(iv)
+0,2,DINOv3,PPCA r=20,10.0,99.291,99.03,
+0,2,DINOv3,PPCA r=20,30.0,99.2693,98.98,
+0,2,DINOv3,PPCA r=20,100.0,99.1658,98.75,(ii) (iii)
+0,2,DINOv3,PPCA r=100,0.0,98.5512,98.16,(i) (v)
+0,2,DINOv3,PPCA r=100,0.03,98.6563,98.24,
+0,2,DINOv3,PPCA r=100,0.1,98.924,98.57,
+0,2,DINOv3,PPCA r=100,0.3,99.172,98.86,
+0,2,DINOv3,PPCA r=100,1.0,99.2742,98.95,(iv)
+0,2,DINOv3,PPCA r=100,3.0,99.3335,99.03,
+0,2,DINOv3,PPCA r=100,10.0,99.333,99.04,
+0,2,DINOv3,PPCA r=100,30.0,99.2437,98.96,
+0,2,DINOv3,PPCA r=100,100.0,99.1683,98.75,(ii) (iii)
+0,2,DINOv3,full covariance,0.03,99.0942,98.65,(i) (v)
+0,2,DINOv3,full covariance,0.1,99.1813,98.74,
+0,2,DINOv3,full covariance,0.3,99.1923,98.77,
+0,2,DINOv3,full covariance,1.0,99.2428,98.86,
+0,2,DINOv3,full covariance,3.0,99.327,99.01,(iv)
+0,2,DINOv3,full covariance,10.0,99.3252,99.03,
+0,2,DINOv3,full covariance,30.0,99.2437,98.96,
+0,2,DINOv3,full covariance,100.0,99.1683,98.75,(ii) (iii)
+0,2,DINOv3,FeCAM,0.1,99.2527,98.83,(i) (v)
+0,2,DINOv3,FeCAM,0.3,99.2892,98.85,
+0,2,DINOv3,FeCAM,1.0,99.291,98.88,
+0,2,DINOv3,FeCAM,3.0,99.3275,98.95,(iv)
+0,2,DINOv3,FeCAM,10.0,99.3168,99.03,
+0,2,DINOv3,FeCAM,30.0,99.3438,99.04,
+0,2,DINOv3,FeCAM,100.0,99.1825,98.8,(ii) (iii)
+0,2,DINOv3,shared covariance,0.001,99.3683,99.0,(i) (v)
+0,2,DINOv3,shared covariance,0.003,99.38,99.0,
+0,2,DINOv3,shared covariance,0.01,99.3942,99.0,
+0,2,DINOv3,shared covariance,0.03,99.368,98.99,
+0,2,DINOv3,shared covariance,0.1,99.347,99.01,(iv)
+0,2,DINOv3,shared covariance,0.3,99.3453,99.06,
+0,2,DINOv3,shared covariance,1.0,99.3148,98.97,
+0,2,DINOv3,shared covariance,3.0,99.2392,98.8,(ii) (iii)
+0,2,DINOv3,ridge,1e-05,99.193,99.04,(i) (v)
+0,2,DINOv3,ridge,3e-05,99.213,99.04,
+0,2,DINOv3,ridge,0.0001,99.355,99.05,
+0,2,DINOv3,ridge,0.0003,99.375,99.05,
+0,2,DINOv3,ridge,0.001,99.3875,99.05,(iv)
+0,2,DINOv3,ridge,0.003,99.387,99.06,
+0,2,DINOv3,ridge,0.01,99.3903,99.06,
+0,2,DINOv3,ridge,0.03,99.3817,99.05,
+0,2,DINOv3,ridge,0.1,99.3608,99.05,(ii) (iii)
+0,5,"ViT-B/16, adapted",PPCA r=20,0.0,97.455,97.25,
+0,5,"ViT-B/16, adapted",PPCA r=20,0.03,97.575,97.43,
+0,5,"ViT-B/16, adapted",PPCA r=20,0.1,97.765,97.69,
+0,5,"ViT-B/16, adapted",PPCA r=20,0.3,98.1,98.06,
+0,5,"ViT-B/16, adapted",PPCA r=20,1.0,98.255,98.23,
+0,5,"ViT-B/16, adapted",PPCA r=20,3.0,98.335,98.35,(i) (ii)
+0,5,"ViT-B/16, adapted",PPCA r=20,10.0,98.305,98.33,(iv) (v)
+0,5,"ViT-B/16, adapted",PPCA r=20,30.0,98.33,98.28,
+0,5,"ViT-B/16, adapted",PPCA r=20,100.0,98.125,98.03,(iii)
+0,5,"ViT-B/16, adapted",PPCA r=100,0.0,97.695,97.47,(i)
+0,5,"ViT-B/16, adapted",PPCA r=100,0.03,97.84,97.7,
+0,5,"ViT-B/16, adapted",PPCA r=100,0.1,98.04,97.94,
+0,5,"ViT-B/16, adapted",PPCA r=100,0.3,98.2,98.12,(iv) (v)
+0,5,"ViT-B/16, adapted",PPCA r=100,1.0,98.29,98.28,(ii)
+0,5,"ViT-B/16, adapted",PPCA r=100,3.0,98.37,98.36,
+0,5,"ViT-B/16, adapted",PPCA r=100,10.0,98.285,98.29,(iii)
+0,5,"ViT-B/16, adapted",PPCA r=100,30.0,98.245,98.19,
+0,5,"ViT-B/16, adapted",PPCA r=100,100.0,98.115,98.03,
+0,5,"ViT-B/16, adapted",full covariance,0.03,98.19,98.16,(i)
+0,5,"ViT-B/16, adapted",full covariance,0.1,98.285,98.25,(ii) (v)
+0,5,"ViT-B/16, adapted",full covariance,0.3,98.31,98.26,(iv)
+0,5,"ViT-B/16, adapted",full covariance,1.0,98.355,98.31,(iii)
+0,5,"ViT-B/16, adapted",full covariance,3.0,98.37,98.34,
+0,5,"ViT-B/16, adapted",full covariance,10.0,98.315,98.31,
+0,5,"ViT-B/16, adapted",full covariance,30.0,98.25,98.2,
+0,5,"ViT-B/16, adapted",full covariance,100.0,98.115,98.03,
+0,5,"ViT-B/16, adapted",FeCAM,0.1,97.445,97.21,(i)
+0,5,"ViT-B/16, adapted",FeCAM,0.3,97.61,97.38,
+0,5,"ViT-B/16, adapted",FeCAM,1.0,97.945,97.75,(ii) (iv)
+0,5,"ViT-B/16, adapted",FeCAM,3.0,98.095,97.99,(iii)
+0,5,"ViT-B/16, adapted",FeCAM,10.0,98.18,98.14,(v)
+0,5,"ViT-B/16, adapted",FeCAM,30.0,98.2,98.12,
+0,5,"ViT-B/16, adapted",FeCAM,100.0,98.115,98.01,
+0,5,"ViT-B/16, adapted",shared covariance,0.001,98.275,98.37,(i)
+0,5,"ViT-B/16, adapted",shared covariance,0.003,98.26,98.36,
+0,5,"ViT-B/16, adapted",shared covariance,0.01,98.24,98.34,
+0,5,"ViT-B/16, adapted",shared covariance,0.03,98.26,98.34,(iv)
+0,5,"ViT-B/16, adapted",shared covariance,0.1,98.29,98.32,
+0,5,"ViT-B/16, adapted",shared covariance,0.3,98.32,98.26,
+0,5,"ViT-B/16, adapted",shared covariance,1.0,98.23,98.18,(ii) (iii)
+0,5,"ViT-B/16, adapted",shared covariance,3.0,98.16,98.1,(v)
+0,5,"ViT-B/16, adapted",ridge,1e-05,98.445,98.47,
+0,5,"ViT-B/16, adapted",ridge,3e-05,98.445,98.47,
+0,5,"ViT-B/16, adapted",ridge,0.0001,98.445,98.47,
+0,5,"ViT-B/16, adapted",ridge,0.0003,98.445,98.47,
+0,5,"ViT-B/16, adapted",ridge,0.001,98.44,98.46,(iv)
+0,5,"ViT-B/16, adapted",ridge,0.003,98.43,98.46,
+0,5,"ViT-B/16, adapted",ridge,0.01,98.405,98.43,(i)
+0,5,"ViT-B/16, adapted",ridge,0.03,98.395,98.41,
+0,5,"ViT-B/16, adapted",ridge,0.1,98.415,98.43,(ii) (iii) (v)
+0,5,ViT-B/16,PPCA r=20,0.0,92.3,92.04,
+0,5,ViT-B/16,PPCA r=20,0.03,92.615,92.33,
+0,5,ViT-B/16,PPCA r=20,0.1,93.24,92.94,
+0,5,ViT-B/16,PPCA r=20,0.3,94.065,93.89,
+0,5,ViT-B/16,PPCA r=20,1.0,95.025,94.75,
+0,5,ViT-B/16,PPCA r=20,3.0,95.37,95.1,(i)
+0,5,ViT-B/16,PPCA r=20,10.0,95.435,95.05,(iv) (v)
+0,5,ViT-B/16,PPCA r=20,30.0,95.36,94.92,
+0,5,ViT-B/16,PPCA r=20,100.0,94.715,94.17,(ii) (iii)
+0,5,ViT-B/16,PPCA r=100,0.0,92.455,92.31,
+0,5,ViT-B/16,PPCA r=100,0.03,93.32,93.14,
+0,5,ViT-B/16,PPCA r=100,0.1,94.15,93.94,
+0,5,ViT-B/16,PPCA r=100,0.3,95.075,94.89,
+0,5,ViT-B/16,PPCA r=100,1.0,95.45,95.24,(i) (ii) (v)
+0,5,ViT-B/16,PPCA r=100,3.0,95.615,95.35,
+0,5,ViT-B/16,PPCA r=100,10.0,95.535,95.15,(iv)
+0,5,ViT-B/16,PPCA r=100,30.0,95.345,94.95,
+0,5,ViT-B/16,PPCA r=100,100.0,94.725,94.17,(iii)
+0,5,ViT-B/16,full covariance,0.03,94.58,94.38,
+0,5,ViT-B/16,full covariance,0.1,94.865,94.73,
+0,5,ViT-B/16,full covariance,0.3,95.17,95.0,(v)
+0,5,ViT-B/16,full covariance,1.0,95.51,95.28,
+0,5,ViT-B/16,full covariance,3.0,95.64,95.36,(i) (ii) (iv)
+0,5,ViT-B/16,full covariance,10.0,95.54,95.14,
+0,5,ViT-B/16,full covariance,30.0,95.34,94.94,
+0,5,ViT-B/16,full covariance,100.0,94.725,94.17,(iii)
+0,5,ViT-B/16,FeCAM,0.1,91.775,91.09,
+0,5,ViT-B/16,FeCAM,0.3,92.41,91.84,
+0,5,ViT-B/16,FeCAM,1.0,93.38,92.88,
+0,5,ViT-B/16,FeCAM,3.0,94.15,93.74,
+0,5,ViT-B/16,FeCAM,10.0,94.665,94.23,(iv) (v)
+0,5,ViT-B/16,FeCAM,30.0,94.795,94.29,
+0,5,ViT-B/16,FeCAM,100.0,94.5,93.92,(i) (ii) (iii)
+0,5,ViT-B/16,shared covariance,0.001,96.025,96.03,
+0,5,ViT-B/16,shared covariance,0.003,96.065,96.05,
+0,5,ViT-B/16,shared covariance,0.01,96.12,96.06,
+0,5,ViT-B/16,shared covariance,0.03,96.165,96.03,
+0,5,ViT-B/16,shared covariance,0.1,96.305,96.07,
+0,5,ViT-B/16,shared covariance,0.3,96.385,96.07,(i) (ii) (iv) (v)
+0,5,ViT-B/16,shared covariance,1.0,96.29,96.0,(iii)
+0,5,ViT-B/16,shared covariance,3.0,96.065,95.79,
+0,5,ViT-B/16,ridge,1e-05,96.14,96.2,
+0,5,ViT-B/16,ridge,3e-05,96.14,96.2,
+0,5,ViT-B/16,ridge,0.0001,96.145,96.21,
+0,5,ViT-B/16,ridge,0.0003,96.145,96.21,(iv)
+0,5,ViT-B/16,ridge,0.001,96.16,96.22,
+0,5,ViT-B/16,ridge,0.003,96.215,96.25,
+0,5,ViT-B/16,ridge,0.01,96.265,96.29,
+0,5,ViT-B/16,ridge,0.03,96.345,96.29,
+0,5,ViT-B/16,ridge,0.1,96.44,96.34,(i) (ii) (iii) (v)
+0,5,DINOv3,PPCA r=20,0.0,96.375,96.53,
+0,5,DINOv3,PPCA r=20,0.03,96.79,96.98,
+0,5,DINOv3,PPCA r=20,0.1,97.345,97.49,
+0,5,DINOv3,PPCA r=20,0.3,98.145,98.19,
+0,5,DINOv3,PPCA r=20,1.0,98.84,98.8,(i) (v)
+0,5,DINOv3,PPCA r=20,3.0,99.12,99.0,
+0,5,DINOv3,PPCA r=20,10.0,99.125,99.03,(iv)
+0,5,DINOv3,PPCA r=20,30.0,99.07,98.98,
+0,5,DINOv3,PPCA r=20,100.0,98.91,98.76,(ii) (iii)
+0,5,DINOv3,PPCA r=100,0.0,98.12,98.16,
+0,5,DINOv3,PPCA r=100,0.03,98.26,98.24,(i) (v)
+0,5,DINOv3,PPCA r=100,0.1,98.565,98.57,(ii) (iii) (iv)
+0,5,DINOv3,PPCA r=100,0.3,98.84,98.84,
+0,5,DINOv3,PPCA r=100,1.0,98.955,98.95,
+0,5,DINOv3,PPCA r=100,3.0,99.065,99.03,
+0,5,DINOv3,PPCA r=100,10.0,99.1,99.04,
+0,5,DINOv3,PPCA r=100,30.0,99.015,98.95,
+0,5,DINOv3,PPCA r=100,100.0,98.905,98.75,
+0,5,DINOv3,full covariance,0.03,98.645,98.65,(i)
+0,5,DINOv3,full covariance,0.1,98.77,98.74,
+0,5,DINOv3,full covariance,0.3,98.805,98.77,(v)
+0,5,DINOv3,full covariance,1.0,98.89,98.86,
+0,5,DINOv3,full covariance,3.0,99.055,99.01,(iv)
+0,5,DINOv3,full covariance,10.0,99.095,99.03,
+0,5,DINOv3,full covariance,30.0,99.02,98.96,
+0,5,DINOv3,full covariance,100.0,98.905,98.75,(ii) (iii)
+0,5,DINOv3,FeCAM,0.1,98.855,98.83,(i)
+0,5,DINOv3,FeCAM,0.3,98.905,98.85,
+0,5,DINOv3,FeCAM,1.0,98.94,98.88,(v)
+0,5,DINOv3,FeCAM,3.0,99.005,98.95,(iv)
+0,5,DINOv3,FeCAM,10.0,99.115,99.03,
+0,5,DINOv3,FeCAM,30.0,99.14,99.04,
+0,5,DINOv3,FeCAM,100.0,98.94,98.8,(ii) (iii)
+0,5,DINOv3,shared covariance,0.001,98.97,99.0,(i)
+0,5,DINOv3,shared covariance,0.003,98.97,99.0,
+0,5,DINOv3,shared covariance,0.01,98.98,99.0,
+0,5,DINOv3,shared covariance,0.03,98.975,98.99,
+0,5,DINOv3,shared covariance,0.1,99.035,99.01,(iv)
+0,5,DINOv3,shared covariance,0.3,99.04,99.06,(v)
+0,5,DINOv3,shared covariance,1.0,98.985,98.97,
+0,5,DINOv3,shared covariance,3.0,98.9,98.8,(ii) (iii)
+0,5,DINOv3,ridge,1e-05,98.97,99.04,
+0,5,DINOv3,ridge,3e-05,98.98,99.04,
+0,5,DINOv3,ridge,0.0001,98.985,99.05,
+0,5,DINOv3,ridge,0.0003,98.985,99.05,
+0,5,DINOv3,ridge,0.001,98.985,99.05,
+0,5,DINOv3,ridge,0.003,98.99,99.06,
+0,5,DINOv3,ridge,0.01,98.99,99.06,
+0,5,DINOv3,ridge,0.03,99.015,99.05,
+0,5,DINOv3,ridge,0.1,99.035,99.05,(i) (ii) (iii) (iv) (v)
+1,2,"ViT-B/16, adapted",PPCA r=20,0.0,97.5513,95.59,(i) (v)
+1,2,"ViT-B/16, adapted",PPCA r=20,0.03,97.6602,95.78,
+1,2,"ViT-B/16, adapted",PPCA r=20,0.1,97.9422,96.14,
+1,2,"ViT-B/16, adapted",PPCA r=20,0.3,98.2645,96.61,
+1,2,"ViT-B/16, adapted",PPCA r=20,1.0,98.6207,97.22,(iv)
+1,2,"ViT-B/16, adapted",PPCA r=20,3.0,98.6548,97.37,
+1,2,"ViT-B/16, adapted",PPCA r=20,10.0,98.5675,97.3,
+1,2,"ViT-B/16, adapted",PPCA r=20,30.0,98.5562,97.31,
+1,2,"ViT-B/16, adapted",PPCA r=20,100.0,98.3948,97.07,(ii) (iii)
+1,2,"ViT-B/16, adapted",PPCA r=100,0.0,97.629,95.37,(i) (v)
+1,2,"ViT-B/16, adapted",PPCA r=100,0.03,97.9163,95.89,
+1,2,"ViT-B/16, adapted",PPCA r=100,0.1,98.2453,96.51,
+1,2,"ViT-B/16, adapted",PPCA r=100,0.3,98.4773,96.87,
+1,2,"ViT-B/16, adapted",PPCA r=100,1.0,98.6382,97.22,(iv)
+1,2,"ViT-B/16, adapted",PPCA r=100,3.0,98.6483,97.35,
+1,2,"ViT-B/16, adapted",PPCA r=100,10.0,98.6218,97.33,
+1,2,"ViT-B/16, adapted",PPCA r=100,30.0,98.565,97.3,
+1,2,"ViT-B/16, adapted",PPCA r=100,100.0,98.3702,97.03,(ii) (iii)
+1,2,"ViT-B/16, adapted",full covariance,0.03,98.4188,96.89,(i) (v)
+1,2,"ViT-B/16, adapted",full covariance,0.1,98.526,97.08,
+1,2,"ViT-B/16, adapted",full covariance,0.3,98.6097,97.19,
+1,2,"ViT-B/16, adapted",full covariance,1.0,98.7058,97.35,
+1,2,"ViT-B/16, adapted",full covariance,3.0,98.6657,97.37,(iv)
+1,2,"ViT-B/16, adapted",full covariance,10.0,98.6412,97.36,
+1,2,"ViT-B/16, adapted",full covariance,30.0,98.5565,97.27,
+1,2,"ViT-B/16, adapted",full covariance,100.0,98.3702,97.03,(ii) (iii)
+1,2,"ViT-B/16, adapted",FeCAM,0.1,97.5905,95.59,(i) (v)
+1,2,"ViT-B/16, adapted",FeCAM,0.3,97.7795,95.91,
+1,2,"ViT-B/16, adapted",FeCAM,1.0,98.05,96.4,
+1,2,"ViT-B/16, adapted",FeCAM,3.0,98.2018,96.78,(iv)
+1,2,"ViT-B/16, adapted",FeCAM,10.0,98.4518,97.18,
+1,2,"ViT-B/16, adapted",FeCAM,30.0,98.4288,97.14,
+1,2,"ViT-B/16, adapted",FeCAM,100.0,98.3352,96.98,(ii) (iii)
+1,2,"ViT-B/16, adapted",shared covariance,0.001,98.5973,97.47,
+1,2,"ViT-B/16, adapted",shared covariance,0.003,98.5932,97.47,
+1,2,"ViT-B/16, adapted",shared covariance,0.01,98.5883,97.45,(i) (v)
+1,2,"ViT-B/16, adapted",shared covariance,0.03,98.605,97.4,
+1,2,"ViT-B/16, adapted",shared covariance,0.1,98.6577,97.43,
+1,2,"ViT-B/16, adapted",shared covariance,0.3,98.7108,97.5,(iv)
+1,2,"ViT-B/16, adapted",shared covariance,1.0,98.6903,97.51,
+1,2,"ViT-B/16, adapted",shared covariance,3.0,98.5948,97.32,(ii) (iii)
+1,2,"ViT-B/16, adapted",ridge,1e-05,98.5698,97.57,
+1,2,"ViT-B/16, adapted",ridge,3e-05,98.5698,97.57,
+1,2,"ViT-B/16, adapted",ridge,0.0001,98.5798,97.57,
+1,2,"ViT-B/16, adapted",ridge,0.0003,98.5948,97.57,
+1,2,"ViT-B/16, adapted",ridge,0.001,98.5928,97.56,
+1,2,"ViT-B/16, adapted",ridge,0.003,98.5823,97.57,(i) (v)
+1,2,"ViT-B/16, adapted",ridge,0.01,98.6143,97.58,
+1,2,"ViT-B/16, adapted",ridge,0.03,98.6748,97.62,(iv)
+1,2,"ViT-B/16, adapted",ridge,0.1,98.725,97.65,(ii) (iii)
+1,2,ViT-B/16,PPCA r=20,0.0,95.2178,91.66,
+1,2,ViT-B/16,PPCA r=20,0.03,95.441,92.18,
+1,2,ViT-B/16,PPCA r=20,0.1,95.8582,92.87,
+1,2,ViT-B/16,PPCA r=20,0.3,96.5358,93.8,
+1,2,ViT-B/16,PPCA r=20,1.0,96.9825,94.65,(i) (v)
+1,2,ViT-B/16,PPCA r=20,3.0,97.1655,94.99,
+1,2,ViT-B/16,PPCA r=20,10.0,97.1893,95.03,(iv)
+1,2,ViT-B/16,PPCA r=20,30.0,97.0708,94.95,(ii) (iii)
+1,2,ViT-B/16,PPCA r=20,100.0,96.5657,94.17,
+1,2,ViT-B/16,PPCA r=100,0.0,95.5647,91.99,(i) (v)
+1,2,ViT-B/16,PPCA r=100,0.03,96.05,92.8,
+1,2,ViT-B/16,PPCA r=100,0.1,96.596,93.73,
+1,2,ViT-B/16,PPCA r=100,0.3,97.0287,94.66,
+1,2,ViT-B/16,PPCA r=100,1.0,97.196,94.98,(iv)
+1,2,ViT-B/16,PPCA r=100,3.0,97.2438,95.09,
+1,2,ViT-B/16,PPCA r=100,10.0,97.2387,95.16,
+1,2,ViT-B/16,PPCA r=100,30.0,97.0825,94.9,(ii) (iii)
+1,2,ViT-B/16,PPCA r=100,100.0,96.5305,94.09,
+1,2,ViT-B/16,full covariance,0.03,96.7853,94.36,(i) (v)
+1,2,ViT-B/16,full covariance,0.1,96.882,94.51,
+1,2,ViT-B/16,full covariance,0.3,97.0567,94.75,
+1,2,ViT-B/16,full covariance,1.0,97.1988,94.99,(iv)
+1,2,ViT-B/16,full covariance,3.0,97.2517,95.1,
+1,2,ViT-B/16,full covariance,10.0,97.2665,95.17,
+1,2,ViT-B/16,full covariance,30.0,97.0722,94.89,(ii) (iii)
+1,2,ViT-B/16,full covariance,100.0,96.5285,94.08,
+1,2,ViT-B/16,FeCAM,0.1,95.0265,91.17,
+1,2,ViT-B/16,FeCAM,0.3,95.2585,91.48,
+1,2,ViT-B/16,FeCAM,1.0,95.75,92.55,
+1,2,ViT-B/16,FeCAM,3.0,96.3037,93.66,
+1,2,ViT-B/16,FeCAM,10.0,96.623,94.24,(i)
+1,2,ViT-B/16,FeCAM,30.0,96.7223,94.37,(iv) (v)
+1,2,ViT-B/16,FeCAM,100.0,96.3675,93.9,(ii) (iii)
+1,2,ViT-B/16,shared covariance,0.001,97.2662,95.81,
+1,2,ViT-B/16,shared covariance,0.003,97.3672,95.79,
+1,2,ViT-B/16,shared covariance,0.01,97.4323,95.82,(i) (v)
+1,2,ViT-B/16,shared covariance,0.03,97.5103,95.86,
+1,2,ViT-B/16,shared covariance,0.1,97.5735,95.93,
+1,2,ViT-B/16,shared covariance,0.3,97.6228,96.01,(iv)
+1,2,ViT-B/16,shared covariance,1.0,97.6468,95.83,
+1,2,ViT-B/16,shared covariance,3.0,97.5055,95.64,(ii) (iii)
+1,2,ViT-B/16,ridge,1e-05,97.2062,95.96,
+1,2,ViT-B/16,ridge,3e-05,97.2062,95.96,
+1,2,ViT-B/16,ridge,0.0001,97.2062,95.96,
+1,2,ViT-B/16,ridge,0.0003,97.2462,95.96,
+1,2,ViT-B/16,ridge,0.001,97.2842,95.95,
+1,2,ViT-B/16,ridge,0.003,97.4022,95.94,
+1,2,ViT-B/16,ridge,0.01,97.441,95.93,(i) (v)
+1,2,ViT-B/16,ridge,0.03,97.543,95.94,(iv)
+1,2,ViT-B/16,ridge,0.1,97.6403,96.06,(ii) (iii)
+1,2,DINOv3,PPCA r=20,0.0,97.9982,96.52,(i) (v)
+1,2,DINOv3,PPCA r=20,0.03,98.2317,96.9,
+1,2,DINOv3,PPCA r=20,0.1,98.5243,97.48,
+1,2,DINOv3,PPCA r=20,0.3,98.9488,98.24,
+1,2,DINOv3,PPCA r=20,1.0,99.3555,98.89,(iv)
+1,2,DINOv3,PPCA r=20,3.0,99.4507,99.02,
+1,2,DINOv3,PPCA r=20,10.0,99.4538,99.04,
+1,2,DINOv3,PPCA r=20,30.0,99.3928,99.06,
+1,2,DINOv3,PPCA r=20,100.0,98.9752,98.68,(ii) (iii)
+1,2,DINOv3,PPCA r=100,0.0,99.0125,98.15,(i) (v)
+1,2,DINOv3,PPCA r=100,0.03,99.1302,98.43,
+1,2,DINOv3,PPCA r=100,0.1,99.2382,98.62,
+1,2,DINOv3,PPCA r=100,0.3,99.325,98.8,
+1,2,DINOv3,PPCA r=100,1.0,99.3488,98.89,(iv)
+1,2,DINOv3,PPCA r=100,3.0,99.4203,98.96,
+1,2,DINOv3,PPCA r=100,10.0,99.4627,99.03,
+1,2,DINOv3,PPCA r=100,30.0,99.3557,98.97,
+1,2,DINOv3,PPCA r=100,100.0,98.9685,98.68,(ii) (iii)
+1,2,DINOv3,full covariance,0.03,99.2305,98.69,(i) (v)
+1,2,DINOv3,full covariance,0.1,99.2603,98.76,
+1,2,DINOv3,full covariance,0.3,99.312,98.81,
+1,2,DINOv3,full covariance,1.0,99.3613,98.89,
+1,2,DINOv3,full covariance,3.0,99.4278,98.96,(iv)
+1,2,DINOv3,full covariance,10.0,99.4582,99.02,
+1,2,DINOv3,full covariance,30.0,99.3635,98.98,
+1,2,DINOv3,full covariance,100.0,98.9607,98.67,(ii) (iii)
+1,2,DINOv3,FeCAM,0.1,99.259,98.77,(i) (v)
+1,2,DINOv3,FeCAM,0.3,99.2957,98.82,
+1,2,DINOv3,FeCAM,1.0,99.3527,98.83,
+1,2,DINOv3,FeCAM,3.0,99.4512,98.96,(iv)
+1,2,DINOv3,FeCAM,10.0,99.4805,99.04,
+1,2,DINOv3,FeCAM,30.0,99.4597,99.09,
+1,2,DINOv3,FeCAM,100.0,99.1263,98.79,(ii) (iii)
+1,2,DINOv3,shared covariance,0.001,99.368,98.99,(i) (v)
+1,2,DINOv3,shared covariance,0.003,99.4217,99.0,
+1,2,DINOv3,shared covariance,0.01,99.448,98.99,
+1,2,DINOv3,shared covariance,0.03,99.473,98.99,
+1,2,DINOv3,shared covariance,0.1,99.4828,99.01,(iv)
+1,2,DINOv3,shared covariance,0.3,99.4798,99.02,
+1,2,DINOv3,shared covariance,1.0,99.414,98.97,
+1,2,DINOv3,shared covariance,3.0,99.297,98.81,(ii) (iii)
+1,2,DINOv3,ridge,1e-05,98.3792,99.0,(i) (v)
+1,2,DINOv3,ridge,3e-05,98.6992,99.0,
+1,2,DINOv3,ridge,0.0001,99.1317,99.0,
+1,2,DINOv3,ridge,0.0003,99.2917,99.0,
+1,2,DINOv3,ridge,0.001,99.3683,99.0,(iv)
+1,2,DINOv3,ridge,0.003,99.4188,98.99,
+1,2,DINOv3,ridge,0.01,99.4347,98.99,
+1,2,DINOv3,ridge,0.03,99.4628,99.01,
+1,2,DINOv3,ridge,0.1,99.487,99.06,(ii) (iii)
+1,5,"ViT-B/16, adapted",PPCA r=20,0.0,98.14,97.18,
+1,5,"ViT-B/16, adapted",PPCA r=20,0.03,98.28,97.3,(v)
+1,5,"ViT-B/16, adapted",PPCA r=20,0.1,98.425,97.47,(i)
+1,5,"ViT-B/16, adapted",PPCA r=20,0.3,98.675,97.81,
+1,5,"ViT-B/16, adapted",PPCA r=20,1.0,98.845,98.03,
+1,5,"ViT-B/16, adapted",PPCA r=20,3.0,98.93,98.18,(iv)
+1,5,"ViT-B/16, adapted",PPCA r=20,10.0,98.94,98.18,
+1,5,"ViT-B/16, adapted",PPCA r=20,30.0,98.875,98.07,
+1,5,"ViT-B/16, adapted",PPCA r=20,100.0,98.775,97.85,(ii) (iii)
+1,5,"ViT-B/16, adapted",PPCA r=100,0.0,98.125,97.17,(i) (v)
+1,5,"ViT-B/16, adapted",PPCA r=100,0.03,98.33,97.42,
+1,5,"ViT-B/16, adapted",PPCA r=100,0.1,98.7,97.84,
+1,5,"ViT-B/16, adapted",PPCA r=100,0.3,98.825,98.07,
+1,5,"ViT-B/16, adapted",PPCA r=100,1.0,98.96,98.22,(iv)
+1,5,"ViT-B/16, adapted",PPCA r=100,3.0,98.95,98.2,
+1,5,"ViT-B/16, adapted",PPCA r=100,10.0,98.955,98.19,
+1,5,"ViT-B/16, adapted",PPCA r=100,30.0,98.88,98.06,
+1,5,"ViT-B/16, adapted",PPCA r=100,100.0,98.79,97.88,(ii) (iii)
+1,5,"ViT-B/16, adapted",full covariance,0.03,98.925,98.11,(i) (v)
+1,5,"ViT-B/16, adapted",full covariance,0.1,98.96,98.18,
+1,5,"ViT-B/16, adapted",full covariance,0.3,98.95,98.2,
+1,5,"ViT-B/16, adapted",full covariance,1.0,98.965,98.23,
+1,5,"ViT-B/16, adapted",full covariance,3.0,98.97,98.24,(iv)
+1,5,"ViT-B/16, adapted",full covariance,10.0,98.955,98.19,
+1,5,"ViT-B/16, adapted",full covariance,30.0,98.88,98.06,
+1,5,"ViT-B/16, adapted",full covariance,100.0,98.785,97.87,(ii) (iii)
+1,5,"ViT-B/16, adapted",FeCAM,0.1,98.45,97.36,(i)
+1,5,"ViT-B/16, adapted",FeCAM,0.3,98.51,97.46,
+1,5,"ViT-B/16, adapted",FeCAM,1.0,98.63,97.68,
+1,5,"ViT-B/16, adapted",FeCAM,3.0,98.79,97.92,(iv)
+1,5,"ViT-B/16, adapted",FeCAM,10.0,98.9,98.1,(v)
+1,5,"ViT-B/16, adapted",FeCAM,30.0,98.86,97.98,
+1,5,"ViT-B/16, adapted",FeCAM,100.0,98.76,97.84,(ii) (iii)
+1,5,"ViT-B/16, adapted",shared covariance,0.001,98.895,98.11,(i) (v)
+1,5,"ViT-B/16, adapted",shared covariance,0.003,98.895,98.11,
+1,5,"ViT-B/16, adapted",shared covariance,0.01,98.89,98.1,
+1,5,"ViT-B/16, adapted",shared covariance,0.03,98.91,98.1,
+1,5,"ViT-B/16, adapted",shared covariance,0.1,98.92,98.12,(iv)
+1,5,"ViT-B/16, adapted",shared covariance,0.3,98.955,98.17,
+1,5,"ViT-B/16, adapted",shared covariance,1.0,98.92,98.1,
+1,5,"ViT-B/16, adapted",shared covariance,3.0,98.86,98.02,(ii) (iii)
+1,5,"ViT-B/16, adapted",ridge,1e-05,98.975,98.25,(i)
+1,5,"ViT-B/16, adapted",ridge,3e-05,98.975,98.25,
+1,5,"ViT-B/16, adapted",ridge,0.0001,98.975,98.25,
+1,5,"ViT-B/16, adapted",ridge,0.0003,98.975,98.25,
+1,5,"ViT-B/16, adapted",ridge,0.001,98.98,98.26,(iv)
+1,5,"ViT-B/16, adapted",ridge,0.003,98.98,98.26,
+1,5,"ViT-B/16, adapted",ridge,0.01,98.985,98.25,
+1,5,"ViT-B/16, adapted",ridge,0.03,98.99,98.26,(v)
+1,5,"ViT-B/16, adapted",ridge,0.1,99.02,98.3,(ii) (iii)
+1,5,ViT-B/16,PPCA r=20,0.0,94.06,91.66,
+1,5,ViT-B/16,PPCA r=20,0.03,94.375,92.17,
+1,5,ViT-B/16,PPCA r=20,0.1,94.98,92.86,
+1,5,ViT-B/16,PPCA r=20,0.3,95.87,93.74,
+1,5,ViT-B/16,PPCA r=20,1.0,96.45,94.58,
+1,5,ViT-B/16,PPCA r=20,3.0,96.68,94.98,(iv)
+1,5,ViT-B/16,PPCA r=20,10.0,96.71,95.04,(i) (ii) (iii) (v)
+1,5,ViT-B/16,PPCA r=20,30.0,96.545,94.97,
+1,5,ViT-B/16,PPCA r=20,100.0,95.955,94.21,
+1,5,ViT-B/16,PPCA r=100,0.0,94.465,91.99,
+1,5,ViT-B/16,PPCA r=100,0.03,95.085,92.79,
+1,5,ViT-B/16,PPCA r=100,0.1,95.855,93.67,(i)
+1,5,ViT-B/16,PPCA r=100,0.3,96.52,94.66,(v)
+1,5,ViT-B/16,PPCA r=100,1.0,96.705,94.97,(iv)
+1,5,ViT-B/16,PPCA r=100,3.0,96.765,95.11,(ii) (iii)
+1,5,ViT-B/16,PPCA r=100,10.0,96.765,95.15,
+1,5,ViT-B/16,PPCA r=100,30.0,96.54,94.96,
+1,5,ViT-B/16,PPCA r=100,100.0,95.935,94.17,
+1,5,ViT-B/16,full covariance,0.03,96.245,94.35,(i)
+1,5,ViT-B/16,full covariance,0.1,96.365,94.49,(v)
+1,5,ViT-B/16,full covariance,0.3,96.535,94.73,(iv)
+1,5,ViT-B/16,full covariance,1.0,96.69,94.98,
+1,5,ViT-B/16,full covariance,3.0,96.765,95.09,(ii) (iii)
+1,5,ViT-B/16,full covariance,10.0,96.775,95.15,
+1,5,ViT-B/16,full covariance,30.0,96.535,94.93,
+1,5,ViT-B/16,full covariance,100.0,95.92,94.14,
+1,5,ViT-B/16,FeCAM,0.1,93.965,91.17,
+1,5,ViT-B/16,FeCAM,0.3,94.24,91.48,
+1,5,ViT-B/16,FeCAM,1.0,94.895,92.55,
+1,5,ViT-B/16,FeCAM,3.0,95.59,93.66,
+1,5,ViT-B/16,FeCAM,10.0,96.01,94.24,(i)
+1,5,ViT-B/16,FeCAM,30.0,96.075,94.37,(iv) (v)
+1,5,ViT-B/16,FeCAM,100.0,95.71,93.9,(ii) (iii)
+1,5,ViT-B/16,shared covariance,0.001,97.125,95.81,(i) (v)
+1,5,ViT-B/16,shared covariance,0.003,97.125,95.79,
+1,5,ViT-B/16,shared covariance,0.01,97.13,95.82,
+1,5,ViT-B/16,shared covariance,0.03,97.19,95.86,(iv)
+1,5,ViT-B/16,shared covariance,0.1,97.235,95.93,
+1,5,ViT-B/16,shared covariance,0.3,97.285,96.01,
+1,5,ViT-B/16,shared covariance,1.0,97.235,95.83,(ii) (iii)
+1,5,ViT-B/16,shared covariance,3.0,97.05,95.64,
+1,5,ViT-B/16,ridge,1e-05,97.21,95.96,(i) (v)
+1,5,ViT-B/16,ridge,3e-05,97.21,95.96,
+1,5,ViT-B/16,ridge,0.0001,97.21,95.96,
+1,5,ViT-B/16,ridge,0.0003,97.21,95.96,
+1,5,ViT-B/16,ridge,0.001,97.205,95.95,(iv)
+1,5,ViT-B/16,ridge,0.003,97.21,95.94,
+1,5,ViT-B/16,ridge,0.01,97.255,95.93,
+1,5,ViT-B/16,ridge,0.03,97.29,95.94,
+1,5,ViT-B/16,ridge,0.1,97.4,96.06,(ii) (iii)
+1,5,DINOv3,PPCA r=20,0.0,97.73,96.52,(i) (v)
+1,5,DINOv3,PPCA r=20,0.03,98.005,96.91,
+1,5,DINOv3,PPCA r=20,0.1,98.365,97.55,
+1,5,DINOv3,PPCA r=20,0.3,98.88,98.32,
+1,5,DINOv3,PPCA r=20,1.0,99.26,98.9,(iv)
+1,5,DINOv3,PPCA r=20,3.0,99.38,99.04,
+1,5,DINOv3,PPCA r=20,10.0,99.38,99.06,
+1,5,DINOv3,PPCA r=20,30.0,99.31,99.02,(ii) (iii)
+1,5,DINOv3,PPCA r=20,100.0,98.9,98.66,
+1,5,DINOv3,PPCA r=100,0.0,98.875,98.15,(i) (v)
+1,5,DINOv3,PPCA r=100,0.03,99.035,98.43,
+1,5,DINOv3,PPCA r=100,0.1,99.14,98.62,
+1,5,DINOv3,PPCA r=100,0.3,99.245,98.79,(iv)
+1,5,DINOv3,PPCA r=100,1.0,99.31,98.88,
+1,5,DINOv3,PPCA r=100,3.0,99.365,98.97,
+1,5,DINOv3,PPCA r=100,10.0,99.405,99.03,(ii) (iii)
+1,5,DINOv3,PPCA r=100,30.0,99.305,98.97,
+1,5,DINOv3,PPCA r=100,100.0,98.89,98.64,
+1,5,DINOv3,full covariance,0.03,99.17,98.7,
+1,5,DINOv3,full covariance,0.1,99.205,98.77,
+1,5,DINOv3,full covariance,0.3,99.235,98.79,
+1,5,DINOv3,full covariance,1.0,99.31,98.9,
+1,5,DINOv3,full covariance,3.0,99.37,98.98,(i) (v)
+1,5,DINOv3,full covariance,10.0,99.4,99.02,(ii) (iii) (iv)
+1,5,DINOv3,full covariance,30.0,99.305,98.97,
+1,5,DINOv3,full covariance,100.0,98.89,98.64,
+1,5,DINOv3,FeCAM,0.1,99.205,98.77,
+1,5,DINOv3,FeCAM,0.3,99.24,98.82,
+1,5,DINOv3,FeCAM,1.0,99.285,98.83,
+1,5,DINOv3,FeCAM,3.0,99.37,98.96,
+1,5,DINOv3,FeCAM,10.0,99.41,99.04,(i) (ii) (iii) (iv) (v)
+1,5,DINOv3,FeCAM,30.0,99.405,99.09,
+1,5,DINOv3,FeCAM,100.0,99.055,98.79,
+1,5,DINOv3,shared covariance,0.001,99.365,98.99,(i) (v)
+1,5,DINOv3,shared covariance,0.003,99.38,99.0,
+1,5,DINOv3,shared covariance,0.01,99.365,98.99,
+1,5,DINOv3,shared covariance,0.03,99.375,98.99,
+1,5,DINOv3,shared covariance,0.1,99.375,99.01,(iv)
+1,5,DINOv3,shared covariance,0.3,99.38,99.02,
+1,5,DINOv3,shared covariance,1.0,99.325,98.97,
+1,5,DINOv3,shared covariance,3.0,99.185,98.81,(ii) (iii)
+1,5,DINOv3,ridge,1e-05,99.35,99.0,(i) (v)
+1,5,DINOv3,ridge,3e-05,99.35,99.0,
+1,5,DINOv3,ridge,0.0001,99.35,99.0,
+1,5,DINOv3,ridge,0.0003,99.35,99.0,
+1,5,DINOv3,ridge,0.001,99.34,99.0,(iv)
+1,5,DINOv3,ridge,0.003,99.335,98.99,
+1,5,DINOv3,ridge,0.01,99.335,98.99,
+1,5,DINOv3,ridge,0.03,99.375,99.01,
+1,5,DINOv3,ridge,0.1,99.4,99.06,(ii) (iii)
+2,2,"ViT-B/16, adapted",PPCA r=20,0.0,97.3238,94.14,(i) (v)
+2,2,"ViT-B/16, adapted",PPCA r=20,0.03,97.4088,94.34,
+2,2,"ViT-B/16, adapted",PPCA r=20,0.1,97.7347,94.79,
+2,2,"ViT-B/16, adapted",PPCA r=20,0.3,98.021,95.33,
+2,2,"ViT-B/16, adapted",PPCA r=20,1.0,98.2437,95.96,(iv)
+2,2,"ViT-B/16, adapted",PPCA r=20,3.0,98.3573,96.32,
+2,2,"ViT-B/16, adapted",PPCA r=20,10.0,98.4107,96.37,
+2,2,"ViT-B/16, adapted",PPCA r=20,30.0,98.401,96.23,
+2,2,"ViT-B/16, adapted",PPCA r=20,100.0,98.1108,95.7,(ii) (iii)
+2,2,"ViT-B/16, adapted",PPCA r=100,0.0,97.399,94.02,(i) (v)
+2,2,"ViT-B/16, adapted",PPCA r=100,0.03,97.6235,94.48,
+2,2,"ViT-B/16, adapted",PPCA r=100,0.1,97.8997,95.14,
+2,2,"ViT-B/16, adapted",PPCA r=100,0.3,98.1748,95.72,
+2,2,"ViT-B/16, adapted",PPCA r=100,1.0,98.2995,96.16,(iv)
+2,2,"ViT-B/16, adapted",PPCA r=100,3.0,98.3983,96.4,
+2,2,"ViT-B/16, adapted",PPCA r=100,10.0,98.4578,96.46,
+2,2,"ViT-B/16, adapted",PPCA r=100,30.0,98.3613,96.24,
+2,2,"ViT-B/16, adapted",PPCA r=100,100.0,98.0942,95.7,(ii) (iii)
+2,2,"ViT-B/16, adapted",full covariance,0.03,98.0615,95.57,(i) (v)
+2,2,"ViT-B/16, adapted",full covariance,0.1,98.1603,95.81,
+2,2,"ViT-B/16, adapted",full covariance,0.3,98.2192,96.0,
+2,2,"ViT-B/16, adapted",full covariance,1.0,98.3387,96.26,
+2,2,"ViT-B/16, adapted",full covariance,3.0,98.3698,96.37,(iv)
+2,2,"ViT-B/16, adapted",full covariance,10.0,98.4455,96.44,
+2,2,"ViT-B/16, adapted",full covariance,30.0,98.3692,96.25,
+2,2,"ViT-B/16, adapted",full covariance,100.0,98.0827,95.68,(ii) (iii)
+2,2,"ViT-B/16, adapted",FeCAM,0.1,96.9322,93.19,(i) (v)
+2,2,"ViT-B/16, adapted",FeCAM,0.3,97.1172,93.59,
+2,2,"ViT-B/16, adapted",FeCAM,1.0,97.5002,94.33,
+2,2,"ViT-B/16, adapted",FeCAM,3.0,97.8478,95.01,(iv)
+2,2,"ViT-B/16, adapted",FeCAM,10.0,98.1453,95.66,
+2,2,"ViT-B/16, adapted",FeCAM,30.0,98.225,95.75,
+2,2,"ViT-B/16, adapted",FeCAM,100.0,97.9725,95.35,(ii) (iii)
+2,2,"ViT-B/16, adapted",shared covariance,0.001,98.5617,96.75,(i) (v)
+2,2,"ViT-B/16, adapted",shared covariance,0.003,98.5783,96.75,
+2,2,"ViT-B/16, adapted",shared covariance,0.01,98.5892,96.75,
+2,2,"ViT-B/16, adapted",shared covariance,0.03,98.614,96.82,
+2,2,"ViT-B/16, adapted",shared covariance,0.1,98.6355,96.84,(iv)
+2,2,"ViT-B/16, adapted",shared covariance,0.3,98.6178,96.91,
+2,2,"ViT-B/16, adapted",shared covariance,1.0,98.5832,96.77,
+2,2,"ViT-B/16, adapted",shared covariance,3.0,98.5288,96.59,(ii) (iii)
+2,2,"ViT-B/16, adapted",ridge,1e-05,98.5775,96.95,
+2,2,"ViT-B/16, adapted",ridge,3e-05,98.5775,96.95,
+2,2,"ViT-B/16, adapted",ridge,0.0001,98.5775,96.95,
+2,2,"ViT-B/16, adapted",ridge,0.0003,98.5775,96.95,
+2,2,"ViT-B/16, adapted",ridge,0.001,98.5853,96.96,(i) (v)
+2,2,"ViT-B/16, adapted",ridge,0.003,98.6165,96.97,
+2,2,"ViT-B/16, adapted",ridge,0.01,98.6435,96.98,(iv)
+2,2,"ViT-B/16, adapted",ridge,0.03,98.6777,97.03,
+2,2,"ViT-B/16, adapted",ridge,0.1,98.698,97.04,(ii) (iii)
+2,2,ViT-B/16,PPCA r=20,0.0,96.2588,92.64,(i) (v)
+2,2,ViT-B/16,PPCA r=20,0.03,96.4327,92.83,
+2,2,ViT-B/16,PPCA r=20,0.1,96.855,93.45,
+2,2,ViT-B/16,PPCA r=20,0.3,97.3195,94.21,
+2,2,ViT-B/16,PPCA r=20,1.0,97.7433,95.05,(iv)
+2,2,ViT-B/16,PPCA r=20,3.0,97.8502,95.38,
+2,2,ViT-B/16,PPCA r=20,10.0,97.8912,95.31,
+2,2,ViT-B/16,PPCA r=20,30.0,97.7262,95.01,
+2,2,ViT-B/16,PPCA r=20,100.0,97.3108,94.35,(ii) (iii)
+2,2,ViT-B/16,PPCA r=100,0.0,96.3357,92.57,(i) (v)
+2,2,ViT-B/16,PPCA r=100,0.03,96.7742,93.15,
+2,2,ViT-B/16,PPCA r=100,0.1,97.1838,93.94,
+2,2,ViT-B/16,PPCA r=100,0.3,97.5882,94.97,
+2,2,ViT-B/16,PPCA r=100,1.0,97.8127,95.38,(iv)
+2,2,ViT-B/16,PPCA r=100,3.0,97.877,95.46,
+2,2,ViT-B/16,PPCA r=100,10.0,97.9615,95.52,
+2,2,ViT-B/16,PPCA r=100,30.0,97.7093,95.08,
+2,2,ViT-B/16,PPCA r=100,100.0,97.2773,94.32,(ii) (iii)
+2,2,ViT-B/16,full covariance,0.03,97.5255,94.74,(i) (v)
+2,2,ViT-B/16,full covariance,0.1,97.621,94.98,
+2,2,ViT-B/16,full covariance,0.3,97.694,95.12,
+2,2,ViT-B/16,full covariance,1.0,97.8372,95.34,
+2,2,ViT-B/16,full covariance,3.0,97.8945,95.46,(iv)
+2,2,ViT-B/16,full covariance,10.0,97.9447,95.49,
+2,2,ViT-B/16,full covariance,30.0,97.7048,95.07,
+2,2,ViT-B/16,full covariance,100.0,97.2852,94.33,(ii) (iii)
+2,2,ViT-B/16,FeCAM,0.1,95.816,91.08,(i) (v)
+2,2,ViT-B/16,FeCAM,0.3,96.0335,91.58,
+2,2,ViT-B/16,FeCAM,1.0,96.6097,92.74,
+2,2,ViT-B/16,FeCAM,3.0,97.184,93.82,(iv)
+2,2,ViT-B/16,FeCAM,10.0,97.5128,94.46,
+2,2,ViT-B/16,FeCAM,30.0,97.4308,94.3,
+2,2,ViT-B/16,FeCAM,100.0,97.1643,93.88,(ii) (iii)
+2,2,ViT-B/16,shared covariance,0.001,98.0995,95.81,
+2,2,ViT-B/16,shared covariance,0.003,98.1158,95.85,
+2,2,ViT-B/16,shared covariance,0.01,98.1318,95.88,(i) (v)
+2,2,ViT-B/16,shared covariance,0.03,98.1733,95.95,
+2,2,ViT-B/16,shared covariance,0.1,98.2443,96.08,
+2,2,ViT-B/16,shared covariance,0.3,98.228,95.99,(iv)
+2,2,ViT-B/16,shared covariance,1.0,98.1923,96.02,
+2,2,ViT-B/16,shared covariance,3.0,98.0745,95.81,(ii) (iii)
+2,2,ViT-B/16,ridge,1e-05,98.1507,96.02,
+2,2,ViT-B/16,ridge,3e-05,98.1507,96.02,
+2,2,ViT-B/16,ridge,0.0001,98.1507,96.02,
+2,2,ViT-B/16,ridge,0.0003,98.1607,96.02,
+2,2,ViT-B/16,ridge,0.001,98.1565,96.02,
+2,2,ViT-B/16,ridge,0.003,98.1923,96.07,(i) (v)
+2,2,ViT-B/16,ridge,0.01,98.2155,96.09,
+2,2,ViT-B/16,ridge,0.03,98.2633,96.15,(iv)
+2,2,ViT-B/16,ridge,0.1,98.2887,96.26,(ii) (iii)
+2,2,DINOv3,PPCA r=20,0.0,97.9233,96.5,(i) (v)
+2,2,DINOv3,PPCA r=20,0.03,98.1852,96.78,
+2,2,DINOv3,PPCA r=20,0.1,98.6313,97.34,
+2,2,DINOv3,PPCA r=20,0.3,99.0992,98.15,
+2,2,DINOv3,PPCA r=20,1.0,99.4767,98.85,(iv)
+2,2,DINOv3,PPCA r=20,3.0,99.5673,99.02,
+2,2,DINOv3,PPCA r=20,10.0,99.6108,99.1,
+2,2,DINOv3,PPCA r=20,30.0,99.5547,98.99,
+2,2,DINOv3,PPCA r=20,100.0,99.3305,98.64,(ii) (iii)
+2,2,DINOv3,PPCA r=100,0.0,98.987,98.16,(i) (v)
+2,2,DINOv3,PPCA r=100,0.03,99.192,98.46,
+2,2,DINOv3,PPCA r=100,0.1,99.347,98.71,
+2,2,DINOv3,PPCA r=100,0.3,99.514,98.92,
+2,2,DINOv3,PPCA r=100,1.0,99.5807,98.97,(iv)
+2,2,DINOv3,PPCA r=100,3.0,99.6378,99.06,
+2,2,DINOv3,PPCA r=100,10.0,99.6,99.05,
+2,2,DINOv3,PPCA r=100,30.0,99.568,98.99,
+2,2,DINOv3,PPCA r=100,100.0,99.3423,98.67,(ii) (iii)
+2,2,DINOv3,full covariance,0.03,99.4873,98.77,(i) (v)
+2,2,DINOv3,full covariance,0.1,99.4992,98.8,
+2,2,DINOv3,full covariance,0.3,99.5402,98.88,
+2,2,DINOv3,full covariance,1.0,99.578,98.94,
+2,2,DINOv3,full covariance,3.0,99.6078,99.01,(iv)
+2,2,DINOv3,full covariance,10.0,99.6,99.05,
+2,2,DINOv3,full covariance,30.0,99.566,98.98,
+2,2,DINOv3,full covariance,100.0,99.3403,98.66,(ii) (iii)
+2,2,DINOv3,FeCAM,0.1,99.5038,98.79,(i) (v)
+2,2,DINOv3,FeCAM,0.3,99.5298,98.82,
+2,2,DINOv3,FeCAM,1.0,99.5592,98.9,
+2,2,DINOv3,FeCAM,3.0,99.6038,98.99,(iv)
+2,2,DINOv3,FeCAM,10.0,99.624,99.07,
+2,2,DINOv3,FeCAM,30.0,99.5922,99.04,
+2,2,DINOv3,FeCAM,100.0,99.3927,98.73,(ii) (iii)
+2,2,DINOv3,shared covariance,0.001,99.5622,98.94,(i) (v)
+2,2,DINOv3,shared covariance,0.003,99.5675,98.95,
+2,2,DINOv3,shared covariance,0.01,99.5685,98.93,
+2,2,DINOv3,shared covariance,0.03,99.57,98.95,
+2,2,DINOv3,shared covariance,0.1,99.5928,99.01,(iv)
+2,2,DINOv3,shared covariance,0.3,99.5692,99.0,
+2,2,DINOv3,shared covariance,1.0,99.5377,98.93,
+2,2,DINOv3,shared covariance,3.0,99.428,98.69,(ii) (iii)
+2,2,DINOv3,ridge,1e-05,99.091,98.93,(i) (v)
+2,2,DINOv3,ridge,3e-05,99.371,98.93,
+2,2,DINOv3,ridge,0.0001,99.5343,98.93,
+2,2,DINOv3,ridge,0.0003,99.5543,98.93,
+2,2,DINOv3,ridge,0.001,99.561,98.93,(iv)
+2,2,DINOv3,ridge,0.003,99.5718,98.93,
+2,2,DINOv3,ridge,0.01,99.5702,98.93,
+2,2,DINOv3,ridge,0.03,99.584,98.97,
+2,2,DINOv3,ridge,0.1,99.5987,99.01,(ii) (iii)
+2,5,"ViT-B/16, adapted",PPCA r=20,0.0,98.005,96.69,
+2,5,"ViT-B/16, adapted",PPCA r=20,0.03,98.1,96.82,
+2,5,"ViT-B/16, adapted",PPCA r=20,0.1,98.29,97.12,
+2,5,"ViT-B/16, adapted",PPCA r=20,0.3,98.565,97.53,
+2,5,"ViT-B/16, adapted",PPCA r=20,1.0,98.76,97.82,(i)
+2,5,"ViT-B/16, adapted",PPCA r=20,3.0,98.81,97.94,(v)
+2,5,"ViT-B/16, adapted",PPCA r=20,10.0,98.845,98.01,(iv)
+2,5,"ViT-B/16, adapted",PPCA r=20,30.0,98.755,97.83,
+2,5,"ViT-B/16, adapted",PPCA r=20,100.0,98.635,97.61,(ii) (iii)
+2,5,"ViT-B/16, adapted",PPCA r=100,0.0,97.925,96.43,
+2,5,"ViT-B/16, adapted",PPCA r=100,0.03,98.12,96.72,
+2,5,"ViT-B/16, adapted",PPCA r=100,0.1,98.38,97.16,
+2,5,"ViT-B/16, adapted",PPCA r=100,0.3,98.655,97.61,(i)
+2,5,"ViT-B/16, adapted",PPCA r=100,1.0,98.78,97.86,
+2,5,"ViT-B/16, adapted",PPCA r=100,3.0,98.815,97.95,
+2,5,"ViT-B/16, adapted",PPCA r=100,10.0,98.84,98.0,(iv)
+2,5,"ViT-B/16, adapted",PPCA r=100,30.0,98.765,97.85,
+2,5,"ViT-B/16, adapted",PPCA r=100,100.0,98.625,97.59,(ii) (iii) (v)
+2,5,"ViT-B/16, adapted",full covariance,0.03,98.57,97.5,(i) (v)
+2,5,"ViT-B/16, adapted",full covariance,0.1,98.615,97.55,
+2,5,"ViT-B/16, adapted",full covariance,0.3,98.755,97.79,
+2,5,"ViT-B/16, adapted",full covariance,1.0,98.79,97.86,
+2,5,"ViT-B/16, adapted",full covariance,3.0,98.81,97.94,(iv)
+2,5,"ViT-B/16, adapted",full covariance,10.0,98.855,98.03,
+2,5,"ViT-B/16, adapted",full covariance,30.0,98.755,97.83,
+2,5,"ViT-B/16, adapted",full covariance,100.0,98.63,97.6,(ii) (iii)
+2,5,"ViT-B/16, adapted",FeCAM,0.1,98.285,96.95,
+2,5,"ViT-B/16, adapted",FeCAM,0.3,98.44,97.22,
+2,5,"ViT-B/16, adapted",FeCAM,1.0,98.545,97.39,(v)
+2,5,"ViT-B/16, adapted",FeCAM,3.0,98.64,97.6,(i)
+2,5,"ViT-B/16, adapted",FeCAM,10.0,98.735,97.75,
+2,5,"ViT-B/16, adapted",FeCAM,30.0,98.695,97.69,(iv)
+2,5,"ViT-B/16, adapted",FeCAM,100.0,98.645,97.57,(ii) (iii)
+2,5,"ViT-B/16, adapted",shared covariance,0.001,98.935,98.11,(i)
+2,5,"ViT-B/16, adapted",shared covariance,0.003,98.935,98.11,
+2,5,"ViT-B/16, adapted",shared covariance,0.01,98.935,98.11,
+2,5,"ViT-B/16, adapted",shared covariance,0.03,98.94,98.12,
+2,5,"ViT-B/16, adapted",shared covariance,0.1,98.915,98.07,(iv) (v)
+2,5,"ViT-B/16, adapted",shared covariance,0.3,98.92,98.06,
+2,5,"ViT-B/16, adapted",shared covariance,1.0,98.85,97.98,
+2,5,"ViT-B/16, adapted",shared covariance,3.0,98.78,97.86,(ii) (iii)
+2,5,"ViT-B/16, adapted",ridge,1e-05,98.965,98.19,(i)
+2,5,"ViT-B/16, adapted",ridge,3e-05,98.965,98.19,
+2,5,"ViT-B/16, adapted",ridge,0.0001,98.965,98.19,
+2,5,"ViT-B/16, adapted",ridge,0.0003,98.965,98.19,
+2,5,"ViT-B/16, adapted",ridge,0.001,98.965,98.19,(iv)
+2,5,"ViT-B/16, adapted",ridge,0.003,98.96,98.18,
+2,5,"ViT-B/16, adapted",ridge,0.01,98.975,98.21,
+2,5,"ViT-B/16, adapted",ridge,0.03,98.965,98.17,
+2,5,"ViT-B/16, adapted",ridge,0.1,98.995,98.19,(ii) (iii) (v)
+2,5,ViT-B/16,PPCA r=20,0.0,94.99,92.64,
+2,5,ViT-B/16,PPCA r=20,0.03,95.2,92.88,
+2,5,ViT-B/16,PPCA r=20,0.1,95.78,93.5,
+2,5,ViT-B/16,PPCA r=20,0.3,96.39,94.28,
+2,5,ViT-B/16,PPCA r=20,1.0,97.03,95.08,(iv)
+2,5,ViT-B/16,PPCA r=20,3.0,97.205,95.41,(v)
+2,5,ViT-B/16,PPCA r=20,10.0,97.195,95.29,(i)
+2,5,ViT-B/16,PPCA r=20,30.0,96.96,94.94,
+2,5,ViT-B/16,PPCA r=20,100.0,96.525,94.27,(ii) (iii)
+2,5,ViT-B/16,PPCA r=100,0.0,94.995,92.57,
+2,5,ViT-B/16,PPCA r=100,0.03,95.595,93.19,
+2,5,ViT-B/16,PPCA r=100,0.1,96.26,94.08,(i) (ii) (iii) (iv)
+2,5,ViT-B/16,PPCA r=100,0.3,96.81,94.96,
+2,5,ViT-B/16,PPCA r=100,1.0,97.15,95.38,(v)
+2,5,ViT-B/16,PPCA r=100,3.0,97.25,95.48,
+2,5,ViT-B/16,PPCA r=100,10.0,97.265,95.45,
+2,5,ViT-B/16,PPCA r=100,30.0,97.0,95.02,
+2,5,ViT-B/16,PPCA r=100,100.0,96.5,94.26,
+2,5,ViT-B/16,full covariance,0.03,96.755,94.77,(i)
+2,5,ViT-B/16,full covariance,0.1,96.85,95.0,
+2,5,ViT-B/16,full covariance,0.3,96.94,95.1,
+2,5,ViT-B/16,full covariance,1.0,97.125,95.35,(v)
+2,5,ViT-B/16,full covariance,3.0,97.215,95.45,(iv)
+2,5,ViT-B/16,full covariance,10.0,97.25,95.44,
+2,5,ViT-B/16,full covariance,30.0,97.005,95.03,
+2,5,ViT-B/16,full covariance,100.0,96.505,94.25,(ii) (iii)
+2,5,ViT-B/16,FeCAM,0.1,94.54,91.08,
+2,5,ViT-B/16,FeCAM,0.3,94.82,91.58,
+2,5,ViT-B/16,FeCAM,1.0,95.55,92.74,(i)
+2,5,ViT-B/16,FeCAM,3.0,96.23,93.82,(iv) (v)
+2,5,ViT-B/16,FeCAM,10.0,96.67,94.46,
+2,5,ViT-B/16,FeCAM,30.0,96.61,94.3,
+2,5,ViT-B/16,FeCAM,100.0,96.29,93.88,(ii) (iii)
+2,5,ViT-B/16,shared covariance,0.001,97.445,95.81,(i)
+2,5,ViT-B/16,shared covariance,0.003,97.465,95.85,
+2,5,ViT-B/16,shared covariance,0.01,97.49,95.88,
+2,5,ViT-B/16,shared covariance,0.03,97.535,95.95,
+2,5,ViT-B/16,shared covariance,0.1,97.63,96.08,(iv)
+2,5,ViT-B/16,shared covariance,0.3,97.615,95.99,(v)
+2,5,ViT-B/16,shared covariance,1.0,97.58,96.02,
+2,5,ViT-B/16,shared covariance,3.0,97.435,95.81,(ii) (iii)
+2,5,ViT-B/16,ridge,1e-05,97.56,96.02,(i)
+2,5,ViT-B/16,ridge,3e-05,97.56,96.02,
+2,5,ViT-B/16,ridge,0.0001,97.56,96.02,
+2,5,ViT-B/16,ridge,0.0003,97.56,96.02,
+2,5,ViT-B/16,ridge,0.001,97.56,96.02,(iv)
+2,5,ViT-B/16,ridge,0.003,97.605,96.07,
+2,5,ViT-B/16,ridge,0.01,97.635,96.09,
+2,5,ViT-B/16,ridge,0.03,97.685,96.15,
+2,5,ViT-B/16,ridge,0.1,97.75,96.26,(ii) (iii) (v)
+2,5,DINOv3,PPCA r=20,0.0,97.44,96.5,
+2,5,DINOv3,PPCA r=20,0.03,97.75,96.78,
+2,5,DINOv3,PPCA r=20,0.1,98.325,97.45,
+2,5,DINOv3,PPCA r=20,0.3,98.82,98.18,(i) (v)
+2,5,DINOv3,PPCA r=20,1.0,99.325,98.87,
+2,5,DINOv3,PPCA r=20,3.0,99.44,99.04,
+2,5,DINOv3,PPCA r=20,10.0,99.46,99.08,(iv)
+2,5,DINOv3,PPCA r=20,30.0,99.35,98.96,
+2,5,DINOv3,PPCA r=20,100.0,98.985,98.59,(ii) (iii)
+2,5,DINOv3,PPCA r=100,0.0,98.81,98.16,
+2,5,DINOv3,PPCA r=100,0.03,99.03,98.46,(i) (v)
+2,5,DINOv3,PPCA r=100,0.1,99.19,98.7,
+2,5,DINOv3,PPCA r=100,0.3,99.38,98.94,
+2,5,DINOv3,PPCA r=100,1.0,99.43,98.98,
+2,5,DINOv3,PPCA r=100,3.0,99.5,99.06,(iv)
+2,5,DINOv3,PPCA r=100,10.0,99.455,99.05,
+2,5,DINOv3,PPCA r=100,30.0,99.365,98.95,
+2,5,DINOv3,PPCA r=100,100.0,99.025,98.63,(ii) (iii)
+2,5,DINOv3,full covariance,0.03,99.295,98.77,(i) (v)
+2,5,DINOv3,full covariance,0.1,99.31,98.8,
+2,5,DINOv3,full covariance,0.3,99.36,98.88,
+2,5,DINOv3,full covariance,1.0,99.415,98.95,
+2,5,DINOv3,full covariance,3.0,99.465,99.03,(iv)
+2,5,DINOv3,full covariance,10.0,99.455,99.05,
+2,5,DINOv3,full covariance,30.0,99.375,98.97,
+2,5,DINOv3,full covariance,100.0,99.025,98.63,(ii) (iii)
+2,5,DINOv3,FeCAM,0.1,99.315,98.79,(i) (v)
+2,5,DINOv3,FeCAM,0.3,99.34,98.82,
+2,5,DINOv3,FeCAM,1.0,99.38,98.9,
+2,5,DINOv3,FeCAM,3.0,99.445,98.99,(iv)
+2,5,DINOv3,FeCAM,10.0,99.475,99.07,
+2,5,DINOv3,FeCAM,30.0,99.44,99.04,
+2,5,DINOv3,FeCAM,100.0,99.135,98.73,(ii) (iii)
+2,5,DINOv3,shared covariance,0.001,99.42,98.94,(i) (v)
+2,5,DINOv3,shared covariance,0.003,99.435,98.95,
+2,5,DINOv3,shared covariance,0.01,99.425,98.93,
+2,5,DINOv3,shared covariance,0.03,99.425,98.95,
+2,5,DINOv3,shared covariance,0.1,99.455,99.01,(iv)
+2,5,DINOv3,shared covariance,0.3,99.43,99.0,
+2,5,DINOv3,shared covariance,1.0,99.375,98.93,
+2,5,DINOv3,shared covariance,3.0,99.215,98.69,(ii) (iii)
+2,5,DINOv3,ridge,1e-05,99.395,98.93,(i) (v)
+2,5,DINOv3,ridge,3e-05,99.395,98.93,
+2,5,DINOv3,ridge,0.0001,99.395,98.93,
+2,5,DINOv3,ridge,0.0003,99.395,98.93,
+2,5,DINOv3,ridge,0.001,99.395,98.93,(iv)
+2,5,DINOv3,ridge,0.003,99.395,98.93,
+2,5,DINOv3,ridge,0.01,99.405,98.93,
+2,5,DINOv3,ridge,0.03,99.435,98.97,
+2,5,DINOv3,ridge,0.1,99.455,99.01,(ii) (iii)
+3,2,"ViT-B/16, adapted",PPCA r=20,0.0,96.1528,94.56,
+3,2,"ViT-B/16, adapted",PPCA r=20,0.03,96.3108,94.75,
+3,2,"ViT-B/16, adapted",PPCA r=20,0.1,96.6125,95.15,
+3,2,"ViT-B/16, adapted",PPCA r=20,0.3,97.1458,95.8,
+3,2,"ViT-B/16, adapted",PPCA r=20,1.0,97.6767,96.4,
+3,2,"ViT-B/16, adapted",PPCA r=20,3.0,97.9842,96.7,(i) (v)
+3,2,"ViT-B/16, adapted",PPCA r=20,10.0,98.0773,96.82,
+3,2,"ViT-B/16, adapted",PPCA r=20,30.0,97.9988,96.69,(iv)
+3,2,"ViT-B/16, adapted",PPCA r=20,100.0,97.761,96.43,(ii) (iii)
+3,2,"ViT-B/16, adapted",PPCA r=100,0.0,95.7868,94.28,
+3,2,"ViT-B/16, adapted",PPCA r=100,0.03,96.254,94.82,
+3,2,"ViT-B/16, adapted",PPCA r=100,0.1,96.9102,95.48,
+3,2,"ViT-B/16, adapted",PPCA r=100,0.3,97.4435,96.13,(i) (v)
+3,2,"ViT-B/16, adapted",PPCA r=100,1.0,97.8195,96.56,
+3,2,"ViT-B/16, adapted",PPCA r=100,3.0,97.9963,96.79,
+3,2,"ViT-B/16, adapted",PPCA r=100,10.0,98.0737,96.81,(iv)
+3,2,"ViT-B/16, adapted",PPCA r=100,30.0,97.969,96.62,
+3,2,"ViT-B/16, adapted",PPCA r=100,100.0,97.763,96.44,(ii) (iii)
+3,2,"ViT-B/16, adapted",full covariance,0.03,97.5255,96.09,(i) (v)
+3,2,"ViT-B/16, adapted",full covariance,0.1,97.6323,96.27,
+3,2,"ViT-B/16, adapted",full covariance,0.3,97.7303,96.36,
+3,2,"ViT-B/16, adapted",full covariance,1.0,97.8878,96.61,
+3,2,"ViT-B/16, adapted",full covariance,3.0,98.003,96.79,(iv)
+3,2,"ViT-B/16, adapted",full covariance,10.0,98.0708,96.8,
+3,2,"ViT-B/16, adapted",full covariance,30.0,97.969,96.62,
+3,2,"ViT-B/16, adapted",full covariance,100.0,97.763,96.44,(ii) (iii)
+3,2,"ViT-B/16, adapted",FeCAM,0.1,96.6505,94.44,(i) (v)
+3,2,"ViT-B/16, adapted",FeCAM,0.3,96.8537,94.76,
+3,2,"ViT-B/16, adapted",FeCAM,1.0,97.1995,95.36,
+3,2,"ViT-B/16, adapted",FeCAM,3.0,97.5365,95.92,(iv)
+3,2,"ViT-B/16, adapted",FeCAM,10.0,97.8535,96.38,
+3,2,"ViT-B/16, adapted",FeCAM,30.0,97.8438,96.39,
+3,2,"ViT-B/16, adapted",FeCAM,100.0,97.6725,96.25,(ii) (iii)
+3,2,"ViT-B/16, adapted",shared covariance,0.001,97.9873,96.92,(i) (v)
+3,2,"ViT-B/16, adapted",shared covariance,0.003,97.999,96.92,
+3,2,"ViT-B/16, adapted",shared covariance,0.01,98.0413,96.94,
+3,2,"ViT-B/16, adapted",shared covariance,0.03,98.099,97.02,
+3,2,"ViT-B/16, adapted",shared covariance,0.1,98.1488,97.14,(iv)
+3,2,"ViT-B/16, adapted",shared covariance,0.3,98.1983,97.1,
+3,2,"ViT-B/16, adapted",shared covariance,1.0,98.2092,97.1,
+3,2,"ViT-B/16, adapted",shared covariance,3.0,98.0938,96.89,(ii) (iii)
+3,2,"ViT-B/16, adapted",ridge,1e-05,98.0658,97.1,
+3,2,"ViT-B/16, adapted",ridge,3e-05,98.0658,97.1,
+3,2,"ViT-B/16, adapted",ridge,0.0001,98.0658,97.1,
+3,2,"ViT-B/16, adapted",ridge,0.0003,98.0758,97.1,(i) (v)
+3,2,"ViT-B/16, adapted",ridge,0.001,98.0825,97.1,
+3,2,"ViT-B/16, adapted",ridge,0.003,98.0958,97.1,
+3,2,"ViT-B/16, adapted",ridge,0.01,98.1613,97.14,(iv)
+3,2,"ViT-B/16, adapted",ridge,0.03,98.2343,97.18,
+3,2,"ViT-B/16, adapted",ridge,0.1,98.2832,97.22,(ii) (iii)
+3,2,ViT-B/16,PPCA r=20,0.0,94.8415,92.27,
+3,2,ViT-B/16,PPCA r=20,0.03,95.0345,92.56,
+3,2,ViT-B/16,PPCA r=20,0.1,95.5907,93.27,
+3,2,ViT-B/16,PPCA r=20,0.3,96.1543,94.18,
+3,2,ViT-B/16,PPCA r=20,1.0,96.6968,94.93,
+3,2,ViT-B/16,PPCA r=20,3.0,96.7655,95.04,
+3,2,ViT-B/16,PPCA r=20,10.0,96.8417,95.2,(i) (v)
+3,2,ViT-B/16,PPCA r=20,30.0,96.7815,94.97,(iv)
+3,2,ViT-B/16,PPCA r=20,100.0,96.4228,94.36,(ii) (iii)
+3,2,ViT-B/16,PPCA r=100,0.0,94.6358,92.4,
+3,2,ViT-B/16,PPCA r=100,0.03,95.1498,93.02,
+3,2,ViT-B/16,PPCA r=100,0.1,96.0678,94.06,
+3,2,ViT-B/16,PPCA r=100,0.3,96.5472,94.74,
+3,2,ViT-B/16,PPCA r=100,1.0,96.8485,95.13,(i) (v)
+3,2,ViT-B/16,PPCA r=100,3.0,96.912,95.26,
+3,2,ViT-B/16,PPCA r=100,10.0,96.9715,95.32,(iv)
+3,2,ViT-B/16,PPCA r=100,30.0,96.794,94.97,
+3,2,ViT-B/16,PPCA r=100,100.0,96.4072,94.34,(ii) (iii)
+3,2,ViT-B/16,full covariance,0.03,96.5032,94.57,(i) (v)
+3,2,ViT-B/16,full covariance,0.1,96.7077,94.88,
+3,2,ViT-B/16,full covariance,0.3,96.8413,95.09,
+3,2,ViT-B/16,full covariance,1.0,96.9672,95.34,
+3,2,ViT-B/16,full covariance,3.0,96.9127,95.33,(iv)
+3,2,ViT-B/16,full covariance,10.0,96.9442,95.3,
+3,2,ViT-B/16,full covariance,30.0,96.8018,94.98,
+3,2,ViT-B/16,full covariance,100.0,96.4072,94.34,(ii) (iii)
+3,2,ViT-B/16,FeCAM,0.1,94.4927,91.13,
+3,2,ViT-B/16,FeCAM,0.3,94.8728,91.76,(i) (v)
+3,2,ViT-B/16,FeCAM,1.0,95.4773,92.77,
+3,2,ViT-B/16,FeCAM,3.0,96.1313,93.84,
+3,2,ViT-B/16,FeCAM,10.0,96.4575,94.4,(iv)
+3,2,ViT-B/16,FeCAM,30.0,96.5043,94.43,
+3,2,ViT-B/16,FeCAM,100.0,96.299,94.02,(ii) (iii)
+3,2,ViT-B/16,shared covariance,0.001,97.2423,96.07,
+3,2,ViT-B/16,shared covariance,0.003,97.3072,96.09,
+3,2,ViT-B/16,shared covariance,0.01,97.402,96.11,
+3,2,ViT-B/16,shared covariance,0.03,97.4592,96.05,
+3,2,ViT-B/16,shared covariance,0.1,97.5515,96.17,
+3,2,ViT-B/16,shared covariance,0.3,97.5918,96.18,(i) (v)
+3,2,ViT-B/16,shared covariance,1.0,97.5248,96.07,(iv)
+3,2,ViT-B/16,shared covariance,3.0,97.3197,95.74,(ii) (iii)
+3,2,ViT-B/16,ridge,1e-05,97.1063,96.04,
+3,2,ViT-B/16,ridge,3e-05,97.1163,96.04,
+3,2,ViT-B/16,ridge,0.0001,97.1263,96.04,
+3,2,ViT-B/16,ridge,0.0003,97.1268,96.03,
+3,2,ViT-B/16,ridge,0.001,97.1742,96.05,
+3,2,ViT-B/16,ridge,0.003,97.2492,96.05,(i)
+3,2,ViT-B/16,ridge,0.01,97.379,96.07,
+3,2,ViT-B/16,ridge,0.03,97.5402,96.18,(iv)
+3,2,ViT-B/16,ridge,0.1,97.6118,96.28,(ii) (iii) (v)
+3,2,DINOv3,PPCA r=20,0.0,97.9908,96.65,(i) (v)
+3,2,DINOv3,PPCA r=20,0.03,98.2077,97.03,
+3,2,DINOv3,PPCA r=20,0.1,98.4932,97.62,
+3,2,DINOv3,PPCA r=20,0.3,98.9163,98.34,
+3,2,DINOv3,PPCA r=20,1.0,99.2958,98.9,(iv)
+3,2,DINOv3,PPCA r=20,3.0,99.3452,99.03,
+3,2,DINOv3,PPCA r=20,10.0,99.3608,99.1,
+3,2,DINOv3,PPCA r=20,30.0,99.3147,99.09,
+3,2,DINOv3,PPCA r=20,100.0,99.0038,98.64,(ii) (iii)
+3,2,DINOv3,PPCA r=100,0.0,98.868,98.34,(i) (v)
+3,2,DINOv3,PPCA r=100,0.03,98.9948,98.52,
+3,2,DINOv3,PPCA r=100,0.1,99.139,98.72,
+3,2,DINOv3,PPCA r=100,0.3,99.2622,98.89,
+3,2,DINOv3,PPCA r=100,1.0,99.3518,99.03,(iv)
+3,2,DINOv3,PPCA r=100,3.0,99.4013,99.09,
+3,2,DINOv3,PPCA r=100,10.0,99.3853,99.11,
+3,2,DINOv3,PPCA r=100,30.0,99.307,99.06,
+3,2,DINOv3,PPCA r=100,100.0,99.004,98.67,(ii) (iii)
+3,2,DINOv3,full covariance,0.03,99.1895,98.76,(i) (v)
+3,2,DINOv3,full covariance,0.1,99.2108,98.8,
+3,2,DINOv3,full covariance,0.3,99.2758,98.9,
+3,2,DINOv3,full covariance,1.0,99.3053,98.96,
+3,2,DINOv3,full covariance,3.0,99.363,99.04,(iv)
+3,2,DINOv3,full covariance,10.0,99.3602,99.08,
+3,2,DINOv3,full covariance,30.0,99.2913,99.04,
+3,2,DINOv3,full covariance,100.0,99.004,98.67,(ii) (iii)
+3,2,DINOv3,FeCAM,0.1,99.2373,98.82,(i) (v)
+3,2,DINOv3,FeCAM,0.3,99.272,98.86,
+3,2,DINOv3,FeCAM,1.0,99.3047,98.94,
+3,2,DINOv3,FeCAM,3.0,99.3767,99.05,(iv)
+3,2,DINOv3,FeCAM,10.0,99.3947,99.09,
+3,2,DINOv3,FeCAM,30.0,99.3892,99.15,
+3,2,DINOv3,FeCAM,100.0,99.119,98.77,(ii) (iii)
+3,2,DINOv3,shared covariance,0.001,99.3065,99.07,(i) (v)
+3,2,DINOv3,shared covariance,0.003,99.341,99.08,
+3,2,DINOv3,shared covariance,0.01,99.3538,99.09,
+3,2,DINOv3,shared covariance,0.03,99.3718,99.08,
+3,2,DINOv3,shared covariance,0.1,99.3748,99.07,(iv)
+3,2,DINOv3,shared covariance,0.3,99.3743,99.08,
+3,2,DINOv3,shared covariance,1.0,99.3465,98.97,
+3,2,DINOv3,shared covariance,3.0,99.1982,98.72,(ii) (iii)
+3,2,DINOv3,ridge,1e-05,97.9972,98.99,(i) (v)
+3,2,DINOv3,ridge,3e-05,98.4872,98.99,
+3,2,DINOv3,ridge,0.0001,98.9372,98.99,
+3,2,DINOv3,ridge,0.0003,99.2052,98.98,
+3,2,DINOv3,ridge,0.001,99.2797,98.99,(iv)
+3,2,DINOv3,ridge,0.003,99.3155,98.99,
+3,2,DINOv3,ridge,0.01,99.3275,99.0,
+3,2,DINOv3,ridge,0.03,99.3507,99.02,
+3,2,DINOv3,ridge,0.1,99.3927,99.08,(ii) (iii)
+3,5,"ViT-B/16, adapted",PPCA r=20,0.0,98.095,97.17,
+3,5,"ViT-B/16, adapted",PPCA r=20,0.03,98.175,97.29,
+3,5,"ViT-B/16, adapted",PPCA r=20,0.1,98.3,97.48,
+3,5,"ViT-B/16, adapted",PPCA r=20,0.3,98.46,97.74,(i) (v)
+3,5,"ViT-B/16, adapted",PPCA r=20,1.0,98.795,98.15,
+3,5,"ViT-B/16, adapted",PPCA r=20,3.0,98.885,98.29,
+3,5,"ViT-B/16, adapted",PPCA r=20,10.0,98.955,98.39,(iv)
+3,5,"ViT-B/16, adapted",PPCA r=20,30.0,98.935,98.33,
+3,5,"ViT-B/16, adapted",PPCA r=20,100.0,98.785,98.11,(ii) (iii)
+3,5,"ViT-B/16, adapted",PPCA r=100,0.0,98.135,97.33,
+3,5,"ViT-B/16, adapted",PPCA r=100,0.03,98.305,97.55,
+3,5,"ViT-B/16, adapted",PPCA r=100,0.1,98.515,97.87,
+3,5,"ViT-B/16, adapted",PPCA r=100,0.3,98.665,98.09,
+3,5,"ViT-B/16, adapted",PPCA r=100,1.0,98.87,98.3,(i) (v)
+3,5,"ViT-B/16, adapted",PPCA r=100,3.0,98.905,98.33,
+3,5,"ViT-B/16, adapted",PPCA r=100,10.0,98.945,98.39,(iv)
+3,5,"ViT-B/16, adapted",PPCA r=100,30.0,98.92,98.32,
+3,5,"ViT-B/16, adapted",PPCA r=100,100.0,98.775,98.09,(ii) (iii)
+3,5,"ViT-B/16, adapted",full covariance,0.03,98.64,97.94,(i) (v)
+3,5,"ViT-B/16, adapted",full covariance,0.1,98.7,98.06,
+3,5,"ViT-B/16, adapted",full covariance,0.3,98.7,98.04,
+3,5,"ViT-B/16, adapted",full covariance,1.0,98.845,98.25,
+3,5,"ViT-B/16, adapted",full covariance,3.0,98.875,98.27,(iv)
+3,5,"ViT-B/16, adapted",full covariance,10.0,98.935,98.37,
+3,5,"ViT-B/16, adapted",full covariance,30.0,98.92,98.32,
+3,5,"ViT-B/16, adapted",full covariance,100.0,98.775,98.09,(ii) (iii)
+3,5,"ViT-B/16, adapted",FeCAM,0.1,98.365,97.53,(i) (v)
+3,5,"ViT-B/16, adapted",FeCAM,0.3,98.435,97.63,
+3,5,"ViT-B/16, adapted",FeCAM,1.0,98.58,97.86,
+3,5,"ViT-B/16, adapted",FeCAM,3.0,98.71,98.04,(iv)
+3,5,"ViT-B/16, adapted",FeCAM,10.0,98.835,98.21,
+3,5,"ViT-B/16, adapted",FeCAM,30.0,98.865,98.25,
+3,5,"ViT-B/16, adapted",FeCAM,100.0,98.75,98.06,(ii) (iii)
+3,5,"ViT-B/16, adapted",shared covariance,0.001,98.875,98.27,(i)
+3,5,"ViT-B/16, adapted",shared covariance,0.003,98.875,98.27,
+3,5,"ViT-B/16, adapted",shared covariance,0.01,98.875,98.27,
+3,5,"ViT-B/16, adapted",shared covariance,0.03,98.9,98.28,
+3,5,"ViT-B/16, adapted",shared covariance,0.1,98.94,98.34,(iv)
+3,5,"ViT-B/16, adapted",shared covariance,0.3,98.965,98.39,
+3,5,"ViT-B/16, adapted",shared covariance,1.0,98.97,98.4,
+3,5,"ViT-B/16, adapted",shared covariance,3.0,98.885,98.23,(ii) (iii) (v)
+3,5,"ViT-B/16, adapted",ridge,1e-05,98.95,98.4,(i) (v)
+3,5,"ViT-B/16, adapted",ridge,3e-05,98.95,98.4,
+3,5,"ViT-B/16, adapted",ridge,0.0001,98.95,98.4,
+3,5,"ViT-B/16, adapted",ridge,0.0003,98.95,98.4,
+3,5,"ViT-B/16, adapted",ridge,0.001,98.95,98.4,(iv)
+3,5,"ViT-B/16, adapted",ridge,0.003,98.955,98.41,
+3,5,"ViT-B/16, adapted",ridge,0.01,98.97,98.42,
+3,5,"ViT-B/16, adapted",ridge,0.03,98.955,98.37,
+3,5,"ViT-B/16, adapted",ridge,0.1,99.01,98.44,(ii) (iii)
+3,5,ViT-B/16,PPCA r=20,0.0,93.645,92.27,
+3,5,ViT-B/16,PPCA r=20,0.03,93.88,92.56,
+3,5,ViT-B/16,PPCA r=20,0.1,94.575,93.23,
+3,5,ViT-B/16,PPCA r=20,0.3,95.35,94.16,
+3,5,ViT-B/16,PPCA r=20,1.0,96.14,94.94,
+3,5,ViT-B/16,PPCA r=20,3.0,96.215,95.03,(i) (ii) (iv) (v)
+3,5,ViT-B/16,PPCA r=20,10.0,96.34,95.2,(iii)
+3,5,ViT-B/16,PPCA r=20,30.0,96.17,94.98,
+3,5,ViT-B/16,PPCA r=20,100.0,95.71,94.38,
+3,5,ViT-B/16,PPCA r=100,0.0,93.49,92.4,
+3,5,ViT-B/16,PPCA r=100,0.03,94.13,93.0,
+3,5,ViT-B/16,PPCA r=100,0.1,95.235,94.05,
+3,5,ViT-B/16,PPCA r=100,0.3,95.945,94.73,
+3,5,ViT-B/16,PPCA r=100,1.0,96.325,95.13,
+3,5,ViT-B/16,PPCA r=100,3.0,96.415,95.25,(i) (iv) (v)
+3,5,ViT-B/16,PPCA r=100,10.0,96.46,95.3,(ii)
+3,5,ViT-B/16,PPCA r=100,30.0,96.205,94.99,(iii)
+3,5,ViT-B/16,PPCA r=100,100.0,95.68,94.36,
+3,5,ViT-B/16,full covariance,0.03,95.89,94.56,
+3,5,ViT-B/16,full covariance,0.1,96.12,94.88,(i) (v)
+3,5,ViT-B/16,full covariance,0.3,96.3,95.1,(ii)
+3,5,ViT-B/16,full covariance,1.0,96.525,95.35,(iv)
+3,5,ViT-B/16,full covariance,3.0,96.46,95.34,
+3,5,ViT-B/16,full covariance,10.0,96.45,95.32,(iii)
+3,5,ViT-B/16,full covariance,30.0,96.225,95.03,
+3,5,ViT-B/16,full covariance,100.0,95.685,94.37,
+3,5,ViT-B/16,FeCAM,0.1,93.385,91.13,
+3,5,ViT-B/16,FeCAM,0.3,93.88,91.76,
+3,5,ViT-B/16,FeCAM,1.0,94.635,92.77,
+3,5,ViT-B/16,FeCAM,3.0,95.41,93.84,(i) (ii) (iv)
+3,5,ViT-B/16,FeCAM,10.0,95.82,94.4,(v)
+3,5,ViT-B/16,FeCAM,30.0,95.845,94.43,
+3,5,ViT-B/16,FeCAM,100.0,95.51,94.02,(iii)
+3,5,ViT-B/16,shared covariance,0.001,97.055,96.07,
+3,5,ViT-B/16,shared covariance,0.003,97.095,96.09,
+3,5,ViT-B/16,shared covariance,0.01,97.125,96.11,
+3,5,ViT-B/16,shared covariance,0.03,97.105,96.05,
+3,5,ViT-B/16,shared covariance,0.1,97.155,96.17,
+3,5,ViT-B/16,shared covariance,0.3,97.15,96.18,(v)
+3,5,ViT-B/16,shared covariance,1.0,97.085,96.07,(iv)
+3,5,ViT-B/16,shared covariance,3.0,96.87,95.74,(i) (ii) (iii)
+3,5,ViT-B/16,ridge,1e-05,96.98,96.04,
+3,5,ViT-B/16,ridge,3e-05,96.98,96.04,
+3,5,ViT-B/16,ridge,0.0001,96.98,96.04,
+3,5,ViT-B/16,ridge,0.0003,96.975,96.03,
+3,5,ViT-B/16,ridge,0.001,96.985,96.05,
+3,5,ViT-B/16,ridge,0.003,96.985,96.05,
+3,5,ViT-B/16,ridge,0.01,97.045,96.07,
+3,5,ViT-B/16,ridge,0.03,97.16,96.18,
+3,5,ViT-B/16,ridge,0.1,97.23,96.28,(i) (ii) (iii) (iv) (v)
+3,5,DINOv3,PPCA r=20,0.0,97.985,96.65,(i) (v)
+3,5,DINOv3,PPCA r=20,0.03,98.185,96.99,
+3,5,DINOv3,PPCA r=20,0.1,98.5,97.6,
+3,5,DINOv3,PPCA r=20,0.3,98.87,98.3,
+3,5,DINOv3,PPCA r=20,1.0,99.19,98.88,(iv)
+3,5,DINOv3,PPCA r=20,3.0,99.26,99.02,
+3,5,DINOv3,PPCA r=20,10.0,99.3,99.1,
+3,5,DINOv3,PPCA r=20,30.0,99.26,99.1,
+3,5,DINOv3,PPCA r=20,100.0,98.955,98.65,(ii) (iii)
+3,5,DINOv3,PPCA r=100,0.0,98.8,98.34,
+3,5,DINOv3,PPCA r=100,0.03,98.935,98.51,
+3,5,DINOv3,PPCA r=100,0.1,99.095,98.71,
+3,5,DINOv3,PPCA r=100,0.3,99.185,98.89,(i) (v)
+3,5,DINOv3,PPCA r=100,1.0,99.275,99.03,
+3,5,DINOv3,PPCA r=100,3.0,99.305,99.07,
+3,5,DINOv3,PPCA r=100,10.0,99.335,99.13,(iv)
+3,5,DINOv3,PPCA r=100,30.0,99.28,99.08,
+3,5,DINOv3,PPCA r=100,100.0,98.975,98.67,(ii) (iii)
+3,5,DINOv3,full covariance,0.03,99.07,98.76,(i) (v)
+3,5,DINOv3,full covariance,0.1,99.095,98.79,
+3,5,DINOv3,full covariance,0.3,99.175,98.89,
+3,5,DINOv3,full covariance,1.0,99.22,98.96,
+3,5,DINOv3,full covariance,3.0,99.27,99.04,(iv)
+3,5,DINOv3,full covariance,10.0,99.305,99.09,
+3,5,DINOv3,full covariance,30.0,99.275,99.07,
+3,5,DINOv3,full covariance,100.0,98.975,98.67,(ii) (iii)
+3,5,DINOv3,FeCAM,0.1,99.1,98.82,(i) (v)
+3,5,DINOv3,FeCAM,0.3,99.14,98.86,
+3,5,DINOv3,FeCAM,1.0,99.19,98.94,
+3,5,DINOv3,FeCAM,3.0,99.285,99.05,(iv)
+3,5,DINOv3,FeCAM,10.0,99.305,99.09,
+3,5,DINOv3,FeCAM,30.0,99.325,99.15,
+3,5,DINOv3,FeCAM,100.0,99.045,98.77,(ii) (iii)
+3,5,DINOv3,shared covariance,0.001,99.345,99.07,(i) (v)
+3,5,DINOv3,shared covariance,0.003,99.35,99.08,
+3,5,DINOv3,shared covariance,0.01,99.335,99.09,
+3,5,DINOv3,shared covariance,0.03,99.33,99.08,
+3,5,DINOv3,shared covariance,0.1,99.315,99.07,(iv)
+3,5,DINOv3,shared covariance,0.3,99.33,99.08,
+3,5,DINOv3,shared covariance,1.0,99.265,98.97,
+3,5,DINOv3,shared covariance,3.0,99.1,98.72,(ii) (iii)
+3,5,DINOv3,ridge,1e-05,99.285,98.99,(i) (v)
+3,5,DINOv3,ridge,3e-05,99.285,98.99,
+3,5,DINOv3,ridge,0.0001,99.285,98.99,
+3,5,DINOv3,ridge,0.0003,99.28,98.98,
+3,5,DINOv3,ridge,0.001,99.285,98.99,(iv)
+3,5,DINOv3,ridge,0.003,99.295,98.99,
+3,5,DINOv3,ridge,0.01,99.3,99.0,
+3,5,DINOv3,ridge,0.03,99.31,99.02,
+3,5,DINOv3,ridge,0.1,99.33,99.08,(ii) (iii)
+4,2,"ViT-B/16, adapted",PPCA r=20,0.0,97.3125,95.35,(i) (v)
+4,2,"ViT-B/16, adapted",PPCA r=20,0.03,97.3942,95.45,
+4,2,"ViT-B/16, adapted",PPCA r=20,0.1,97.578,95.69,
+4,2,"ViT-B/16, adapted",PPCA r=20,0.3,97.8922,96.09,
+4,2,"ViT-B/16, adapted",PPCA r=20,1.0,98.147,96.51,(iv)
+4,2,"ViT-B/16, adapted",PPCA r=20,3.0,98.302,96.76,
+4,2,"ViT-B/16, adapted",PPCA r=20,10.0,98.3968,96.88,
+4,2,"ViT-B/16, adapted",PPCA r=20,30.0,98.3872,96.84,
+4,2,"ViT-B/16, adapted",PPCA r=20,100.0,98.231,96.53,(ii) (iii)
+4,2,"ViT-B/16, adapted",PPCA r=100,0.0,97.1337,95.11,(i) (v)
+4,2,"ViT-B/16, adapted",PPCA r=100,0.03,97.434,95.52,
+4,2,"ViT-B/16, adapted",PPCA r=100,0.1,97.8095,96.01,
+4,2,"ViT-B/16, adapted",PPCA r=100,0.3,98.0658,96.45,
+4,2,"ViT-B/16, adapted",PPCA r=100,1.0,98.3022,96.79,(iv)
+4,2,"ViT-B/16, adapted",PPCA r=100,3.0,98.3743,96.98,
+4,2,"ViT-B/16, adapted",PPCA r=100,10.0,98.4072,96.99,
+4,2,"ViT-B/16, adapted",PPCA r=100,30.0,98.3535,96.83,
+4,2,"ViT-B/16, adapted",PPCA r=100,100.0,98.2428,96.56,(ii) (iii)
+4,2,"ViT-B/16, adapted",full covariance,0.03,98.095,96.2,(i) (v)
+4,2,"ViT-B/16, adapted",full covariance,0.1,98.1155,96.34,
+4,2,"ViT-B/16, adapted",full covariance,0.3,98.1642,96.45,
+4,2,"ViT-B/16, adapted",full covariance,1.0,98.2975,96.75,
+4,2,"ViT-B/16, adapted",full covariance,3.0,98.3792,97.0,(iv)
+4,2,"ViT-B/16, adapted",full covariance,10.0,98.3807,96.97,
+4,2,"ViT-B/16, adapted",full covariance,30.0,98.3412,96.81,
+4,2,"ViT-B/16, adapted",full covariance,100.0,98.2428,96.56,(ii) (iii)
+4,2,"ViT-B/16, adapted",FeCAM,0.1,96.8587,94.36,(i) (v)
+4,2,"ViT-B/16, adapted",FeCAM,0.3,97.1305,94.79,
+4,2,"ViT-B/16, adapted",FeCAM,1.0,97.4087,95.36,
+4,2,"ViT-B/16, adapted",FeCAM,3.0,97.8237,96.01,(iv)
+4,2,"ViT-B/16, adapted",FeCAM,10.0,98.1137,96.51,
+4,2,"ViT-B/16, adapted",FeCAM,30.0,98.197,96.56,
+4,2,"ViT-B/16, adapted",FeCAM,100.0,98.1508,96.35,(ii) (iii)
+4,2,"ViT-B/16, adapted",shared covariance,0.001,98.4785,97.33,(i) (v)
+4,2,"ViT-B/16, adapted",shared covariance,0.003,98.5032,97.32,
+4,2,"ViT-B/16, adapted",shared covariance,0.01,98.5467,97.3,
+4,2,"ViT-B/16, adapted",shared covariance,0.03,98.6005,97.34,
+4,2,"ViT-B/16, adapted",shared covariance,0.1,98.6645,97.41,(iv)
+4,2,"ViT-B/16, adapted",shared covariance,0.3,98.6763,97.39,
+4,2,"ViT-B/16, adapted",shared covariance,1.0,98.6793,97.28,
+4,2,"ViT-B/16, adapted",shared covariance,3.0,98.6372,97.19,(ii) (iii)
+4,2,"ViT-B/16, adapted",ridge,1e-05,98.461,97.28,(i) (v)
+4,2,"ViT-B/16, adapted",ridge,3e-05,98.461,97.28,
+4,2,"ViT-B/16, adapted",ridge,0.0001,98.461,97.28,
+4,2,"ViT-B/16, adapted",ridge,0.0003,98.476,97.28,(iv)
+4,2,"ViT-B/16, adapted",ridge,0.001,98.478,97.29,
+4,2,"ViT-B/16, adapted",ridge,0.003,98.5072,97.29,
+4,2,"ViT-B/16, adapted",ridge,0.01,98.5867,97.3,
+4,2,"ViT-B/16, adapted",ridge,0.03,98.6212,97.31,
+4,2,"ViT-B/16, adapted",ridge,0.1,98.6832,97.37,(ii) (iii)
+4,2,ViT-B/16,PPCA r=20,0.0,95.4833,92.55,(i) (v)
+4,2,ViT-B/16,PPCA r=20,0.03,95.633,92.79,
+4,2,ViT-B/16,PPCA r=20,0.1,95.939,93.22,
+4,2,ViT-B/16,PPCA r=20,0.3,96.5497,94.09,
+4,2,ViT-B/16,PPCA r=20,1.0,97.0578,94.76,(iv)
+4,2,ViT-B/16,PPCA r=20,3.0,97.2307,95.07,
+4,2,ViT-B/16,PPCA r=20,10.0,97.2525,95.2,
+4,2,ViT-B/16,PPCA r=20,30.0,97.1755,94.99,
+4,2,ViT-B/16,PPCA r=20,100.0,96.857,94.31,(ii) (iii)
+4,2,ViT-B/16,PPCA r=100,0.0,95.719,92.97,(i) (v)
+4,2,ViT-B/16,PPCA r=100,0.03,96.1313,93.54,
+4,2,ViT-B/16,PPCA r=100,0.1,96.7213,94.29,
+4,2,ViT-B/16,PPCA r=100,0.3,97.125,94.9,
+4,2,ViT-B/16,PPCA r=100,1.0,97.333,95.24,(iv)
+4,2,ViT-B/16,PPCA r=100,3.0,97.4355,95.39,
+4,2,ViT-B/16,PPCA r=100,10.0,97.3305,95.19,
+4,2,ViT-B/16,PPCA r=100,30.0,97.1598,94.97,
+4,2,ViT-B/16,PPCA r=100,100.0,96.8813,94.34,(ii) (iii)
+4,2,ViT-B/16,full covariance,0.03,96.999,94.47,(i) (v)
+4,2,ViT-B/16,full covariance,0.1,97.0842,94.75,
+4,2,ViT-B/16,full covariance,0.3,97.2185,94.93,
+4,2,ViT-B/16,full covariance,1.0,97.323,95.14,
+4,2,ViT-B/16,full covariance,3.0,97.3837,95.31,(iv)
+4,2,ViT-B/16,full covariance,10.0,97.3295,95.21,
+4,2,ViT-B/16,full covariance,30.0,97.1792,95.0,
+4,2,ViT-B/16,full covariance,100.0,96.8735,94.33,(ii) (iii)
+4,2,ViT-B/16,FeCAM,0.1,94.7723,91.27,(i) (v)
+4,2,ViT-B/16,FeCAM,0.3,95.027,91.61,
+4,2,ViT-B/16,FeCAM,1.0,95.8413,92.84,
+4,2,ViT-B/16,FeCAM,3.0,96.3612,93.66,(iv)
+4,2,ViT-B/16,FeCAM,10.0,96.8778,94.46,
+4,2,ViT-B/16,FeCAM,30.0,96.9178,94.46,
+4,2,ViT-B/16,FeCAM,100.0,96.7198,94.12,(ii) (iii)
+4,2,ViT-B/16,shared covariance,0.001,97.6637,95.91,
+4,2,ViT-B/16,shared covariance,0.003,97.712,95.91,
+4,2,ViT-B/16,shared covariance,0.01,97.7297,95.94,(i) (v)
+4,2,ViT-B/16,shared covariance,0.03,97.7863,95.94,
+4,2,ViT-B/16,shared covariance,0.1,97.8097,95.94,
+4,2,ViT-B/16,shared covariance,0.3,97.9265,96.07,(iv)
+4,2,ViT-B/16,shared covariance,1.0,97.8597,95.94,
+4,2,ViT-B/16,shared covariance,3.0,97.7375,95.65,(ii) (iii)
+4,2,ViT-B/16,ridge,1e-05,97.6158,95.95,
+4,2,ViT-B/16,ridge,3e-05,97.6158,95.95,
+4,2,ViT-B/16,ridge,0.0001,97.6158,95.95,
+4,2,ViT-B/16,ridge,0.0003,97.6158,95.95,
+4,2,ViT-B/16,ridge,0.001,97.6883,95.95,
+4,2,ViT-B/16,ridge,0.003,97.7278,95.96,
+4,2,ViT-B/16,ridge,0.01,97.764,96.02,(i) (v)
+4,2,ViT-B/16,ridge,0.03,97.8355,96.04,(iv)
+4,2,ViT-B/16,ridge,0.1,97.9152,96.08,(ii) (iii)
+4,2,DINOv3,PPCA r=20,0.0,98.4003,96.46,(i)
+4,2,DINOv3,PPCA r=20,0.03,98.5338,96.79,
+4,2,DINOv3,PPCA r=20,0.1,98.7915,97.32,
+4,2,DINOv3,PPCA r=20,0.3,99.102,98.06,
+4,2,DINOv3,PPCA r=20,1.0,99.3765,98.67,(iv)
+4,2,DINOv3,PPCA r=20,3.0,99.4257,98.82,(v)
+4,2,DINOv3,PPCA r=20,10.0,99.4427,98.88,
+4,2,DINOv3,PPCA r=20,30.0,99.4302,98.98,
+4,2,DINOv3,PPCA r=20,100.0,99.2148,98.62,(ii) (iii)
+4,2,DINOv3,PPCA r=100,0.0,99.0698,98.07,(i)
+4,2,DINOv3,PPCA r=100,0.03,99.1875,98.35,
+4,2,DINOv3,PPCA r=100,0.1,99.3135,98.63,
+4,2,DINOv3,PPCA r=100,0.3,99.353,98.74,
+4,2,DINOv3,PPCA r=100,1.0,99.4203,98.86,(iv)
+4,2,DINOv3,PPCA r=100,3.0,99.4763,98.94,(v)
+4,2,DINOv3,PPCA r=100,10.0,99.4558,98.95,
+4,2,DINOv3,PPCA r=100,30.0,99.4228,98.96,
+4,2,DINOv3,PPCA r=100,100.0,99.2188,98.64,(ii) (iii)
+4,2,DINOv3,full covariance,0.03,99.345,98.65,(i) (v)
+4,2,DINOv3,full covariance,0.1,99.3688,98.69,(iv)
+4,2,DINOv3,full covariance,0.3,99.3728,98.71,(ii) (iii)
+4,2,DINOv3,full covariance,1.0,99.4093,98.78,
+4,2,DINOv3,full covariance,3.0,99.458,98.89,
+4,2,DINOv3,full covariance,10.0,99.4552,98.93,
+4,2,DINOv3,full covariance,30.0,99.4407,98.97,
+4,2,DINOv3,full covariance,100.0,99.2188,98.64,
+4,2,DINOv3,FeCAM,0.1,99.3542,98.7,(i) (v)
+4,2,DINOv3,FeCAM,0.3,99.387,98.76,
+4,2,DINOv3,FeCAM,1.0,99.4235,98.83,(iv)
+4,2,DINOv3,FeCAM,3.0,99.4735,98.93,(ii) (iii)
+4,2,DINOv3,FeCAM,10.0,99.5073,99.02,
+4,2,DINOv3,FeCAM,30.0,99.4505,98.99,
+4,2,DINOv3,FeCAM,100.0,99.2833,98.75,
+4,2,DINOv3,shared covariance,0.001,99.4305,98.94,(i) (v)
+4,2,DINOv3,shared covariance,0.003,99.4227,98.93,
+4,2,DINOv3,shared covariance,0.01,99.4302,98.93,
+4,2,DINOv3,shared covariance,0.03,99.4585,98.93,(iv)
+4,2,DINOv3,shared covariance,0.1,99.479,98.97,
+4,2,DINOv3,shared covariance,0.3,99.481,98.98,(ii) (iii)
+4,2,DINOv3,shared covariance,1.0,99.4527,98.93,
+4,2,DINOv3,shared covariance,3.0,99.356,98.73,
+4,2,DINOv3,ridge,1e-05,98.941,98.93,(i) (v)
+4,2,DINOv3,ridge,3e-05,99.111,98.93,
+4,2,DINOv3,ridge,0.0001,99.361,98.93,
+4,2,DINOv3,ridge,0.0003,99.403,98.94,
+4,2,DINOv3,ridge,0.001,99.431,98.93,(iv)
+4,2,DINOv3,ridge,0.003,99.4205,98.94,
+4,2,DINOv3,ridge,0.01,99.4318,98.93,
+4,2,DINOv3,ridge,0.03,99.4843,98.98,
+4,2,DINOv3,ridge,0.1,99.4902,98.98,(ii) (iii)
+4,5,"ViT-B/16, adapted",PPCA r=20,0.0,98.245,97.01,(i)
+4,5,"ViT-B/16, adapted",PPCA r=20,0.03,98.34,97.18,
+4,5,"ViT-B/16, adapted",PPCA r=20,0.1,98.49,97.44,
+4,5,"ViT-B/16, adapted",PPCA r=20,0.3,98.66,97.76,
+4,5,"ViT-B/16, adapted",PPCA r=20,1.0,98.83,98.1,(iv)
+4,5,"ViT-B/16, adapted",PPCA r=20,3.0,98.86,98.18,(v)
+4,5,"ViT-B/16, adapted",PPCA r=20,10.0,98.84,98.14,
+4,5,"ViT-B/16, adapted",PPCA r=20,30.0,98.745,97.97,
+4,5,"ViT-B/16, adapted",PPCA r=20,100.0,98.63,97.72,(ii) (iii)
+4,5,"ViT-B/16, adapted",PPCA r=100,0.0,98.185,96.93,(i)
+4,5,"ViT-B/16, adapted",PPCA r=100,0.03,98.37,97.28,
+4,5,"ViT-B/16, adapted",PPCA r=100,0.1,98.535,97.57,
+4,5,"ViT-B/16, adapted",PPCA r=100,0.3,98.7,97.86,
+4,5,"ViT-B/16, adapted",PPCA r=100,1.0,98.85,98.12,(iv)
+4,5,"ViT-B/16, adapted",PPCA r=100,3.0,98.895,98.21,
+4,5,"ViT-B/16, adapted",PPCA r=100,10.0,98.885,98.19,(v)
+4,5,"ViT-B/16, adapted",PPCA r=100,30.0,98.755,97.97,
+4,5,"ViT-B/16, adapted",PPCA r=100,100.0,98.645,97.73,(ii) (iii)
+4,5,"ViT-B/16, adapted",full covariance,0.03,98.68,97.8,(i)
+4,5,"ViT-B/16, adapted",full covariance,0.1,98.73,97.92,(iv)
+4,5,"ViT-B/16, adapted",full covariance,0.3,98.73,97.94,(ii) (iii)
+4,5,"ViT-B/16, adapted",full covariance,1.0,98.825,98.05,
+4,5,"ViT-B/16, adapted",full covariance,3.0,98.87,98.18,
+4,5,"ViT-B/16, adapted",full covariance,10.0,98.875,98.17,(v)
+4,5,"ViT-B/16, adapted",full covariance,30.0,98.755,97.97,
+4,5,"ViT-B/16, adapted",full covariance,100.0,98.64,97.72,
+4,5,"ViT-B/16, adapted",FeCAM,0.1,98.32,97.3,(i)
+4,5,"ViT-B/16, adapted",FeCAM,0.3,98.43,97.44,
+4,5,"ViT-B/16, adapted",FeCAM,1.0,98.595,97.69,
+4,5,"ViT-B/16, adapted",FeCAM,3.0,98.665,97.89,(iv)
+4,5,"ViT-B/16, adapted",FeCAM,10.0,98.765,98.01,
+4,5,"ViT-B/16, adapted",FeCAM,30.0,98.695,97.85,(v)
+4,5,"ViT-B/16, adapted",FeCAM,100.0,98.595,97.65,(ii) (iii)
+4,5,"ViT-B/16, adapted",shared covariance,0.001,98.85,98.12,
+4,5,"ViT-B/16, adapted",shared covariance,0.003,98.85,98.12,
+4,5,"ViT-B/16, adapted",shared covariance,0.01,98.86,98.12,
+4,5,"ViT-B/16, adapted",shared covariance,0.03,98.875,98.15,
+4,5,"ViT-B/16, adapted",shared covariance,0.1,98.88,98.16,
+4,5,"ViT-B/16, adapted",shared covariance,0.3,98.86,98.14,(i)
+4,5,"ViT-B/16, adapted",shared covariance,1.0,98.795,98.01,(iv)
+4,5,"ViT-B/16, adapted",shared covariance,3.0,98.73,97.92,(ii) (iii) (v)
+4,5,"ViT-B/16, adapted",ridge,1e-05,98.86,98.16,
+4,5,"ViT-B/16, adapted",ridge,3e-05,98.86,98.16,
+4,5,"ViT-B/16, adapted",ridge,0.0001,98.86,98.16,
+4,5,"ViT-B/16, adapted",ridge,0.0003,98.86,98.16,
+4,5,"ViT-B/16, adapted",ridge,0.001,98.86,98.16,
+4,5,"ViT-B/16, adapted",ridge,0.003,98.87,98.18,
+4,5,"ViT-B/16, adapted",ridge,0.01,98.87,98.18,
+4,5,"ViT-B/16, adapted",ridge,0.03,98.89,98.16,(i)
+4,5,"ViT-B/16, adapted",ridge,0.1,98.88,98.18,(ii) (iii) (iv) (v)
+4,5,ViT-B/16,PPCA r=20,0.0,94.825,92.55,(i)
+4,5,ViT-B/16,PPCA r=20,0.03,94.955,92.77,
+4,5,ViT-B/16,PPCA r=20,0.1,95.265,93.21,
+4,5,ViT-B/16,PPCA r=20,0.3,95.795,94.05,
+4,5,ViT-B/16,PPCA r=20,1.0,96.295,94.75,(iv)
+4,5,ViT-B/16,PPCA r=20,3.0,96.535,95.07,(v)
+4,5,ViT-B/16,PPCA r=20,10.0,96.59,95.22,(ii)
+4,5,ViT-B/16,PPCA r=20,30.0,96.455,94.99,(iii)
+4,5,ViT-B/16,PPCA r=20,100.0,96.115,94.37,
+4,5,ViT-B/16,PPCA r=100,0.0,95.105,92.97,(i)
+4,5,ViT-B/16,PPCA r=100,0.03,95.5,93.52,(ii)
+4,5,ViT-B/16,PPCA r=100,0.1,96.04,94.26,
+4,5,ViT-B/16,PPCA r=100,0.3,96.46,94.88,(v)
+4,5,ViT-B/16,PPCA r=100,1.0,96.675,95.23,(iv)
+4,5,ViT-B/16,PPCA r=100,3.0,96.765,95.39,
+4,5,ViT-B/16,PPCA r=100,10.0,96.655,95.19,
+4,5,ViT-B/16,PPCA r=100,30.0,96.48,95.02,(iii)
+4,5,ViT-B/16,PPCA r=100,100.0,96.12,94.36,
+4,5,ViT-B/16,full covariance,0.03,96.235,94.47,
+4,5,ViT-B/16,full covariance,0.1,96.365,94.75,
+4,5,ViT-B/16,full covariance,0.3,96.475,94.91,(i) (v)
+4,5,ViT-B/16,full covariance,1.0,96.605,95.13,(iv)
+4,5,ViT-B/16,full covariance,3.0,96.685,95.31,(ii)
+4,5,ViT-B/16,full covariance,10.0,96.675,95.21,
+4,5,ViT-B/16,full covariance,30.0,96.485,95.01,(iii)
+4,5,ViT-B/16,full covariance,100.0,96.12,94.36,
+4,5,ViT-B/16,FeCAM,0.1,93.605,91.27,
+4,5,ViT-B/16,FeCAM,0.3,93.895,91.61,
+4,5,ViT-B/16,FeCAM,1.0,94.83,92.84,
+4,5,ViT-B/16,FeCAM,3.0,95.45,93.66,(i) (iv)
+4,5,ViT-B/16,FeCAM,10.0,96.11,94.46,
+4,5,ViT-B/16,FeCAM,30.0,96.17,94.46,(ii) (v)
+4,5,ViT-B/16,FeCAM,100.0,95.96,94.12,(iii)
+4,5,ViT-B/16,shared covariance,0.001,97.235,95.91,(i)
+4,5,ViT-B/16,shared covariance,0.003,97.235,95.91,
+4,5,ViT-B/16,shared covariance,0.01,97.26,95.94,
+4,5,ViT-B/16,shared covariance,0.03,97.28,95.94,
+4,5,ViT-B/16,shared covariance,0.1,97.28,95.94,(iv)
+4,5,ViT-B/16,shared covariance,0.3,97.345,96.07,(ii) (v)
+4,5,ViT-B/16,shared covariance,1.0,97.25,95.94,
+4,5,ViT-B/16,shared covariance,3.0,97.055,95.65,(iii)
+4,5,ViT-B/16,ridge,1e-05,97.265,95.95,(i)
+4,5,ViT-B/16,ridge,3e-05,97.265,95.95,
+4,5,ViT-B/16,ridge,0.0001,97.265,95.95,
+4,5,ViT-B/16,ridge,0.0003,97.265,95.95,
+4,5,ViT-B/16,ridge,0.001,97.265,95.95,(iv)
+4,5,ViT-B/16,ridge,0.003,97.27,95.96,(ii)
+4,5,ViT-B/16,ridge,0.01,97.33,96.02,
+4,5,ViT-B/16,ridge,0.03,97.32,96.04,
+4,5,ViT-B/16,ridge,0.1,97.39,96.08,(iii) (v)
+4,5,DINOv3,PPCA r=20,0.0,97.84,96.46,
+4,5,DINOv3,PPCA r=20,0.03,98.01,96.76,
+4,5,DINOv3,PPCA r=20,0.1,98.345,97.27,
+4,5,DINOv3,PPCA r=20,0.3,98.76,97.98,
+4,5,DINOv3,PPCA r=20,1.0,99.18,98.66,(i)
+4,5,DINOv3,PPCA r=20,3.0,99.275,98.83,
+4,5,DINOv3,PPCA r=20,10.0,99.32,98.88,(iv)
+4,5,DINOv3,PPCA r=20,30.0,99.31,98.96,(v)
+4,5,DINOv3,PPCA r=20,100.0,99.115,98.67,(ii) (iii)
+4,5,DINOv3,PPCA r=100,0.0,98.715,98.07,
+4,5,DINOv3,PPCA r=100,0.03,98.87,98.34,
+4,5,DINOv3,PPCA r=100,0.1,99.08,98.62,
+4,5,DINOv3,PPCA r=100,0.3,99.145,98.73,(i)
+4,5,DINOv3,PPCA r=100,1.0,99.235,98.85,
+4,5,DINOv3,PPCA r=100,3.0,99.315,98.93,
+4,5,DINOv3,PPCA r=100,10.0,99.32,98.92,(iv) (v)
+4,5,DINOv3,PPCA r=100,30.0,99.315,98.95,
+4,5,DINOv3,PPCA r=100,100.0,99.11,98.66,(ii) (iii)
+4,5,DINOv3,full covariance,0.03,99.14,98.64,(i)
+4,5,DINOv3,full covariance,0.1,99.16,98.7,
+4,5,DINOv3,full covariance,0.3,99.155,98.71,
+4,5,DINOv3,full covariance,1.0,99.205,98.77,
+4,5,DINOv3,full covariance,3.0,99.29,98.88,(iv)
+4,5,DINOv3,full covariance,10.0,99.305,98.91,(v)
+4,5,DINOv3,full covariance,30.0,99.32,98.96,
+4,5,DINOv3,full covariance,100.0,99.12,98.66,(ii) (iii)
+4,5,DINOv3,FeCAM,0.1,99.14,98.7,(i)
+4,5,DINOv3,FeCAM,0.3,99.19,98.76,
+4,5,DINOv3,FeCAM,1.0,99.235,98.83,
+4,5,DINOv3,FeCAM,3.0,99.315,98.93,(iv)
+4,5,DINOv3,FeCAM,10.0,99.38,99.02,
+4,5,DINOv3,FeCAM,30.0,99.335,98.99,(v)
+4,5,DINOv3,FeCAM,100.0,99.175,98.75,(ii) (iii)
+4,5,DINOv3,shared covariance,0.001,99.28,98.94,(i)
+4,5,DINOv3,shared covariance,0.003,99.275,98.93,
+4,5,DINOv3,shared covariance,0.01,99.285,98.93,
+4,5,DINOv3,shared covariance,0.03,99.285,98.93,
+4,5,DINOv3,shared covariance,0.1,99.305,98.97,(iv)
+4,5,DINOv3,shared covariance,0.3,99.32,98.98,
+4,5,DINOv3,shared covariance,1.0,99.295,98.93,(v)
+4,5,DINOv3,shared covariance,3.0,99.205,98.73,(ii) (iii)
+4,5,DINOv3,ridge,1e-05,99.285,98.93,(i)
+4,5,DINOv3,ridge,3e-05,99.285,98.93,
+4,5,DINOv3,ridge,0.0001,99.285,98.93,
+4,5,DINOv3,ridge,0.0003,99.29,98.94,
+4,5,DINOv3,ridge,0.001,99.285,98.93,(iv)
+4,5,DINOv3,ridge,0.003,99.29,98.94,
+4,5,DINOv3,ridge,0.01,99.295,98.93,
+4,5,DINOv3,ridge,0.03,99.33,98.98,
+4,5,DINOv3,ridge,0.1,99.33,98.98,(ii) (iii) (v)
+5,2,"ViT-B/16, adapted",PPCA r=20,0.0,96.332,94.36,(i) (v)
+5,2,"ViT-B/16, adapted",PPCA r=20,0.03,96.4367,94.5,
+5,2,"ViT-B/16, adapted",PPCA r=20,0.1,96.606,94.88,
+5,2,"ViT-B/16, adapted",PPCA r=20,0.3,96.9053,95.46,
+5,2,"ViT-B/16, adapted",PPCA r=20,1.0,97.1477,95.98,(iv)
+5,2,"ViT-B/16, adapted",PPCA r=20,3.0,97.2288,96.09,
+5,2,"ViT-B/16, adapted",PPCA r=20,10.0,97.3602,96.28,
+5,2,"ViT-B/16, adapted",PPCA r=20,30.0,97.2093,96.03,
+5,2,"ViT-B/16, adapted",PPCA r=20,100.0,97.0372,95.64,(ii) (iii)
+5,2,"ViT-B/16, adapted",PPCA r=100,0.0,96.2003,94.16,(i) (v)
+5,2,"ViT-B/16, adapted",PPCA r=100,0.03,96.4655,94.69,
+5,2,"ViT-B/16, adapted",PPCA r=100,0.1,96.7757,95.27,
+5,2,"ViT-B/16, adapted",PPCA r=100,0.3,97.1222,95.89,
+5,2,"ViT-B/16, adapted",PPCA r=100,1.0,97.38,96.3,(iv)
+5,2,"ViT-B/16, adapted",PPCA r=100,3.0,97.476,96.48,
+5,2,"ViT-B/16, adapted",PPCA r=100,10.0,97.446,96.43,
+5,2,"ViT-B/16, adapted",PPCA r=100,30.0,97.2823,96.12,
+5,2,"ViT-B/16, adapted",PPCA r=100,100.0,97.0273,95.62,(ii) (iii)
+5,2,"ViT-B/16, adapted",full covariance,0.03,96.8978,95.51,(i) (v)
+5,2,"ViT-B/16, adapted",full covariance,0.1,97.0375,95.75,
+5,2,"ViT-B/16, adapted",full covariance,0.3,97.1972,95.99,
+5,2,"ViT-B/16, adapted",full covariance,1.0,97.3755,96.24,
+5,2,"ViT-B/16, adapted",full covariance,3.0,97.4635,96.43,(iv)
+5,2,"ViT-B/16, adapted",full covariance,10.0,97.446,96.43,
+5,2,"ViT-B/16, adapted",full covariance,30.0,97.2803,96.11,
+5,2,"ViT-B/16, adapted",full covariance,100.0,97.0332,95.62,(ii) (iii)
+5,2,"ViT-B/16, adapted",FeCAM,0.1,95.207,92.96,(i) (v)
+5,2,"ViT-B/16, adapted",FeCAM,0.3,95.5542,93.45,
+5,2,"ViT-B/16, adapted",FeCAM,1.0,96.0992,94.3,
+5,2,"ViT-B/16, adapted",FeCAM,3.0,96.6068,95.08,(iv)
+5,2,"ViT-B/16, adapted",FeCAM,10.0,97.0078,95.66,
+5,2,"ViT-B/16, adapted",FeCAM,30.0,97.051,95.73,
+5,2,"ViT-B/16, adapted",FeCAM,100.0,96.8708,95.4,(ii) (iii)
+5,2,"ViT-B/16, adapted",shared covariance,0.001,97.5845,96.76,(i) (v)
+5,2,"ViT-B/16, adapted",shared covariance,0.003,97.5842,96.75,
+5,2,"ViT-B/16, adapted",shared covariance,0.01,97.5925,96.75,
+5,2,"ViT-B/16, adapted",shared covariance,0.03,97.6212,96.81,
+5,2,"ViT-B/16, adapted",shared covariance,0.1,97.646,96.78,(iv)
+5,2,"ViT-B/16, adapted",shared covariance,0.3,97.657,96.76,
+5,2,"ViT-B/16, adapted",shared covariance,1.0,97.6695,96.76,
+5,2,"ViT-B/16, adapted",shared covariance,3.0,97.5315,96.52,(ii) (iii)
+5,2,"ViT-B/16, adapted",ridge,1e-05,97.5908,96.8,(i) (v)
+5,2,"ViT-B/16, adapted",ridge,3e-05,97.5908,96.8,
+5,2,"ViT-B/16, adapted",ridge,0.0001,97.5908,96.8,
+5,2,"ViT-B/16, adapted",ridge,0.0003,97.5908,96.8,
+5,2,"ViT-B/16, adapted",ridge,0.001,97.5928,96.81,(iv)
+5,2,"ViT-B/16, adapted",ridge,0.003,97.604,96.82,
+5,2,"ViT-B/16, adapted",ridge,0.01,97.6417,96.85,
+5,2,"ViT-B/16, adapted",ridge,0.03,97.6732,96.87,
+5,2,"ViT-B/16, adapted",ridge,0.1,97.709,96.92,(ii) (iii)
+5,2,ViT-B/16,PPCA r=20,0.0,95.366,92.78,(i) (v)
+5,2,ViT-B/16,PPCA r=20,0.03,95.4822,92.99,
+5,2,ViT-B/16,PPCA r=20,0.1,95.7577,93.53,
+5,2,ViT-B/16,PPCA r=20,0.3,96.202,94.31,
+5,2,ViT-B/16,PPCA r=20,1.0,96.5438,94.99,(iv)
+5,2,ViT-B/16,PPCA r=20,3.0,96.6633,95.15,
+5,2,ViT-B/16,PPCA r=20,10.0,96.7493,95.23,
+5,2,ViT-B/16,PPCA r=20,30.0,96.6515,95.07,
+5,2,ViT-B/16,PPCA r=20,100.0,96.2307,94.37,(ii) (iii)
+5,2,ViT-B/16,PPCA r=100,0.0,95.3613,92.79,(i) (v)
+5,2,ViT-B/16,PPCA r=100,0.03,95.6847,93.39,
+5,2,ViT-B/16,PPCA r=100,0.1,96.0175,94.0,
+5,2,ViT-B/16,PPCA r=100,0.3,96.4218,94.78,
+5,2,ViT-B/16,PPCA r=100,1.0,96.6727,95.23,(iv)
+5,2,ViT-B/16,PPCA r=100,3.0,96.8395,95.41,
+5,2,ViT-B/16,PPCA r=100,10.0,96.7847,95.29,
+5,2,ViT-B/16,PPCA r=100,30.0,96.6195,95.01,
+5,2,ViT-B/16,PPCA r=100,100.0,96.2477,94.38,(ii) (iii)
+5,2,ViT-B/16,full covariance,0.03,96.267,94.51,(i) (v)
+5,2,ViT-B/16,full covariance,0.1,96.4647,94.79,
+5,2,ViT-B/16,full covariance,0.3,96.667,95.16,
+5,2,ViT-B/16,full covariance,1.0,96.755,95.25,
+5,2,ViT-B/16,full covariance,3.0,96.8537,95.41,(iv)
+5,2,ViT-B/16,full covariance,10.0,96.8173,95.32,
+5,2,ViT-B/16,full covariance,30.0,96.608,94.99,
+5,2,ViT-B/16,full covariance,100.0,96.2477,94.38,(ii) (iii)
+5,2,ViT-B/16,FeCAM,0.1,93.6848,91.02,(i) (v)
+5,2,ViT-B/16,FeCAM,0.3,94.2817,91.65,
+5,2,ViT-B/16,FeCAM,1.0,94.8705,92.49,
+5,2,ViT-B/16,FeCAM,3.0,95.8378,93.81,(iv)
+5,2,ViT-B/16,FeCAM,10.0,96.193,94.34,
+5,2,ViT-B/16,FeCAM,30.0,96.2378,94.36,
+5,2,ViT-B/16,FeCAM,100.0,95.9755,94.04,(ii) (iii)
+5,2,ViT-B/16,shared covariance,0.001,97.0232,95.97,(i) (v)
+5,2,ViT-B/16,shared covariance,0.003,97.0312,95.96,
+5,2,ViT-B/16,shared covariance,0.01,97.0723,96.02,
+5,2,ViT-B/16,shared covariance,0.03,97.0928,96.01,
+5,2,ViT-B/16,shared covariance,0.1,97.1825,96.1,(iv)
+5,2,ViT-B/16,shared covariance,0.3,97.2355,96.19,
+5,2,ViT-B/16,shared covariance,1.0,97.198,96.04,
+5,2,ViT-B/16,shared covariance,3.0,97.005,95.7,(ii) (iii)
+5,2,ViT-B/16,ridge,1e-05,97.0363,96.09,(i) (v)
+5,2,ViT-B/16,ridge,3e-05,97.0363,96.09,
+5,2,ViT-B/16,ridge,0.0001,97.0363,96.09,
+5,2,ViT-B/16,ridge,0.0003,97.0513,96.09,
+5,2,ViT-B/16,ridge,0.001,97.0497,96.09,(iv)
+5,2,ViT-B/16,ridge,0.003,97.082,96.11,
+5,2,ViT-B/16,ridge,0.01,97.1142,96.1,
+5,2,ViT-B/16,ridge,0.03,97.1852,96.13,
+5,2,ViT-B/16,ridge,0.1,97.22,96.15,(ii) (iii)
+5,2,DINOv3,PPCA r=20,0.0,96.9908,96.35,(i) (v)
+5,2,DINOv3,PPCA r=20,0.03,97.3035,96.73,
+5,2,DINOv3,PPCA r=20,0.1,97.7042,97.25,
+5,2,DINOv3,PPCA r=20,0.3,98.397,98.06,
+5,2,DINOv3,PPCA r=20,1.0,98.9132,98.72,(iv)
+5,2,DINOv3,PPCA r=20,3.0,99.0835,98.93,
+5,2,DINOv3,PPCA r=20,10.0,99.195,99.05,
+5,2,DINOv3,PPCA r=20,30.0,99.1665,99.07,
+5,2,DINOv3,PPCA r=20,100.0,98.7943,98.58,(ii) (iii)
+5,2,DINOv3,PPCA r=100,0.0,98.2563,97.89,(i) (v)
+5,2,DINOv3,PPCA r=100,0.03,98.4772,98.19,
+5,2,DINOv3,PPCA r=100,0.1,98.6887,98.46,
+5,2,DINOv3,PPCA r=100,0.3,98.9232,98.67,
+5,2,DINOv3,PPCA r=100,1.0,99.0397,98.84,(iv)
+5,2,DINOv3,PPCA r=100,3.0,99.1052,98.93,
+5,2,DINOv3,PPCA r=100,10.0,99.112,98.96,
+5,2,DINOv3,PPCA r=100,30.0,99.0913,98.99,
+5,2,DINOv3,PPCA r=100,100.0,98.7743,98.58,(ii) (iii)
+5,2,DINOv3,full covariance,0.03,98.9918,98.73,(i) (v)
+5,2,DINOv3,full covariance,0.1,98.9682,98.72,
+5,2,DINOv3,full covariance,0.3,98.9838,98.74,
+5,2,DINOv3,full covariance,1.0,99.0313,98.79,
+5,2,DINOv3,full covariance,3.0,99.0975,98.9,(iv)
+5,2,DINOv3,full covariance,10.0,99.1405,98.99,
+5,2,DINOv3,full covariance,30.0,99.0913,98.99,
+5,2,DINOv3,full covariance,100.0,98.7743,98.58,(ii) (iii)
+5,2,DINOv3,FeCAM,0.1,99.022,98.76,(i) (v)
+5,2,DINOv3,FeCAM,0.3,99.1005,98.84,
+5,2,DINOv3,FeCAM,1.0,99.1325,98.9,
+5,2,DINOv3,FeCAM,3.0,99.1838,98.99,(iv)
+5,2,DINOv3,FeCAM,10.0,99.2347,99.09,
+5,2,DINOv3,FeCAM,30.0,99.2433,99.1,
+5,2,DINOv3,FeCAM,100.0,98.954,98.77,(ii) (iii)
+5,2,DINOv3,shared covariance,0.001,99.1085,98.98,(i) (v)
+5,2,DINOv3,shared covariance,0.003,99.124,98.97,
+5,2,DINOv3,shared covariance,0.01,99.1398,98.97,
+5,2,DINOv3,shared covariance,0.03,99.142,98.96,
+5,2,DINOv3,shared covariance,0.1,99.1767,98.95,(iv)
+5,2,DINOv3,shared covariance,0.3,99.1542,98.95,
+5,2,DINOv3,shared covariance,1.0,99.1083,98.85,
+5,2,DINOv3,shared covariance,3.0,98.9837,98.61,(ii) (iii)
+5,2,DINOv3,ridge,1e-05,98.86,99.0,(i) (v)
+5,2,DINOv3,ridge,3e-05,98.95,99.0,
+5,2,DINOv3,ridge,0.0001,99.06,99.0,
+5,2,DINOv3,ridge,0.0003,99.08,99.0,
+5,2,DINOv3,ridge,0.001,99.09,99.0,(iv)
+5,2,DINOv3,ridge,0.003,99.1282,99.02,
+5,2,DINOv3,ridge,0.01,99.1503,99.01,
+5,2,DINOv3,ridge,0.03,99.1778,99.01,
+5,2,DINOv3,ridge,0.1,99.1945,99.06,(ii) (iii)
+5,5,"ViT-B/16, adapted",PPCA r=20,0.0,98.01,97.02,(i)
+5,5,"ViT-B/16, adapted",PPCA r=20,0.03,98.07,97.16,
+5,5,"ViT-B/16, adapted",PPCA r=20,0.1,98.24,97.44,
+5,5,"ViT-B/16, adapted",PPCA r=20,0.3,98.395,97.71,
+5,5,"ViT-B/16, adapted",PPCA r=20,1.0,98.545,98.01,(iv)
+5,5,"ViT-B/16, adapted",PPCA r=20,3.0,98.635,98.19,
+5,5,"ViT-B/16, adapted",PPCA r=20,10.0,98.7,98.28,
+5,5,"ViT-B/16, adapted",PPCA r=20,30.0,98.66,98.2,(ii) (v)
+5,5,"ViT-B/16, adapted",PPCA r=20,100.0,98.57,98.04,(iii)
+5,5,"ViT-B/16, adapted",PPCA r=100,0.0,98.075,97.23,
+5,5,"ViT-B/16, adapted",PPCA r=100,0.03,98.19,97.38,
+5,5,"ViT-B/16, adapted",PPCA r=100,0.1,98.33,97.66,(i)
+5,5,"ViT-B/16, adapted",PPCA r=100,0.3,98.57,98.02,
+5,5,"ViT-B/16, adapted",PPCA r=100,1.0,98.715,98.27,
+5,5,"ViT-B/16, adapted",PPCA r=100,3.0,98.745,98.33,(iv)
+5,5,"ViT-B/16, adapted",PPCA r=100,10.0,98.71,98.26,
+5,5,"ViT-B/16, adapted",PPCA r=100,30.0,98.675,98.19,(ii) (v)
+5,5,"ViT-B/16, adapted",PPCA r=100,100.0,98.565,98.05,(iii)
+5,5,"ViT-B/16, adapted",full covariance,0.03,98.58,98.02,(i)
+5,5,"ViT-B/16, adapted",full covariance,0.1,98.62,98.06,
+5,5,"ViT-B/16, adapted",full covariance,0.3,98.65,98.16,
+5,5,"ViT-B/16, adapted",full covariance,1.0,98.71,98.28,
+5,5,"ViT-B/16, adapted",full covariance,3.0,98.74,98.3,(iv)
+5,5,"ViT-B/16, adapted",full covariance,10.0,98.72,98.28,
+5,5,"ViT-B/16, adapted",full covariance,30.0,98.675,98.19,(ii) (v)
+5,5,"ViT-B/16, adapted",full covariance,100.0,98.565,98.05,(iii)
+5,5,"ViT-B/16, adapted",FeCAM,0.1,98.115,97.45,
+5,5,"ViT-B/16, adapted",FeCAM,0.3,98.155,97.49,
+5,5,"ViT-B/16, adapted",FeCAM,1.0,98.28,97.72,
+5,5,"ViT-B/16, adapted",FeCAM,3.0,98.455,97.99,(i) (iv)
+5,5,"ViT-B/16, adapted",FeCAM,10.0,98.505,98.05,
+5,5,"ViT-B/16, adapted",FeCAM,30.0,98.505,98.03,(ii) (v)
+5,5,"ViT-B/16, adapted",FeCAM,100.0,98.48,97.9,(iii)
+5,5,"ViT-B/16, adapted",shared covariance,0.001,98.715,98.31,
+5,5,"ViT-B/16, adapted",shared covariance,0.003,98.715,98.31,
+5,5,"ViT-B/16, adapted",shared covariance,0.01,98.73,98.32,
+5,5,"ViT-B/16, adapted",shared covariance,0.03,98.755,98.37,
+5,5,"ViT-B/16, adapted",shared covariance,0.1,98.725,98.33,(iv)
+5,5,"ViT-B/16, adapted",shared covariance,0.3,98.725,98.29,(i)
+5,5,"ViT-B/16, adapted",shared covariance,1.0,98.675,98.21,(v)
+5,5,"ViT-B/16, adapted",shared covariance,3.0,98.6,98.08,(ii) (iii)
+5,5,"ViT-B/16, adapted",ridge,1e-05,98.715,98.31,(i)
+5,5,"ViT-B/16, adapted",ridge,3e-05,98.715,98.31,
+5,5,"ViT-B/16, adapted",ridge,0.0001,98.715,98.31,
+5,5,"ViT-B/16, adapted",ridge,0.0003,98.71,98.3,
+5,5,"ViT-B/16, adapted",ridge,0.001,98.71,98.3,(iv)
+5,5,"ViT-B/16, adapted",ridge,0.003,98.72,98.3,
+5,5,"ViT-B/16, adapted",ridge,0.01,98.715,98.31,
+5,5,"ViT-B/16, adapted",ridge,0.03,98.735,98.31,
+5,5,"ViT-B/16, adapted",ridge,0.1,98.75,98.36,(ii) (iii) (v)
+5,5,ViT-B/16,PPCA r=20,0.0,94.08,92.78,
+5,5,ViT-B/16,PPCA r=20,0.03,94.245,93.01,
+5,5,ViT-B/16,PPCA r=20,0.1,94.71,93.6,
+5,5,ViT-B/16,PPCA r=20,0.3,95.39,94.38,
+5,5,ViT-B/16,PPCA r=20,1.0,95.94,95.0,
+5,5,ViT-B/16,PPCA r=20,3.0,96.075,95.17,(i) (ii)
+5,5,ViT-B/16,PPCA r=20,10.0,96.085,95.25,(iv) (v)
+5,5,ViT-B/16,PPCA r=20,30.0,95.88,95.06,(iii)
+5,5,ViT-B/16,PPCA r=20,100.0,95.37,94.38,
+5,5,ViT-B/16,PPCA r=100,0.0,94.045,92.79,
+5,5,ViT-B/16,PPCA r=100,0.03,94.565,93.43,
+5,5,ViT-B/16,PPCA r=100,0.1,95.1,94.04,
+5,5,ViT-B/16,PPCA r=100,0.3,95.675,94.79,
+5,5,ViT-B/16,PPCA r=100,1.0,96.02,95.22,
+5,5,ViT-B/16,PPCA r=100,3.0,96.195,95.41,
+5,5,ViT-B/16,PPCA r=100,10.0,96.105,95.27,(i) (ii) (iv) (v)
+5,5,ViT-B/16,PPCA r=100,30.0,95.825,94.99,(iii)
+5,5,ViT-B/16,PPCA r=100,100.0,95.345,94.35,
+5,5,ViT-B/16,full covariance,0.03,95.495,94.49,
+5,5,ViT-B/16,full covariance,0.1,95.785,94.83,
+5,5,ViT-B/16,full covariance,0.3,96.005,95.15,
+5,5,ViT-B/16,full covariance,1.0,96.09,95.26,(iv)
+5,5,ViT-B/16,full covariance,3.0,96.195,95.41,
+5,5,ViT-B/16,full covariance,10.0,96.12,95.28,(i) (ii) (v)
+5,5,ViT-B/16,full covariance,30.0,95.825,94.99,(iii)
+5,5,ViT-B/16,full covariance,100.0,95.345,94.35,
+5,5,ViT-B/16,FeCAM,0.1,92.15,91.02,
+5,5,ViT-B/16,FeCAM,0.3,92.865,91.65,
+5,5,ViT-B/16,FeCAM,1.0,93.675,92.49,
+5,5,ViT-B/16,FeCAM,3.0,94.845,93.81,
+5,5,ViT-B/16,FeCAM,10.0,95.32,94.34,
+5,5,ViT-B/16,FeCAM,30.0,95.37,94.36,(i) (ii) (iv) (v)
+5,5,ViT-B/16,FeCAM,100.0,95.06,94.04,(iii)
+5,5,ViT-B/16,shared covariance,0.001,96.655,95.97,(i)
+5,5,ViT-B/16,shared covariance,0.003,96.65,95.96,
+5,5,ViT-B/16,shared covariance,0.01,96.68,96.02,(iv)
+5,5,ViT-B/16,shared covariance,0.03,96.675,96.01,
+5,5,ViT-B/16,shared covariance,0.1,96.77,96.1,(ii) (iii) (v)
+5,5,ViT-B/16,shared covariance,0.3,96.815,96.19,
+5,5,ViT-B/16,shared covariance,1.0,96.72,96.04,
+5,5,ViT-B/16,shared covariance,3.0,96.49,95.7,
+5,5,ViT-B/16,ridge,1e-05,96.735,96.09,(i)
+5,5,ViT-B/16,ridge,3e-05,96.735,96.09,
+5,5,ViT-B/16,ridge,0.0001,96.735,96.09,
+5,5,ViT-B/16,ridge,0.0003,96.735,96.09,
+5,5,ViT-B/16,ridge,0.001,96.735,96.09,(iv)
+5,5,ViT-B/16,ridge,0.003,96.735,96.11,
+5,5,ViT-B/16,ridge,0.01,96.73,96.1,
+5,5,ViT-B/16,ridge,0.03,96.715,96.13,(ii)
+5,5,ViT-B/16,ridge,0.1,96.765,96.15,(iii) (v)
+5,5,DINOv3,PPCA r=20,0.0,96.865,96.35,
+5,5,DINOv3,PPCA r=20,0.03,97.19,96.7,
+5,5,DINOv3,PPCA r=20,0.1,97.58,97.18,
+5,5,DINOv3,PPCA r=20,0.3,98.265,97.93,(i) (ii) (iii) (iv) (v)
+5,5,DINOv3,PPCA r=20,1.0,98.825,98.71,
+5,5,DINOv3,PPCA r=20,3.0,98.965,98.93,
+5,5,DINOv3,PPCA r=20,10.0,99.125,99.07,
+5,5,DINOv3,PPCA r=20,30.0,99.105,99.07,
+5,5,DINOv3,PPCA r=20,100.0,98.74,98.64,
+5,5,DINOv3,PPCA r=100,0.0,98.095,97.89,
+5,5,DINOv3,PPCA r=100,0.03,98.315,98.19,(i) (v)
+5,5,DINOv3,PPCA r=100,0.1,98.52,98.44,
+5,5,DINOv3,PPCA r=100,0.3,98.76,98.66,(iv)
+5,5,DINOv3,PPCA r=100,1.0,98.845,98.83,(ii) (iii)
+5,5,DINOv3,PPCA r=100,3.0,98.94,98.92,
+5,5,DINOv3,PPCA r=100,10.0,99.03,98.98,
+5,5,DINOv3,PPCA r=100,30.0,99.06,99.0,
+5,5,DINOv3,PPCA r=100,100.0,98.735,98.63,
+5,5,DINOv3,full covariance,0.03,98.81,98.74,(i) (v)
+5,5,DINOv3,full covariance,0.1,98.78,98.72,
+5,5,DINOv3,full covariance,0.3,98.805,98.75,(iv)
+5,5,DINOv3,full covariance,1.0,98.825,98.79,
+5,5,DINOv3,full covariance,3.0,98.97,98.9,(ii) (iii)
+5,5,DINOv3,full covariance,10.0,99.035,98.99,
+5,5,DINOv3,full covariance,30.0,99.06,99.0,
+5,5,DINOv3,full covariance,100.0,98.725,98.63,
+5,5,DINOv3,FeCAM,0.1,98.83,98.76,(i) (v)
+5,5,DINOv3,FeCAM,0.3,98.91,98.84,(ii) (iii) (iv)
+5,5,DINOv3,FeCAM,1.0,98.95,98.9,
+5,5,DINOv3,FeCAM,3.0,99.035,98.99,
+5,5,DINOv3,FeCAM,10.0,99.135,99.09,
+5,5,DINOv3,FeCAM,30.0,99.17,99.1,
+5,5,DINOv3,FeCAM,100.0,98.875,98.77,
+5,5,DINOv3,shared covariance,0.001,99.05,98.98,(i)
+5,5,DINOv3,shared covariance,0.003,99.045,98.97,(v)
+5,5,DINOv3,shared covariance,0.01,99.055,98.97,
+5,5,DINOv3,shared covariance,0.03,99.05,98.96,
+5,5,DINOv3,shared covariance,0.1,99.065,98.95,(iv)
+5,5,DINOv3,shared covariance,0.3,99.095,98.95,
+5,5,DINOv3,shared covariance,1.0,99.055,98.85,
+5,5,DINOv3,shared covariance,3.0,98.865,98.61,(ii) (iii)
+5,5,DINOv3,ridge,1e-05,99.03,99.0,(i)
+5,5,DINOv3,ridge,3e-05,99.04,99.0,
+5,5,DINOv3,ridge,0.0001,99.04,99.0,
+5,5,DINOv3,ridge,0.0003,99.04,99.0,
+5,5,DINOv3,ridge,0.001,99.04,99.0,(iv)
+5,5,DINOv3,ridge,0.003,99.07,99.02,
+5,5,DINOv3,ridge,0.01,99.085,99.01,(v)
+5,5,DINOv3,ridge,0.03,99.085,99.01,
+5,5,DINOv3,ridge,0.1,99.16,99.06,(ii) (iii)
+6,2,"ViT-B/16, adapted",PPCA r=20,0.0,96.6877,94.53,(i)
+6,2,"ViT-B/16, adapted",PPCA r=20,0.03,96.7978,94.71,
+6,2,"ViT-B/16, adapted",PPCA r=20,0.1,97.0372,95.04,
+6,2,"ViT-B/16, adapted",PPCA r=20,0.3,97.3927,95.58,
+6,2,"ViT-B/16, adapted",PPCA r=20,1.0,97.8385,96.28,(iv)
+6,2,"ViT-B/16, adapted",PPCA r=20,3.0,98.1572,96.79,
+6,2,"ViT-B/16, adapted",PPCA r=20,10.0,98.2573,96.92,
+6,2,"ViT-B/16, adapted",PPCA r=20,30.0,98.1653,96.81,
+6,2,"ViT-B/16, adapted",PPCA r=20,100.0,97.9667,96.6,(ii) (iii) (v)
+6,2,"ViT-B/16, adapted",PPCA r=100,0.0,96.6715,94.52,(i)
+6,2,"ViT-B/16, adapted",PPCA r=100,0.03,96.9852,94.98,
+6,2,"ViT-B/16, adapted",PPCA r=100,0.1,97.3945,95.56,
+6,2,"ViT-B/16, adapted",PPCA r=100,0.3,97.8265,96.22,
+6,2,"ViT-B/16, adapted",PPCA r=100,1.0,98.0282,96.57,(iv)
+6,2,"ViT-B/16, adapted",PPCA r=100,3.0,98.1882,96.87,
+6,2,"ViT-B/16, adapted",PPCA r=100,10.0,98.2447,96.94,
+6,2,"ViT-B/16, adapted",PPCA r=100,30.0,98.1673,96.82,
+6,2,"ViT-B/16, adapted",PPCA r=100,100.0,98.0022,96.64,(ii) (iii) (v)
+6,2,"ViT-B/16, adapted",full covariance,0.03,97.6775,96.05,(i)
+6,2,"ViT-B/16, adapted",full covariance,0.1,97.838,96.29,
+6,2,"ViT-B/16, adapted",full covariance,0.3,97.8985,96.33,
+6,2,"ViT-B/16, adapted",full covariance,1.0,98.0692,96.6,
+6,2,"ViT-B/16, adapted",full covariance,3.0,98.1718,96.83,(iv)
+6,2,"ViT-B/16, adapted",full covariance,10.0,98.2348,96.92,
+6,2,"ViT-B/16, adapted",full covariance,30.0,98.1752,96.83,
+6,2,"ViT-B/16, adapted",full covariance,100.0,98.0022,96.64,(ii) (iii) (v)
+6,2,"ViT-B/16, adapted",FeCAM,0.1,96.5122,94.29,(i)
+6,2,"ViT-B/16, adapted",FeCAM,0.3,96.838,94.69,
+6,2,"ViT-B/16, adapted",FeCAM,1.0,97.2097,95.19,
+6,2,"ViT-B/16, adapted",FeCAM,3.0,97.633,95.89,(iv)
+6,2,"ViT-B/16, adapted",FeCAM,10.0,97.8765,96.37,
+6,2,"ViT-B/16, adapted",FeCAM,30.0,97.9733,96.45,(v)
+6,2,"ViT-B/16, adapted",FeCAM,100.0,97.8792,96.4,(ii) (iii)
+6,2,"ViT-B/16, adapted",shared covariance,0.001,98.2518,97.13,(i) (v)
+6,2,"ViT-B/16, adapted",shared covariance,0.003,98.2635,97.13,
+6,2,"ViT-B/16, adapted",shared covariance,0.01,98.2705,97.14,
+6,2,"ViT-B/16, adapted",shared covariance,0.03,98.333,97.19,
+6,2,"ViT-B/16, adapted",shared covariance,0.1,98.3948,97.32,(iv)
+6,2,"ViT-B/16, adapted",shared covariance,0.3,98.39,97.3,
+6,2,"ViT-B/16, adapted",shared covariance,1.0,98.3747,97.24,
+6,2,"ViT-B/16, adapted",shared covariance,3.0,98.2877,97.03,(ii) (iii)
+6,2,"ViT-B/16, adapted",ridge,1e-05,98.2242,97.15,(i) (v)
+6,2,"ViT-B/16, adapted",ridge,3e-05,98.2242,97.15,
+6,2,"ViT-B/16, adapted",ridge,0.0001,98.2262,97.16,(iv)
+6,2,"ViT-B/16, adapted",ridge,0.0003,98.2387,97.16,(ii) (iii)
+6,2,"ViT-B/16, adapted",ridge,0.001,98.2307,97.17,
+6,2,"ViT-B/16, adapted",ridge,0.003,98.262,97.16,
+6,2,"ViT-B/16, adapted",ridge,0.01,98.2607,97.22,
+6,2,"ViT-B/16, adapted",ridge,0.03,98.3313,97.24,
+6,2,"ViT-B/16, adapted",ridge,0.1,98.3598,97.32,
+6,2,ViT-B/16,PPCA r=20,0.0,94.979,91.97,(i)
+6,2,ViT-B/16,PPCA r=20,0.03,95.2093,92.28,
+6,2,ViT-B/16,PPCA r=20,0.1,95.5947,92.79,
+6,2,ViT-B/16,PPCA r=20,0.3,96.3143,93.88,
+6,2,ViT-B/16,PPCA r=20,1.0,96.854,94.62,(iv)
+6,2,ViT-B/16,PPCA r=20,3.0,97.1153,95.01,
+6,2,ViT-B/16,PPCA r=20,10.0,97.1923,95.22,
+6,2,ViT-B/16,PPCA r=20,30.0,97.056,95.03,
+6,2,ViT-B/16,PPCA r=20,100.0,96.6688,94.44,(ii) (iii) (v)
+6,2,ViT-B/16,PPCA r=100,0.0,95.2172,92.29,(i)
+6,2,ViT-B/16,PPCA r=100,0.03,95.6232,92.87,
+6,2,ViT-B/16,PPCA r=100,0.1,96.2822,93.74,
+6,2,ViT-B/16,PPCA r=100,0.3,96.8562,94.66,
+6,2,ViT-B/16,PPCA r=100,1.0,97.1023,95.02,(iv)
+6,2,ViT-B/16,PPCA r=100,3.0,97.2675,95.35,
+6,2,ViT-B/16,PPCA r=100,10.0,97.2392,95.3,
+6,2,ViT-B/16,PPCA r=100,30.0,97.0167,95.0,
+6,2,ViT-B/16,PPCA r=100,100.0,96.6548,94.42,(ii) (iii) (v)
+6,2,ViT-B/16,full covariance,0.03,96.7575,94.55,(i)
+6,2,ViT-B/16,full covariance,0.1,96.935,94.8,
+6,2,ViT-B/16,full covariance,0.3,97.0688,94.99,
+6,2,ViT-B/16,full covariance,1.0,97.1423,95.12,
+6,2,ViT-B/16,full covariance,3.0,97.2687,95.31,(iv)
+6,2,ViT-B/16,full covariance,10.0,97.214,95.27,
+6,2,ViT-B/16,full covariance,30.0,97.022,95.01,
+6,2,ViT-B/16,full covariance,100.0,96.6548,94.42,(ii) (iii) (v)
+6,2,ViT-B/16,FeCAM,0.1,94.5657,90.92,(i)
+6,2,ViT-B/16,FeCAM,0.3,94.9448,91.52,
+6,2,ViT-B/16,FeCAM,1.0,95.6857,92.57,
+6,2,ViT-B/16,FeCAM,3.0,96.3587,93.71,(iv)
+6,2,ViT-B/16,FeCAM,10.0,96.8067,94.5,
+6,2,ViT-B/16,FeCAM,30.0,96.7265,94.37,(v)
+6,2,ViT-B/16,FeCAM,100.0,96.4618,94.08,(ii) (iii)
+6,2,ViT-B/16,shared covariance,0.001,97.5335,95.98,(i) (v)
+6,2,ViT-B/16,shared covariance,0.003,97.5548,95.97,
+6,2,ViT-B/16,shared covariance,0.01,97.5972,95.99,(iv)
+6,2,ViT-B/16,shared covariance,0.03,97.6717,96.05,(ii) (iii)
+6,2,ViT-B/16,shared covariance,0.1,97.727,96.01,
+6,2,ViT-B/16,shared covariance,0.3,97.7325,96.05,
+6,2,ViT-B/16,shared covariance,1.0,97.6807,95.97,
+6,2,ViT-B/16,shared covariance,3.0,97.6025,95.85,
+6,2,ViT-B/16,ridge,1e-05,97.457,95.96,(i) (v)
+6,2,ViT-B/16,ridge,3e-05,97.457,95.96,
+6,2,ViT-B/16,ridge,0.0001,97.4537,95.96,
+6,2,ViT-B/16,ridge,0.0003,97.4607,95.97,
+6,2,ViT-B/16,ridge,0.001,97.484,95.97,(iv)
+6,2,ViT-B/16,ridge,0.003,97.5157,95.97,
+6,2,ViT-B/16,ridge,0.01,97.5417,95.95,
+6,2,ViT-B/16,ridge,0.03,97.6088,96.04,(ii) (iii)
+6,2,ViT-B/16,ridge,0.1,97.7482,96.12,
+6,2,DINOv3,PPCA r=20,0.0,97.5133,96.5,(i) (v)
+6,2,DINOv3,PPCA r=20,0.03,97.8688,96.94,
+6,2,DINOv3,PPCA r=20,0.1,98.2478,97.41,
+6,2,DINOv3,PPCA r=20,0.3,98.7945,98.21,
+6,2,DINOv3,PPCA r=20,1.0,99.3027,98.88,(iv)
+6,2,DINOv3,PPCA r=20,3.0,99.448,99.04,
+6,2,DINOv3,PPCA r=20,10.0,99.4962,99.11,
+6,2,DINOv3,PPCA r=20,30.0,99.447,99.06,
+6,2,DINOv3,PPCA r=20,100.0,99.2628,98.71,(ii) (iii)
+6,2,DINOv3,PPCA r=100,0.0,98.551,97.98,(i) (v)
+6,2,DINOv3,PPCA r=100,0.03,98.8302,98.23,
+6,2,DINOv3,PPCA r=100,0.1,99.1037,98.51,
+6,2,DINOv3,PPCA r=100,0.3,99.3618,98.83,
+6,2,DINOv3,PPCA r=100,1.0,99.4297,98.89,(iv)
+6,2,DINOv3,PPCA r=100,3.0,99.4677,98.98,
+6,2,DINOv3,PPCA r=100,10.0,99.5075,99.1,
+6,2,DINOv3,PPCA r=100,30.0,99.429,99.02,
+6,2,DINOv3,PPCA r=100,100.0,99.2492,98.7,(ii) (iii)
+6,2,DINOv3,full covariance,0.03,99.325,98.75,(i) (v)
+6,2,DINOv3,full covariance,0.1,99.3363,98.74,
+6,2,DINOv3,full covariance,0.3,99.3927,98.83,
+6,2,DINOv3,full covariance,1.0,99.4342,98.9,
+6,2,DINOv3,full covariance,3.0,99.4583,98.95,(iv)
+6,2,DINOv3,full covariance,10.0,99.4918,99.08,
+6,2,DINOv3,full covariance,30.0,99.412,99.01,
+6,2,DINOv3,full covariance,100.0,99.2472,98.69,(ii) (iii)
+6,2,DINOv3,FeCAM,0.1,99.37,98.8,(i) (v)
+6,2,DINOv3,FeCAM,0.3,99.3778,98.81,
+6,2,DINOv3,FeCAM,1.0,99.4248,98.87,
+6,2,DINOv3,FeCAM,3.0,99.4592,98.95,(iv)
+6,2,DINOv3,FeCAM,10.0,99.5208,99.1,
+6,2,DINOv3,FeCAM,30.0,99.4907,99.12,
+6,2,DINOv3,FeCAM,100.0,99.3415,98.82,(ii) (iii)
+6,2,DINOv3,shared covariance,0.001,99.4255,98.99,(i) (v)
+6,2,DINOv3,shared covariance,0.003,99.4308,99.0,
+6,2,DINOv3,shared covariance,0.01,99.4387,99.01,
+6,2,DINOv3,shared covariance,0.03,99.4483,99.0,
+6,2,DINOv3,shared covariance,0.1,99.465,99.05,(iv)
+6,2,DINOv3,shared covariance,0.3,99.4698,99.07,
+6,2,DINOv3,shared covariance,1.0,99.444,98.97,
+6,2,DINOv3,shared covariance,3.0,99.324,98.77,(ii) (iii)
+6,2,DINOv3,ridge,1e-05,98.7268,98.98,(i) (v)
+6,2,DINOv3,ridge,3e-05,98.9888,98.99,
+6,2,DINOv3,ridge,0.0001,99.2988,98.99,
+6,2,DINOv3,ridge,0.0003,99.4368,98.98,
+6,2,DINOv3,ridge,0.001,99.4293,98.98,(iv)
+6,2,DINOv3,ridge,0.003,99.4313,98.99,
+6,2,DINOv3,ridge,0.01,99.4367,99.0,
+6,2,DINOv3,ridge,0.03,99.4423,99.02,
+6,2,DINOv3,ridge,0.1,99.4603,99.06,(ii) (iii)
+6,5,"ViT-B/16, adapted",PPCA r=20,0.0,97.935,96.55,
+6,5,"ViT-B/16, adapted",PPCA r=20,0.03,98.045,96.73,
+6,5,"ViT-B/16, adapted",PPCA r=20,0.1,98.19,97.0,
+6,5,"ViT-B/16, adapted",PPCA r=20,0.3,98.505,97.51,
+6,5,"ViT-B/16, adapted",PPCA r=20,1.0,98.74,97.94,
+6,5,"ViT-B/16, adapted",PPCA r=20,3.0,98.835,98.09,(i)
+6,5,"ViT-B/16, adapted",PPCA r=20,10.0,98.8,98.04,
+6,5,"ViT-B/16, adapted",PPCA r=20,30.0,98.785,98.05,(iv)
+6,5,"ViT-B/16, adapted",PPCA r=20,100.0,98.575,97.71,(ii) (iii) (v)
+6,5,"ViT-B/16, adapted",PPCA r=100,0.0,97.925,96.51,
+6,5,"ViT-B/16, adapted",PPCA r=100,0.03,98.12,96.9,
+6,5,"ViT-B/16, adapted",PPCA r=100,0.1,98.48,97.5,
+6,5,"ViT-B/16, adapted",PPCA r=100,0.3,98.725,97.89,
+6,5,"ViT-B/16, adapted",PPCA r=100,1.0,98.835,98.07,
+6,5,"ViT-B/16, adapted",PPCA r=100,3.0,98.86,98.14,
+6,5,"ViT-B/16, adapted",PPCA r=100,10.0,98.86,98.16,
+6,5,"ViT-B/16, adapted",PPCA r=100,30.0,98.74,97.98,(i)
+6,5,"ViT-B/16, adapted",PPCA r=100,100.0,98.58,97.72,(ii) (iii) (iv) (v)
+6,5,"ViT-B/16, adapted",full covariance,0.03,98.65,97.78,
+6,5,"ViT-B/16, adapted",full covariance,0.1,98.74,97.94,
+6,5,"ViT-B/16, adapted",full covariance,0.3,98.805,98.03,
+6,5,"ViT-B/16, adapted",full covariance,1.0,98.86,98.12,
+6,5,"ViT-B/16, adapted",full covariance,3.0,98.875,98.17,
+6,5,"ViT-B/16, adapted",full covariance,10.0,98.865,98.17,
+6,5,"ViT-B/16, adapted",full covariance,30.0,98.73,97.98,(i)
+6,5,"ViT-B/16, adapted",full covariance,100.0,98.58,97.72,(ii) (iii) (iv) (v)
+6,5,"ViT-B/16, adapted",FeCAM,0.1,98.175,97.05,
+6,5,"ViT-B/16, adapted",FeCAM,0.3,98.24,97.2,
+6,5,"ViT-B/16, adapted",FeCAM,1.0,98.485,97.51,(i)
+6,5,"ViT-B/16, adapted",FeCAM,3.0,98.64,97.76,
+6,5,"ViT-B/16, adapted",FeCAM,10.0,98.68,97.84,(iv)
+6,5,"ViT-B/16, adapted",FeCAM,30.0,98.71,97.88,
+6,5,"ViT-B/16, adapted",FeCAM,100.0,98.585,97.71,(ii) (iii) (v)
+6,5,"ViT-B/16, adapted",shared covariance,0.001,98.845,98.13,(i)
+6,5,"ViT-B/16, adapted",shared covariance,0.003,98.845,98.13,
+6,5,"ViT-B/16, adapted",shared covariance,0.01,98.855,98.15,
+6,5,"ViT-B/16, adapted",shared covariance,0.03,98.865,98.15,
+6,5,"ViT-B/16, adapted",shared covariance,0.1,98.87,98.16,(iv)
+6,5,"ViT-B/16, adapted",shared covariance,0.3,98.87,98.14,
+6,5,"ViT-B/16, adapted",shared covariance,1.0,98.8,98.04,
+6,5,"ViT-B/16, adapted",shared covariance,3.0,98.73,97.98,(ii) (iii) (v)
+6,5,"ViT-B/16, adapted",ridge,1e-05,98.86,98.16,(i)
+6,5,"ViT-B/16, adapted",ridge,3e-05,98.86,98.16,
+6,5,"ViT-B/16, adapted",ridge,0.0001,98.86,98.16,
+6,5,"ViT-B/16, adapted",ridge,0.0003,98.86,98.16,
+6,5,"ViT-B/16, adapted",ridge,0.001,98.86,98.16,(iv)
+6,5,"ViT-B/16, adapted",ridge,0.003,98.86,98.16,
+6,5,"ViT-B/16, adapted",ridge,0.01,98.88,98.18,
+6,5,"ViT-B/16, adapted",ridge,0.03,98.9,98.2,
+6,5,"ViT-B/16, adapted",ridge,0.1,98.92,98.22,(ii) (iii) (v)
+6,5,ViT-B/16,PPCA r=20,0.0,94.225,91.97,
+6,5,ViT-B/16,PPCA r=20,0.03,94.51,92.28,
+6,5,ViT-B/16,PPCA r=20,0.1,95.0,92.82,
+6,5,ViT-B/16,PPCA r=20,0.3,95.905,93.91,
+6,5,ViT-B/16,PPCA r=20,1.0,96.41,94.64,
+6,5,ViT-B/16,PPCA r=20,3.0,96.67,95.0,(i)
+6,5,ViT-B/16,PPCA r=20,10.0,96.76,95.22,(iv)
+6,5,ViT-B/16,PPCA r=20,30.0,96.55,95.02,(ii) (v)
+6,5,ViT-B/16,PPCA r=20,100.0,95.985,94.43,(iii)
+6,5,ViT-B/16,PPCA r=100,0.0,94.675,92.29,
+6,5,ViT-B/16,PPCA r=100,0.03,95.185,92.87,
+6,5,ViT-B/16,PPCA r=100,0.1,95.885,93.77,
+6,5,ViT-B/16,PPCA r=100,0.3,96.5,94.66,
+6,5,ViT-B/16,PPCA r=100,1.0,96.735,95.03,(i)
+6,5,ViT-B/16,PPCA r=100,3.0,96.895,95.37,(iv)
+6,5,ViT-B/16,PPCA r=100,10.0,96.83,95.3,
+6,5,ViT-B/16,PPCA r=100,30.0,96.555,95.01,(ii) (v)
+6,5,ViT-B/16,PPCA r=100,100.0,95.99,94.42,(iii)
+6,5,ViT-B/16,full covariance,0.03,96.345,94.55,
+6,5,ViT-B/16,full covariance,0.1,96.555,94.81,
+6,5,ViT-B/16,full covariance,0.3,96.71,94.98,
+6,5,ViT-B/16,full covariance,1.0,96.765,95.11,(i)
+6,5,ViT-B/16,full covariance,3.0,96.87,95.32,(iv)
+6,5,ViT-B/16,full covariance,10.0,96.77,95.24,
+6,5,ViT-B/16,full covariance,30.0,96.56,95.02,(ii) (v)
+6,5,ViT-B/16,full covariance,100.0,95.99,94.42,(iii)
+6,5,ViT-B/16,FeCAM,0.1,93.67,90.92,
+6,5,ViT-B/16,FeCAM,0.3,94.08,91.52,
+6,5,ViT-B/16,FeCAM,1.0,94.875,92.57,
+6,5,ViT-B/16,FeCAM,3.0,95.675,93.71,
+6,5,ViT-B/16,FeCAM,10.0,96.25,94.5,(iv)
+6,5,ViT-B/16,FeCAM,30.0,96.135,94.37,(i) (ii) (v)
+6,5,ViT-B/16,FeCAM,100.0,95.73,94.08,(iii)
+6,5,ViT-B/16,shared covariance,0.001,97.23,95.98,(i)
+6,5,ViT-B/16,shared covariance,0.003,97.235,95.97,
+6,5,ViT-B/16,shared covariance,0.01,97.295,95.99,
+6,5,ViT-B/16,shared covariance,0.03,97.375,96.05,(iv)
+6,5,ViT-B/16,shared covariance,0.1,97.385,96.01,
+6,5,ViT-B/16,shared covariance,0.3,97.395,96.05,(ii) (iii)
+6,5,ViT-B/16,shared covariance,1.0,97.305,95.97,(v)
+6,5,ViT-B/16,shared covariance,3.0,97.205,95.85,
+6,5,ViT-B/16,ridge,1e-05,97.17,95.96,
+6,5,ViT-B/16,ridge,3e-05,97.17,95.96,
+6,5,ViT-B/16,ridge,0.0001,97.17,95.96,
+6,5,ViT-B/16,ridge,0.0003,97.175,95.97,
+6,5,ViT-B/16,ridge,0.001,97.175,95.97,(iv)
+6,5,ViT-B/16,ridge,0.003,97.185,95.97,
+6,5,ViT-B/16,ridge,0.01,97.245,95.95,
+6,5,ViT-B/16,ridge,0.03,97.36,96.04,(v)
+6,5,ViT-B/16,ridge,0.1,97.47,96.12,(i) (ii) (iii)
+6,5,DINOv3,PPCA r=20,0.0,97.5,96.5,
+6,5,DINOv3,PPCA r=20,0.03,97.925,96.99,
+6,5,DINOv3,PPCA r=20,0.1,98.345,97.47,
+6,5,DINOv3,PPCA r=20,0.3,98.9,98.26,(i)
+6,5,DINOv3,PPCA r=20,1.0,99.37,98.92,
+6,5,DINOv3,PPCA r=20,3.0,99.48,99.1,
+6,5,DINOv3,PPCA r=20,10.0,99.46,99.1,(iv) (v)
+6,5,DINOv3,PPCA r=20,30.0,99.38,99.02,
+6,5,DINOv3,PPCA r=20,100.0,99.17,98.66,(ii) (iii)
+6,5,DINOv3,PPCA r=100,0.0,98.52,97.98,
+6,5,DINOv3,PPCA r=100,0.03,98.825,98.25,
+6,5,DINOv3,PPCA r=100,0.1,99.14,98.56,(i)
+6,5,DINOv3,PPCA r=100,0.3,99.32,98.82,
+6,5,DINOv3,PPCA r=100,1.0,99.385,98.91,
+6,5,DINOv3,PPCA r=100,3.0,99.435,98.99,(iv)
+6,5,DINOv3,PPCA r=100,10.0,99.485,99.11,(v)
+6,5,DINOv3,PPCA r=100,30.0,99.37,98.98,
+6,5,DINOv3,PPCA r=100,100.0,99.17,98.66,(ii) (iii)
+6,5,DINOv3,full covariance,0.03,99.27,98.76,(i)
+6,5,DINOv3,full covariance,0.1,99.28,98.74,
+6,5,DINOv3,full covariance,0.3,99.325,98.83,
+6,5,DINOv3,full covariance,1.0,99.37,98.9,
+6,5,DINOv3,full covariance,3.0,99.435,98.99,(iv)
+6,5,DINOv3,full covariance,10.0,99.48,99.1,(v)
+6,5,DINOv3,full covariance,30.0,99.365,98.97,
+6,5,DINOv3,full covariance,100.0,99.17,98.66,(ii) (iii)
+6,5,DINOv3,FeCAM,0.1,99.28,98.8,(i)
+6,5,DINOv3,FeCAM,0.3,99.305,98.81,
+6,5,DINOv3,FeCAM,1.0,99.355,98.87,
+6,5,DINOv3,FeCAM,3.0,99.395,98.95,(iv)
+6,5,DINOv3,FeCAM,10.0,99.48,99.1,(v)
+6,5,DINOv3,FeCAM,30.0,99.46,99.12,
+6,5,DINOv3,FeCAM,100.0,99.25,98.82,(ii) (iii)
+6,5,DINOv3,shared covariance,0.001,99.395,98.99,
+6,5,DINOv3,shared covariance,0.003,99.4,99.0,
+6,5,DINOv3,shared covariance,0.01,99.405,99.01,
+6,5,DINOv3,shared covariance,0.03,99.4,99.0,
+6,5,DINOv3,shared covariance,0.1,99.415,99.05,
+6,5,DINOv3,shared covariance,0.3,99.435,99.07,(i) (v)
+6,5,DINOv3,shared covariance,1.0,99.365,98.97,(iv)
+6,5,DINOv3,shared covariance,3.0,99.235,98.77,(ii) (iii)
+6,5,DINOv3,ridge,1e-05,99.4,98.98,(i)
+6,5,DINOv3,ridge,3e-05,99.405,98.99,
+6,5,DINOv3,ridge,0.0001,99.405,98.99,
+6,5,DINOv3,ridge,0.0003,99.4,98.98,
+6,5,DINOv3,ridge,0.001,99.4,98.98,(iv)
+6,5,DINOv3,ridge,0.003,99.405,98.99,
+6,5,DINOv3,ridge,0.01,99.41,99.0,
+6,5,DINOv3,ridge,0.03,99.41,99.02,
+6,5,DINOv3,ridge,0.1,99.43,99.06,(ii) (iii) (v)
+7,2,"ViT-B/16, adapted",PPCA r=20,0.0,95.6948,94.72,(i) (v)
+7,2,"ViT-B/16, adapted",PPCA r=20,0.03,95.858,94.94,
+7,2,"ViT-B/16, adapted",PPCA r=20,0.1,96.1375,95.3,
+7,2,"ViT-B/16, adapted",PPCA r=20,0.3,96.5285,95.78,
+7,2,"ViT-B/16, adapted",PPCA r=20,1.0,96.9928,96.26,(iv)
+7,2,"ViT-B/16, adapted",PPCA r=20,3.0,97.1803,96.41,
+7,2,"ViT-B/16, adapted",PPCA r=20,10.0,97.4458,96.6,
+7,2,"ViT-B/16, adapted",PPCA r=20,30.0,97.4375,96.6,
+7,2,"ViT-B/16, adapted",PPCA r=20,100.0,97.0978,96.16,(ii) (iii)
+7,2,"ViT-B/16, adapted",PPCA r=100,0.0,95.5768,94.58,(i) (v)
+7,2,"ViT-B/16, adapted",PPCA r=100,0.03,96.0093,95.03,
+7,2,"ViT-B/16, adapted",PPCA r=100,0.1,96.536,95.58,
+7,2,"ViT-B/16, adapted",PPCA r=100,0.3,96.8983,96.05,
+7,2,"ViT-B/16, adapted",PPCA r=100,1.0,97.3357,96.62,(iv)
+7,2,"ViT-B/16, adapted",PPCA r=100,3.0,97.4603,96.71,
+7,2,"ViT-B/16, adapted",PPCA r=100,10.0,97.557,96.76,
+7,2,"ViT-B/16, adapted",PPCA r=100,30.0,97.4797,96.64,
+7,2,"ViT-B/16, adapted",PPCA r=100,100.0,97.102,96.16,(ii) (iii)
+7,2,"ViT-B/16, adapted",full covariance,0.03,96.8095,95.96,(i) (v)
+7,2,"ViT-B/16, adapted",full covariance,0.1,96.9483,96.15,
+7,2,"ViT-B/16, adapted",full covariance,0.3,97.0385,96.28,
+7,2,"ViT-B/16, adapted",full covariance,1.0,97.29,96.55,
+7,2,"ViT-B/16, adapted",full covariance,3.0,97.443,96.69,(iv)
+7,2,"ViT-B/16, adapted",full covariance,10.0,97.581,96.78,
+7,2,"ViT-B/16, adapted",full covariance,30.0,97.4777,96.63,
+7,2,"ViT-B/16, adapted",full covariance,100.0,97.1,96.15,(ii) (iii)
+7,2,"ViT-B/16, adapted",FeCAM,0.1,95.2052,93.73,(i) (v)
+7,2,"ViT-B/16, adapted",FeCAM,0.3,95.4827,94.13,
+7,2,"ViT-B/16, adapted",FeCAM,1.0,96.069,94.82,
+7,2,"ViT-B/16, adapted",FeCAM,3.0,96.7322,95.64,(iv)
+7,2,"ViT-B/16, adapted",FeCAM,10.0,97.0535,96.08,
+7,2,"ViT-B/16, adapted",FeCAM,30.0,97.1927,96.23,
+7,2,"ViT-B/16, adapted",FeCAM,100.0,97.0043,95.98,(ii) (iii)
+7,2,"ViT-B/16, adapted",shared covariance,0.001,97.3835,96.98,
+7,2,"ViT-B/16, adapted",shared covariance,0.003,97.4102,96.98,
+7,2,"ViT-B/16, adapted",shared covariance,0.01,97.4907,96.97,(i) (v)
+7,2,"ViT-B/16, adapted",shared covariance,0.03,97.5352,96.98,
+7,2,"ViT-B/16, adapted",shared covariance,0.1,97.629,97.07,
+7,2,"ViT-B/16, adapted",shared covariance,0.3,97.7157,97.12,(iv)
+7,2,"ViT-B/16, adapted",shared covariance,1.0,97.7942,97.05,
+7,2,"ViT-B/16, adapted",shared covariance,3.0,97.6458,96.85,(ii) (iii)
+7,2,"ViT-B/16, adapted",ridge,1e-05,97.3673,96.97,
+7,2,"ViT-B/16, adapted",ridge,3e-05,97.3673,96.97,
+7,2,"ViT-B/16, adapted",ridge,0.0001,97.3673,96.97,
+7,2,"ViT-B/16, adapted",ridge,0.0003,97.3673,96.97,
+7,2,"ViT-B/16, adapted",ridge,0.001,97.3973,96.97,
+7,2,"ViT-B/16, adapted",ridge,0.003,97.4122,96.99,
+7,2,"ViT-B/16, adapted",ridge,0.01,97.4697,97.09,(i) (v)
+7,2,"ViT-B/16, adapted",ridge,0.03,97.5595,97.11,(iv)
+7,2,"ViT-B/16, adapted",ridge,0.1,97.692,97.11,(ii) (iii)
+7,2,ViT-B/16,PPCA r=20,0.0,94.3507,92.62,
+7,2,ViT-B/16,PPCA r=20,0.03,94.6267,93.0,
+7,2,ViT-B/16,PPCA r=20,0.1,95.1543,93.63,
+7,2,ViT-B/16,PPCA r=20,0.3,95.7857,94.37,
+7,2,ViT-B/16,PPCA r=20,1.0,96.2837,94.96,(i) (v)
+7,2,ViT-B/16,PPCA r=20,3.0,96.4053,95.16,(iv)
+7,2,ViT-B/16,PPCA r=20,10.0,96.4568,95.18,(ii) (iii)
+7,2,ViT-B/16,PPCA r=20,30.0,96.3425,94.95,
+7,2,ViT-B/16,PPCA r=20,100.0,95.8292,94.3,
+7,2,ViT-B/16,PPCA r=100,0.0,94.4792,92.85,
+7,2,ViT-B/16,PPCA r=100,0.03,94.9102,93.38,
+7,2,ViT-B/16,PPCA r=100,0.1,95.5332,94.12,(i) (v)
+7,2,ViT-B/16,PPCA r=100,0.3,96.0625,94.65,
+7,2,ViT-B/16,PPCA r=100,1.0,96.4433,95.15,(iv)
+7,2,ViT-B/16,PPCA r=100,3.0,96.5605,95.29,
+7,2,ViT-B/16,PPCA r=100,10.0,96.6258,95.3,(ii) (iii)
+7,2,ViT-B/16,PPCA r=100,30.0,96.3728,95.01,
+7,2,ViT-B/16,PPCA r=100,100.0,95.7835,94.23,
+7,2,ViT-B/16,full covariance,0.03,95.752,94.41,(i) (v)
+7,2,ViT-B/16,full covariance,0.1,95.928,94.64,
+7,2,ViT-B/16,full covariance,0.3,96.0653,94.86,
+7,2,ViT-B/16,full covariance,1.0,96.4813,95.19,(iv)
+7,2,ViT-B/16,full covariance,3.0,96.6298,95.32,
+7,2,ViT-B/16,full covariance,10.0,96.6157,95.27,(ii) (iii)
+7,2,ViT-B/16,full covariance,30.0,96.3728,95.01,
+7,2,ViT-B/16,full covariance,100.0,95.7835,94.23,
+7,2,ViT-B/16,FeCAM,0.1,93.0773,90.77,(i)
+7,2,ViT-B/16,FeCAM,0.3,93.47,91.4,
+7,2,ViT-B/16,FeCAM,1.0,94.5607,92.82,
+7,2,ViT-B/16,FeCAM,3.0,95.3528,93.81,(iv) (v)
+7,2,ViT-B/16,FeCAM,10.0,95.94,94.5,
+7,2,ViT-B/16,FeCAM,30.0,95.8812,94.41,
+7,2,ViT-B/16,FeCAM,100.0,95.6553,94.01,(ii) (iii)
+7,2,ViT-B/16,shared covariance,0.001,96.7122,95.99,
+7,2,ViT-B/16,shared covariance,0.003,96.7272,95.99,(i) (v)
+7,2,ViT-B/16,shared covariance,0.01,96.789,95.97,
+7,2,ViT-B/16,shared covariance,0.03,96.8833,96.0,
+7,2,ViT-B/16,shared covariance,0.1,97.009,96.07,(iv)
+7,2,ViT-B/16,shared covariance,0.3,97.052,96.01,
+7,2,ViT-B/16,shared covariance,1.0,97.0373,95.92,
+7,2,ViT-B/16,shared covariance,3.0,96.9732,95.72,(ii) (iii)
+7,2,ViT-B/16,ridge,1e-05,96.6845,96.06,
+7,2,ViT-B/16,ridge,3e-05,96.6845,96.06,
+7,2,ViT-B/16,ridge,0.0001,96.6845,96.06,
+7,2,ViT-B/16,ridge,0.0003,96.7015,96.07,
+7,2,ViT-B/16,ridge,0.001,96.7215,96.07,
+7,2,ViT-B/16,ridge,0.003,96.7275,96.05,(i) (v)
+7,2,ViT-B/16,ridge,0.01,96.8103,96.06,
+7,2,ViT-B/16,ridge,0.03,96.9102,96.08,(iv)
+7,2,ViT-B/16,ridge,0.1,97.0368,96.03,(ii) (iii)
+7,2,DINOv3,PPCA r=20,0.0,97.1832,96.57,(i) (v)
+7,2,DINOv3,PPCA r=20,0.03,97.5452,96.98,
+7,2,DINOv3,PPCA r=20,0.1,97.9817,97.55,
+7,2,DINOv3,PPCA r=20,0.3,98.5668,98.28,
+7,2,DINOv3,PPCA r=20,1.0,99.1013,98.94,(iv)
+7,2,DINOv3,PPCA r=20,3.0,99.2383,99.05,
+7,2,DINOv3,PPCA r=20,10.0,99.2903,99.06,
+7,2,DINOv3,PPCA r=20,30.0,99.1898,98.92,
+7,2,DINOv3,PPCA r=20,100.0,99.0028,98.56,(ii) (iii)
+7,2,DINOv3,PPCA r=100,0.0,98.417,98.01,(i) (v)
+7,2,DINOv3,PPCA r=100,0.03,98.5917,98.3,
+7,2,DINOv3,PPCA r=100,0.1,98.7818,98.53,
+7,2,DINOv3,PPCA r=100,0.3,98.9982,98.77,
+7,2,DINOv3,PPCA r=100,1.0,99.1165,98.92,(iv)
+7,2,DINOv3,PPCA r=100,3.0,99.1828,99.01,
+7,2,DINOv3,PPCA r=100,10.0,99.2417,99.05,
+7,2,DINOv3,PPCA r=100,30.0,99.2043,98.93,
+7,2,DINOv3,PPCA r=100,100.0,98.9985,98.58,(ii) (iii)
+7,2,DINOv3,full covariance,0.03,98.9177,98.63,(i) (v)
+7,2,DINOv3,full covariance,0.1,98.9602,98.68,
+7,2,DINOv3,full covariance,0.3,99.0337,98.76,
+7,2,DINOv3,full covariance,1.0,99.0835,98.88,
+7,2,DINOv3,full covariance,3.0,99.157,98.96,(iv)
+7,2,DINOv3,full covariance,10.0,99.2268,99.03,
+7,2,DINOv3,full covariance,30.0,99.2043,98.93,
+7,2,DINOv3,full covariance,100.0,98.9965,98.57,(ii) (iii)
+7,2,DINOv3,FeCAM,0.1,99.0338,98.74,(i) (v)
+7,2,DINOv3,FeCAM,0.3,99.074,98.82,
+7,2,DINOv3,FeCAM,1.0,99.1708,98.95,
+7,2,DINOv3,FeCAM,3.0,99.2802,99.08,(iv)
+7,2,DINOv3,FeCAM,10.0,99.337,99.16,
+7,2,DINOv3,FeCAM,30.0,99.3143,99.08,
+7,2,DINOv3,FeCAM,100.0,99.1278,98.76,(ii) (iii)
+7,2,DINOv3,shared covariance,0.001,99.0958,99.05,(i) (v)
+7,2,DINOv3,shared covariance,0.003,99.1738,99.04,
+7,2,DINOv3,shared covariance,0.01,99.1852,99.03,
+7,2,DINOv3,shared covariance,0.03,99.2068,99.03,
+7,2,DINOv3,shared covariance,0.1,99.236,99.03,(iv)
+7,2,DINOv3,shared covariance,0.3,99.2245,98.96,
+7,2,DINOv3,shared covariance,1.0,99.2273,98.92,
+7,2,DINOv3,shared covariance,3.0,99.1543,98.73,(ii) (iii)
+7,2,DINOv3,ridge,1e-05,97.849,99.07,(i) (v)
+7,2,DINOv3,ridge,3e-05,98.2857,99.07,
+7,2,DINOv3,ridge,0.0001,98.8082,99.07,
+7,2,DINOv3,ridge,0.0003,99.0322,99.09,
+7,2,DINOv3,ridge,0.001,99.1602,99.08,(iv)
+7,2,DINOv3,ridge,0.003,99.203,99.09,
+7,2,DINOv3,ridge,0.01,99.2163,99.09,
+7,2,DINOv3,ridge,0.03,99.2387,99.11,
+7,2,DINOv3,ridge,0.1,99.2788,99.14,(ii) (iii)
+7,5,"ViT-B/16, adapted",PPCA r=20,0.0,97.38,97.18,(i) (v)
+7,5,"ViT-B/16, adapted",PPCA r=20,0.03,97.52,97.34,
+7,5,"ViT-B/16, adapted",PPCA r=20,0.1,97.74,97.6,
+7,5,"ViT-B/16, adapted",PPCA r=20,0.3,98.03,97.98,
+7,5,"ViT-B/16, adapted",PPCA r=20,1.0,98.29,98.22,(iv)
+7,5,"ViT-B/16, adapted",PPCA r=20,3.0,98.345,98.29,
+7,5,"ViT-B/16, adapted",PPCA r=20,10.0,98.4,98.34,
+7,5,"ViT-B/16, adapted",PPCA r=20,30.0,98.365,98.29,
+7,5,"ViT-B/16, adapted",PPCA r=20,100.0,98.23,98.1,(ii) (iii)
+7,5,"ViT-B/16, adapted",PPCA r=100,0.0,97.65,97.42,(i) (v)
+7,5,"ViT-B/16, adapted",PPCA r=100,0.03,97.805,97.67,
+7,5,"ViT-B/16, adapted",PPCA r=100,0.1,98.05,97.94,(iv)
+7,5,"ViT-B/16, adapted",PPCA r=100,0.3,98.235,98.17,(ii) (iii)
+7,5,"ViT-B/16, adapted",PPCA r=100,1.0,98.42,98.36,
+7,5,"ViT-B/16, adapted",PPCA r=100,3.0,98.54,98.46,
+7,5,"ViT-B/16, adapted",PPCA r=100,10.0,98.435,98.35,
+7,5,"ViT-B/16, adapted",PPCA r=100,30.0,98.445,98.37,
+7,5,"ViT-B/16, adapted",PPCA r=100,100.0,98.23,98.1,
+7,5,"ViT-B/16, adapted",full covariance,0.03,98.255,98.23,
+7,5,"ViT-B/16, adapted",full covariance,0.1,98.26,98.2,
+7,5,"ViT-B/16, adapted",full covariance,0.3,98.35,98.3,(i)
+7,5,"ViT-B/16, adapted",full covariance,1.0,98.42,98.38,(ii) (iii) (iv)
+7,5,"ViT-B/16, adapted",full covariance,3.0,98.48,98.4,
+7,5,"ViT-B/16, adapted",full covariance,10.0,98.455,98.37,(v)
+7,5,"ViT-B/16, adapted",full covariance,30.0,98.44,98.36,
+7,5,"ViT-B/16, adapted",full covariance,100.0,98.23,98.1,
+7,5,"ViT-B/16, adapted",FeCAM,0.1,97.775,97.51,
+7,5,"ViT-B/16, adapted",FeCAM,0.3,97.85,97.6,
+7,5,"ViT-B/16, adapted",FeCAM,1.0,98.08,97.84,(i)
+7,5,"ViT-B/16, adapted",FeCAM,3.0,98.34,98.16,
+7,5,"ViT-B/16, adapted",FeCAM,10.0,98.395,98.25,(iv)
+7,5,"ViT-B/16, adapted",FeCAM,30.0,98.26,98.16,
+7,5,"ViT-B/16, adapted",FeCAM,100.0,98.15,98.0,(ii) (iii) (v)
+7,5,"ViT-B/16, adapted",shared covariance,0.001,98.32,98.32,
+7,5,"ViT-B/16, adapted",shared covariance,0.003,98.325,98.33,
+7,5,"ViT-B/16, adapted",shared covariance,0.01,98.315,98.33,
+7,5,"ViT-B/16, adapted",shared covariance,0.03,98.35,98.34,(i)
+7,5,"ViT-B/16, adapted",shared covariance,0.1,98.37,98.32,
+7,5,"ViT-B/16, adapted",shared covariance,0.3,98.405,98.33,(iv)
+7,5,"ViT-B/16, adapted",shared covariance,1.0,98.42,98.26,
+7,5,"ViT-B/16, adapted",shared covariance,3.0,98.375,98.19,(ii) (iii) (v)
+7,5,"ViT-B/16, adapted",ridge,1e-05,98.435,98.49,
+7,5,"ViT-B/16, adapted",ridge,3e-05,98.435,98.49,
+7,5,"ViT-B/16, adapted",ridge,0.0001,98.435,98.49,
+7,5,"ViT-B/16, adapted",ridge,0.0003,98.445,98.49,
+7,5,"ViT-B/16, adapted",ridge,0.001,98.43,98.5,
+7,5,"ViT-B/16, adapted",ridge,0.003,98.425,98.49,
+7,5,"ViT-B/16, adapted",ridge,0.01,98.43,98.48,
+7,5,"ViT-B/16, adapted",ridge,0.03,98.425,98.47,(i)
+7,5,"ViT-B/16, adapted",ridge,0.1,98.475,98.49,(ii) (iii) (iv) (v)
+7,5,ViT-B/16,PPCA r=20,0.0,93.23,92.62,
+7,5,ViT-B/16,PPCA r=20,0.03,93.525,92.97,
+7,5,ViT-B/16,PPCA r=20,0.1,94.105,93.61,
+7,5,ViT-B/16,PPCA r=20,0.3,94.79,94.34,
+7,5,ViT-B/16,PPCA r=20,1.0,95.455,94.93,
+7,5,ViT-B/16,PPCA r=20,3.0,95.645,95.17,(i) (ii)
+7,5,ViT-B/16,PPCA r=20,10.0,95.705,95.19,(iv) (v)
+7,5,ViT-B/16,PPCA r=20,30.0,95.525,94.95,
+7,5,ViT-B/16,PPCA r=20,100.0,94.94,94.3,(iii)
+7,5,ViT-B/16,PPCA r=100,0.0,93.335,92.85,
+7,5,ViT-B/16,PPCA r=100,0.03,93.825,93.33,
+7,5,ViT-B/16,PPCA r=100,0.1,94.545,94.05,
+7,5,ViT-B/16,PPCA r=100,0.3,95.205,94.63,
+7,5,ViT-B/16,PPCA r=100,1.0,95.665,95.15,(v)
+7,5,ViT-B/16,PPCA r=100,3.0,95.77,95.28,
+7,5,ViT-B/16,PPCA r=100,10.0,95.875,95.29,(i) (ii) (iv)
+7,5,ViT-B/16,PPCA r=100,30.0,95.615,95.03,
+7,5,ViT-B/16,PPCA r=100,100.0,94.94,94.3,(iii)
+7,5,ViT-B/16,full covariance,0.03,94.865,94.41,
+7,5,ViT-B/16,full covariance,0.1,95.09,94.64,
+7,5,ViT-B/16,full covariance,0.3,95.265,94.87,(v)
+7,5,ViT-B/16,full covariance,1.0,95.74,95.2,(i) (iv)
+7,5,ViT-B/16,full covariance,3.0,95.88,95.34,(ii)
+7,5,ViT-B/16,full covariance,10.0,95.89,95.32,(iii)
+7,5,ViT-B/16,full covariance,30.0,95.595,95.01,
+7,5,ViT-B/16,full covariance,100.0,94.94,94.3,
+7,5,ViT-B/16,FeCAM,0.1,91.655,90.77,
+7,5,ViT-B/16,FeCAM,0.3,92.11,91.4,
+7,5,ViT-B/16,FeCAM,1.0,93.42,92.82,
+7,5,ViT-B/16,FeCAM,3.0,94.375,93.81,
+7,5,ViT-B/16,FeCAM,10.0,95.04,94.5,(i)
+7,5,ViT-B/16,FeCAM,30.0,94.985,94.41,(ii) (iv) (v)
+7,5,ViT-B/16,FeCAM,100.0,94.685,94.01,(iii)
+7,5,ViT-B/16,shared covariance,0.001,96.065,95.99,
+7,5,ViT-B/16,shared covariance,0.003,96.075,95.99,
+7,5,ViT-B/16,shared covariance,0.01,96.055,95.97,
+7,5,ViT-B/16,shared covariance,0.03,96.17,96.0,
+7,5,ViT-B/16,shared covariance,0.1,96.335,96.07,
+7,5,ViT-B/16,shared covariance,0.3,96.395,96.01,
+7,5,ViT-B/16,shared covariance,1.0,96.37,95.92,(i) (ii)
+7,5,ViT-B/16,shared covariance,3.0,96.24,95.72,(iii) (iv) (v)
+7,5,ViT-B/16,ridge,1e-05,96.07,96.06,
+7,5,ViT-B/16,ridge,3e-05,96.07,96.06,
+7,5,ViT-B/16,ridge,0.0001,96.08,96.06,
+7,5,ViT-B/16,ridge,0.0003,96.095,96.07,
+7,5,ViT-B/16,ridge,0.001,96.105,96.07,
+7,5,ViT-B/16,ridge,0.003,96.125,96.05,
+7,5,ViT-B/16,ridge,0.01,96.14,96.06,
+7,5,ViT-B/16,ridge,0.03,96.28,96.08,
+7,5,ViT-B/16,ridge,0.1,96.405,96.03,(i) (ii) (iii) (iv) (v)
+7,5,DINOv3,PPCA r=20,0.0,96.835,96.57,
+7,5,DINOv3,PPCA r=20,0.03,97.13,96.9,
+7,5,DINOv3,PPCA r=20,0.1,97.645,97.49,
+7,5,DINOv3,PPCA r=20,0.3,98.29,98.24,(i)
+7,5,DINOv3,PPCA r=20,1.0,98.925,98.89,
+7,5,DINOv3,PPCA r=20,3.0,99.07,99.04,
+7,5,DINOv3,PPCA r=20,10.0,99.13,99.06,(iv)
+7,5,DINOv3,PPCA r=20,30.0,99.04,98.94,
+7,5,DINOv3,PPCA r=20,100.0,98.815,98.61,(ii) (iii) (v)
+7,5,DINOv3,PPCA r=100,0.0,98.205,98.01,(i)
+7,5,DINOv3,PPCA r=100,0.03,98.39,98.3,
+7,5,DINOv3,PPCA r=100,0.1,98.595,98.53,
+7,5,DINOv3,PPCA r=100,0.3,98.78,98.74,
+7,5,DINOv3,PPCA r=100,1.0,98.925,98.91,(iv)
+7,5,DINOv3,PPCA r=100,3.0,99.0,98.98,
+7,5,DINOv3,PPCA r=100,10.0,99.115,99.09,
+7,5,DINOv3,PPCA r=100,30.0,99.045,98.95,
+7,5,DINOv3,PPCA r=100,100.0,98.785,98.61,(ii) (iii) (v)
+7,5,DINOv3,full covariance,0.03,98.68,98.62,(i)
+7,5,DINOv3,full covariance,0.1,98.735,98.67,
+7,5,DINOv3,full covariance,0.3,98.83,98.76,
+7,5,DINOv3,full covariance,1.0,98.875,98.87,
+7,5,DINOv3,full covariance,3.0,98.96,98.94,(iv)
+7,5,DINOv3,full covariance,10.0,99.095,99.07,
+7,5,DINOv3,full covariance,30.0,99.045,98.95,
+7,5,DINOv3,full covariance,100.0,98.785,98.61,(ii) (iii) (v)
+7,5,DINOv3,FeCAM,0.1,98.82,98.74,(i)
+7,5,DINOv3,FeCAM,0.3,98.87,98.82,
+7,5,DINOv3,FeCAM,1.0,98.985,98.95,
+7,5,DINOv3,FeCAM,3.0,99.11,99.08,(iv)
+7,5,DINOv3,FeCAM,10.0,99.18,99.16,
+7,5,DINOv3,FeCAM,30.0,99.15,99.08,(v)
+7,5,DINOv3,FeCAM,100.0,98.93,98.76,(ii) (iii)
+7,5,DINOv3,shared covariance,0.001,99.045,99.05,
+7,5,DINOv3,shared covariance,0.003,99.04,99.04,
+7,5,DINOv3,shared covariance,0.01,99.035,99.03,
+7,5,DINOv3,shared covariance,0.03,99.045,99.03,
+7,5,DINOv3,shared covariance,0.1,99.085,99.03,
+7,5,DINOv3,shared covariance,0.3,99.09,98.96,
+7,5,DINOv3,shared covariance,1.0,99.04,98.92,(v)
+7,5,DINOv3,shared covariance,3.0,98.955,98.73,(i) (ii) (iii) (iv)
+7,5,DINOv3,ridge,1e-05,99.045,99.07,(i) (v)
+7,5,DINOv3,ridge,3e-05,99.045,99.07,
+7,5,DINOv3,ridge,0.0001,99.045,99.07,
+7,5,DINOv3,ridge,0.0003,99.055,99.09,
+7,5,DINOv3,ridge,0.001,99.05,99.08,(iv)
+7,5,DINOv3,ridge,0.003,99.065,99.09,
+7,5,DINOv3,ridge,0.01,99.065,99.09,
+7,5,DINOv3,ridge,0.03,99.105,99.11,
+7,5,DINOv3,ridge,0.1,99.15,99.14,(ii) (iii)
+8,2,"ViT-B/16, adapted",PPCA r=20,0.0,97.3943,97.08,
+8,2,"ViT-B/16, adapted",PPCA r=20,0.03,97.4878,97.21,
+8,2,"ViT-B/16, adapted",PPCA r=20,0.1,97.604,97.42,
+8,2,"ViT-B/16, adapted",PPCA r=20,0.3,97.8222,97.69,
+8,2,"ViT-B/16, adapted",PPCA r=20,1.0,98.0038,97.99,
+8,2,"ViT-B/16, adapted",PPCA r=20,3.0,98.107,98.01,(iv)
+8,2,"ViT-B/16, adapted",PPCA r=20,10.0,98.0917,98.0,(i)
+8,2,"ViT-B/16, adapted",PPCA r=20,30.0,98.115,97.95,(v)
+8,2,"ViT-B/16, adapted",PPCA r=20,100.0,97.7968,97.73,(ii) (iii)
+8,2,"ViT-B/16, adapted",PPCA r=100,0.0,97.2418,97.03,
+8,2,"ViT-B/16, adapted",PPCA r=100,0.03,97.3813,97.29,
+8,2,"ViT-B/16, adapted",PPCA r=100,0.1,97.7178,97.56,
+8,2,"ViT-B/16, adapted",PPCA r=100,0.3,97.9405,97.84,
+8,2,"ViT-B/16, adapted",PPCA r=100,1.0,98.067,97.96,(iv)
+8,2,"ViT-B/16, adapted",PPCA r=100,3.0,98.1522,98.04,
+8,2,"ViT-B/16, adapted",PPCA r=100,10.0,98.1357,98.07,(i) (v)
+8,2,"ViT-B/16, adapted",PPCA r=100,30.0,98.0755,97.94,
+8,2,"ViT-B/16, adapted",PPCA r=100,100.0,97.789,97.72,(ii) (iii)
+8,2,"ViT-B/16, adapted",full covariance,0.03,97.645,97.65,
+8,2,"ViT-B/16, adapted",full covariance,0.1,97.8753,97.81,
+8,2,"ViT-B/16, adapted",full covariance,0.3,98.1113,97.94,
+8,2,"ViT-B/16, adapted",full covariance,1.0,98.132,98.01,
+8,2,"ViT-B/16, adapted",full covariance,3.0,98.1965,98.07,(iv)
+8,2,"ViT-B/16, adapted",full covariance,10.0,98.1893,98.08,(i) (v)
+8,2,"ViT-B/16, adapted",full covariance,30.0,98.0605,97.94,
+8,2,"ViT-B/16, adapted",full covariance,100.0,97.7682,97.72,(ii) (iii)
+8,2,"ViT-B/16, adapted",FeCAM,0.1,96.5622,96.69,
+8,2,"ViT-B/16, adapted",FeCAM,0.3,96.9463,96.89,
+8,2,"ViT-B/16, adapted",FeCAM,1.0,97.2068,97.13,
+8,2,"ViT-B/16, adapted",FeCAM,3.0,97.6518,97.58,
+8,2,"ViT-B/16, adapted",FeCAM,10.0,97.9543,97.78,
+8,2,"ViT-B/16, adapted",FeCAM,30.0,97.9332,97.82,(i) (iv)
+8,2,"ViT-B/16, adapted",FeCAM,100.0,97.6772,97.64,(ii) (iii) (v)
+8,2,"ViT-B/16, adapted",shared covariance,0.001,96.9618,97.83,
+8,2,"ViT-B/16, adapted",shared covariance,0.003,97.1507,97.82,
+8,2,"ViT-B/16, adapted",shared covariance,0.01,97.4037,97.81,
+8,2,"ViT-B/16, adapted",shared covariance,0.03,97.5952,97.83,
+8,2,"ViT-B/16, adapted",shared covariance,0.1,97.781,97.83,
+8,2,"ViT-B/16, adapted",shared covariance,0.3,97.9107,97.92,(i)
+8,2,"ViT-B/16, adapted",shared covariance,1.0,97.8732,97.92,(iv)
+8,2,"ViT-B/16, adapted",shared covariance,3.0,97.8487,97.86,(ii) (iii) (v)
+8,2,"ViT-B/16, adapted",ridge,1e-05,96.705,98.0,
+8,2,"ViT-B/16, adapted",ridge,3e-05,96.715,98.0,
+8,2,"ViT-B/16, adapted",ridge,0.0001,96.7417,98.0,
+8,2,"ViT-B/16, adapted",ridge,0.0003,96.8517,98.0,
+8,2,"ViT-B/16, adapted",ridge,0.001,97.0097,97.99,
+8,2,"ViT-B/16, adapted",ridge,0.003,97.26,98.0,
+8,2,"ViT-B/16, adapted",ridge,0.01,97.497,98.01,
+8,2,"ViT-B/16, adapted",ridge,0.03,97.7143,98.03,(i)
+8,2,"ViT-B/16, adapted",ridge,0.1,97.859,98.02,(ii) (iii) (iv) (v)
+8,2,ViT-B/16,PPCA r=20,0.0,93.5497,92.64,(i) (ii)
+8,2,ViT-B/16,PPCA r=20,0.03,93.7868,92.98,
+8,2,ViT-B/16,PPCA r=20,0.1,94.3422,93.64,
+8,2,ViT-B/16,PPCA r=20,0.3,94.8913,94.44,(iv)
+8,2,ViT-B/16,PPCA r=20,1.0,95.248,94.99,
+8,2,ViT-B/16,PPCA r=20,3.0,95.4848,95.17,(iii)
+8,2,ViT-B/16,PPCA r=20,10.0,95.4507,95.07,
+8,2,ViT-B/16,PPCA r=20,30.0,95.3545,94.86,(v)
+8,2,ViT-B/16,PPCA r=20,100.0,94.8987,94.26,
+8,2,ViT-B/16,PPCA r=100,0.0,93.5638,92.69,
+8,2,ViT-B/16,PPCA r=100,0.03,94.1688,93.44,
+8,2,ViT-B/16,PPCA r=100,0.1,95.0203,94.41,(i)
+8,2,ViT-B/16,PPCA r=100,0.3,95.3138,94.84,
+8,2,ViT-B/16,PPCA r=100,1.0,95.6933,95.15,(iv)
+8,2,ViT-B/16,PPCA r=100,3.0,95.7683,95.35,
+8,2,ViT-B/16,PPCA r=100,10.0,95.8237,95.21,(ii) (v)
+8,2,ViT-B/16,PPCA r=100,30.0,95.4122,94.89,
+8,2,ViT-B/16,PPCA r=100,100.0,94.9145,94.26,(iii)
+8,2,ViT-B/16,full covariance,0.03,94.8118,94.53,
+8,2,ViT-B/16,full covariance,0.1,95.156,94.78,
+8,2,ViT-B/16,full covariance,0.3,95.353,94.89,(i)
+8,2,ViT-B/16,full covariance,1.0,95.612,95.11,
+8,2,ViT-B/16,full covariance,3.0,95.699,95.32,(iv)
+8,2,ViT-B/16,full covariance,10.0,95.7518,95.18,(ii) (v)
+8,2,ViT-B/16,full covariance,30.0,95.42,94.9,
+8,2,ViT-B/16,full covariance,100.0,94.91,94.25,(iii)
+8,2,ViT-B/16,FeCAM,0.1,92.0365,91.37,
+8,2,ViT-B/16,FeCAM,0.3,92.3923,91.82,
+8,2,ViT-B/16,FeCAM,1.0,93.2903,92.71,(i)
+8,2,ViT-B/16,FeCAM,3.0,94.4348,93.77,
+8,2,ViT-B/16,FeCAM,10.0,95.0612,94.46,(iv)
+8,2,ViT-B/16,FeCAM,30.0,94.9742,94.35,
+8,2,ViT-B/16,FeCAM,100.0,94.713,94.04,(ii) (iii) (v)
+8,2,ViT-B/16,shared covariance,0.001,94.4145,96.21,
+8,2,ViT-B/16,shared covariance,0.003,94.7562,96.21,
+8,2,ViT-B/16,shared covariance,0.01,95.1367,96.2,
+8,2,ViT-B/16,shared covariance,0.03,95.6138,96.29,
+8,2,ViT-B/16,shared covariance,0.1,96.0553,96.31,
+8,2,ViT-B/16,shared covariance,0.3,96.3338,96.29,(i)
+8,2,ViT-B/16,shared covariance,1.0,96.3783,96.1,(iv)
+8,2,ViT-B/16,shared covariance,3.0,96.1773,95.77,(ii) (iii) (v)
+8,2,ViT-B/16,ridge,1e-05,94.1767,96.05,
+8,2,ViT-B/16,ridge,3e-05,94.1792,96.05,
+8,2,ViT-B/16,ridge,0.0001,94.2058,96.05,
+8,2,ViT-B/16,ridge,0.0003,94.2787,96.06,
+8,2,ViT-B/16,ridge,0.001,94.3862,96.06,
+8,2,ViT-B/16,ridge,0.003,94.725,96.05,
+8,2,ViT-B/16,ridge,0.01,95.1522,96.09,
+8,2,ViT-B/16,ridge,0.03,95.6462,96.16,
+8,2,ViT-B/16,ridge,0.1,96.1257,96.22,(i) (ii) (iii) (iv) (v)
+8,2,DINOv3,PPCA r=20,0.0,96.1998,96.42,
+8,2,DINOv3,PPCA r=20,0.03,96.4802,96.73,
+8,2,DINOv3,PPCA r=20,0.1,96.9883,97.35,
+8,2,DINOv3,PPCA r=20,0.3,97.8107,98.12,
+8,2,DINOv3,PPCA r=20,1.0,98.7943,98.83,
+8,2,DINOv3,PPCA r=20,3.0,98.9407,98.92,(i) (v)
+8,2,DINOv3,PPCA r=20,10.0,99.0495,99.01,
+8,2,DINOv3,PPCA r=20,30.0,99.0425,99.05,(iv)
+8,2,DINOv3,PPCA r=20,100.0,98.6105,98.64,(ii) (iii)
+8,2,DINOv3,PPCA r=100,0.0,98.2167,98.15,
+8,2,DINOv3,PPCA r=100,0.03,98.385,98.35,
+8,2,DINOv3,PPCA r=100,0.1,98.5948,98.62,
+8,2,DINOv3,PPCA r=100,0.3,98.7108,98.75,
+8,2,DINOv3,PPCA r=100,1.0,98.8942,98.9,
+8,2,DINOv3,PPCA r=100,3.0,98.9805,98.94,
+8,2,DINOv3,PPCA r=100,10.0,99.0168,99.03,
+8,2,DINOv3,PPCA r=100,30.0,98.9713,98.99,
+8,2,DINOv3,PPCA r=100,100.0,98.6185,98.63,(i) (ii) (iii) (iv) (v)
+8,2,DINOv3,full covariance,0.03,98.6615,98.67,
+8,2,DINOv3,full covariance,0.1,98.737,98.71,
+8,2,DINOv3,full covariance,0.3,98.763,98.79,
+8,2,DINOv3,full covariance,1.0,98.8723,98.87,
+8,2,DINOv3,full covariance,3.0,98.9365,98.92,
+8,2,DINOv3,full covariance,10.0,98.992,99.01,
+8,2,DINOv3,full covariance,30.0,98.9668,98.98,
+8,2,DINOv3,full covariance,100.0,98.6185,98.63,(i) (ii) (iii) (iv) (v)
+8,2,DINOv3,FeCAM,0.1,98.7005,98.69,(i) (v)
+8,2,DINOv3,FeCAM,0.3,98.8205,98.79,
+8,2,DINOv3,FeCAM,1.0,98.9612,98.86,
+8,2,DINOv3,FeCAM,3.0,99.0895,98.96,(iv)
+8,2,DINOv3,FeCAM,10.0,99.1255,99.04,
+8,2,DINOv3,FeCAM,30.0,99.0648,99.07,
+8,2,DINOv3,FeCAM,100.0,98.8123,98.82,(ii) (iii)
+8,2,DINOv3,shared covariance,0.001,97.6857,98.97,
+8,2,DINOv3,shared covariance,0.003,98.504,98.97,
+8,2,DINOv3,shared covariance,0.01,98.7287,99.01,
+8,2,DINOv3,shared covariance,0.03,98.8612,99.01,(i)
+8,2,DINOv3,shared covariance,0.1,98.9185,99.03,
+8,2,DINOv3,shared covariance,0.3,98.9507,99.07,(iv)
+8,2,DINOv3,shared covariance,1.0,98.9245,98.96,
+8,2,DINOv3,shared covariance,3.0,98.8193,98.73,(ii) (iii) (v)
+8,2,DINOv3,ridge,1e-05,94.1615,98.97,
+8,2,DINOv3,ridge,3e-05,94.5915,98.97,
+8,2,DINOv3,ridge,0.0001,95.4115,98.97,
+8,2,DINOv3,ridge,0.0003,96.4815,98.97,
+8,2,DINOv3,ridge,0.001,97.6927,98.98,
+8,2,DINOv3,ridge,0.003,98.5122,98.99,
+8,2,DINOv3,ridge,0.01,98.74,99.0,
+8,2,DINOv3,ridge,0.03,98.8678,99.01,(i)
+8,2,DINOv3,ridge,0.1,98.9117,99.05,(ii) (iii) (iv) (v)
+8,5,"ViT-B/16, adapted",PPCA r=20,0.0,97.925,97.73,(i)
+8,5,"ViT-B/16, adapted",PPCA r=20,0.03,98.065,97.85,
+8,5,"ViT-B/16, adapted",PPCA r=20,0.1,98.195,98.01,
+8,5,"ViT-B/16, adapted",PPCA r=20,0.3,98.305,98.13,(iv)
+8,5,"ViT-B/16, adapted",PPCA r=20,1.0,98.475,98.31,
+8,5,"ViT-B/16, adapted",PPCA r=20,3.0,98.53,98.36,
+8,5,"ViT-B/16, adapted",PPCA r=20,10.0,98.58,98.44,(v)
+8,5,"ViT-B/16, adapted",PPCA r=20,30.0,98.46,98.38,(ii) (iii)
+8,5,"ViT-B/16, adapted",PPCA r=20,100.0,98.34,98.22,
+8,5,"ViT-B/16, adapted",PPCA r=100,0.0,98.13,97.94,
+8,5,"ViT-B/16, adapted",PPCA r=100,0.03,98.235,98.05,
+8,5,"ViT-B/16, adapted",PPCA r=100,0.1,98.285,98.15,
+8,5,"ViT-B/16, adapted",PPCA r=100,0.3,98.42,98.3,
+8,5,"ViT-B/16, adapted",PPCA r=100,1.0,98.51,98.4,
+8,5,"ViT-B/16, adapted",PPCA r=100,3.0,98.545,98.45,(i)
+8,5,"ViT-B/16, adapted",PPCA r=100,10.0,98.54,98.42,(iv) (v)
+8,5,"ViT-B/16, adapted",PPCA r=100,30.0,98.445,98.37,(ii) (iii)
+8,5,"ViT-B/16, adapted",PPCA r=100,100.0,98.315,98.21,
+8,5,"ViT-B/16, adapted",full covariance,0.03,98.345,98.27,
+8,5,"ViT-B/16, adapted",full covariance,0.1,98.395,98.31,
+8,5,"ViT-B/16, adapted",full covariance,0.3,98.485,98.37,(i) (v)
+8,5,"ViT-B/16, adapted",full covariance,1.0,98.445,98.35,(ii) (iii) (iv)
+8,5,"ViT-B/16, adapted",full covariance,3.0,98.515,98.41,
+8,5,"ViT-B/16, adapted",full covariance,10.0,98.54,98.42,
+8,5,"ViT-B/16, adapted",full covariance,30.0,98.445,98.37,
+8,5,"ViT-B/16, adapted",full covariance,100.0,98.315,98.21,
+8,5,"ViT-B/16, adapted",FeCAM,0.1,97.88,97.6,
+8,5,"ViT-B/16, adapted",FeCAM,0.3,98.015,97.79,
+8,5,"ViT-B/16, adapted",FeCAM,1.0,98.215,98.07,
+8,5,"ViT-B/16, adapted",FeCAM,3.0,98.33,98.2,
+8,5,"ViT-B/16, adapted",FeCAM,10.0,98.38,98.28,
+8,5,"ViT-B/16, adapted",FeCAM,30.0,98.4,98.3,(i) (ii) (iii) (iv) (v)
+8,5,"ViT-B/16, adapted",FeCAM,100.0,98.325,98.19,
+8,5,"ViT-B/16, adapted",shared covariance,0.001,98.46,98.46,(i)
+8,5,"ViT-B/16, adapted",shared covariance,0.003,98.46,98.46,
+8,5,"ViT-B/16, adapted",shared covariance,0.01,98.495,98.49,
+8,5,"ViT-B/16, adapted",shared covariance,0.03,98.495,98.47,(iv)
+8,5,"ViT-B/16, adapted",shared covariance,0.1,98.5,98.46,
+8,5,"ViT-B/16, adapted",shared covariance,0.3,98.53,98.46,(v)
+8,5,"ViT-B/16, adapted",shared covariance,1.0,98.505,98.37,(ii) (iii)
+8,5,"ViT-B/16, adapted",shared covariance,3.0,98.435,98.27,
+8,5,"ViT-B/16, adapted",ridge,1e-05,98.45,98.48,(i)
+8,5,"ViT-B/16, adapted",ridge,3e-05,98.45,98.48,
+8,5,"ViT-B/16, adapted",ridge,0.0001,98.45,98.48,
+8,5,"ViT-B/16, adapted",ridge,0.0003,98.45,98.48,
+8,5,"ViT-B/16, adapted",ridge,0.001,98.47,98.48,(iv)
+8,5,"ViT-B/16, adapted",ridge,0.003,98.47,98.48,
+8,5,"ViT-B/16, adapted",ridge,0.01,98.485,98.47,
+8,5,"ViT-B/16, adapted",ridge,0.03,98.495,98.49,
+8,5,"ViT-B/16, adapted",ridge,0.1,98.53,98.48,(ii) (iii) (v)
+8,5,ViT-B/16,PPCA r=20,0.0,93.33,92.64,
+8,5,ViT-B/16,PPCA r=20,0.03,93.66,92.98,
+8,5,ViT-B/16,PPCA r=20,0.1,94.21,93.6,
+8,5,ViT-B/16,PPCA r=20,0.3,94.93,94.4,
+8,5,ViT-B/16,PPCA r=20,1.0,95.405,94.97,(i)
+8,5,ViT-B/16,PPCA r=20,3.0,95.62,95.18,(ii) (iv)
+8,5,ViT-B/16,PPCA r=20,10.0,95.6,95.08,
+8,5,ViT-B/16,PPCA r=20,30.0,95.45,94.9,(v)
+8,5,ViT-B/16,PPCA r=20,100.0,94.915,94.25,(iii)
+8,5,ViT-B/16,PPCA r=100,0.0,93.455,92.69,
+8,5,ViT-B/16,PPCA r=100,0.03,94.12,93.42,
+8,5,ViT-B/16,PPCA r=100,0.1,95.04,94.36,
+8,5,ViT-B/16,PPCA r=100,0.3,95.465,94.83,
+8,5,ViT-B/16,PPCA r=100,1.0,95.77,95.16,
+8,5,ViT-B/16,PPCA r=100,3.0,95.85,95.32,(iv) (v)
+8,5,ViT-B/16,PPCA r=100,10.0,95.9,95.24,(i) (ii)
+8,5,ViT-B/16,PPCA r=100,30.0,95.505,94.93,(iii)
+8,5,ViT-B/16,PPCA r=100,100.0,94.925,94.25,
+8,5,ViT-B/16,full covariance,0.03,95.125,94.55,
+8,5,ViT-B/16,full covariance,0.1,95.44,94.76,
+8,5,ViT-B/16,full covariance,0.3,95.55,94.88,
+8,5,ViT-B/16,full covariance,1.0,95.735,95.11,
+8,5,ViT-B/16,full covariance,3.0,95.835,95.33,(iv) (v)
+8,5,ViT-B/16,full covariance,10.0,95.85,95.22,(i) (ii)
+8,5,ViT-B/16,full covariance,30.0,95.49,94.92,(iii)
+8,5,ViT-B/16,full covariance,100.0,94.94,94.26,
+8,5,ViT-B/16,FeCAM,0.1,92.355,91.37,
+8,5,ViT-B/16,FeCAM,0.3,92.73,91.82,
+8,5,ViT-B/16,FeCAM,1.0,93.525,92.71,
+8,5,ViT-B/16,FeCAM,3.0,94.495,93.77,
+8,5,ViT-B/16,FeCAM,10.0,95.06,94.46,(i)
+8,5,ViT-B/16,FeCAM,30.0,94.955,94.35,(ii) (iv) (v)
+8,5,ViT-B/16,FeCAM,100.0,94.71,94.04,(iii)
+8,5,ViT-B/16,shared covariance,0.001,96.385,96.21,
+8,5,ViT-B/16,shared covariance,0.003,96.355,96.21,
+8,5,ViT-B/16,shared covariance,0.01,96.4,96.2,
+8,5,ViT-B/16,shared covariance,0.03,96.545,96.29,
+8,5,ViT-B/16,shared covariance,0.1,96.735,96.31,
+8,5,ViT-B/16,shared covariance,0.3,96.765,96.29,
+8,5,ViT-B/16,shared covariance,1.0,96.59,96.1,(v)
+8,5,ViT-B/16,shared covariance,3.0,96.395,95.77,(i) (ii) (iii) (iv)
+8,5,ViT-B/16,ridge,1e-05,96.215,96.05,
+8,5,ViT-B/16,ridge,3e-05,96.215,96.05,
+8,5,ViT-B/16,ridge,0.0001,96.215,96.05,
+8,5,ViT-B/16,ridge,0.0003,96.22,96.06,
+8,5,ViT-B/16,ridge,0.001,96.23,96.06,(iv)
+8,5,ViT-B/16,ridge,0.003,96.275,96.05,
+8,5,ViT-B/16,ridge,0.01,96.285,96.09,
+8,5,ViT-B/16,ridge,0.03,96.46,96.16,
+8,5,ViT-B/16,ridge,0.1,96.64,96.22,(i) (ii) (iii) (v)
+8,5,DINOv3,PPCA r=20,0.0,96.8,96.42,
+8,5,DINOv3,PPCA r=20,0.03,97.04,96.74,
+8,5,DINOv3,PPCA r=20,0.1,97.56,97.46,
+8,5,DINOv3,PPCA r=20,0.3,98.265,98.21,
+8,5,DINOv3,PPCA r=20,1.0,98.945,98.87,
+8,5,DINOv3,PPCA r=20,3.0,99.035,98.93,(i) (v)
+8,5,DINOv3,PPCA r=20,10.0,99.125,99.03,(iv)
+8,5,DINOv3,PPCA r=20,30.0,99.125,99.03,(ii) (iii)
+8,5,DINOv3,PPCA r=20,100.0,98.735,98.61,
+8,5,DINOv3,PPCA r=100,0.0,98.425,98.15,(i)
+8,5,DINOv3,PPCA r=100,0.03,98.595,98.37,
+8,5,DINOv3,PPCA r=100,0.1,98.79,98.64,
+8,5,DINOv3,PPCA r=100,0.3,98.885,98.75,
+8,5,DINOv3,PPCA r=100,1.0,99.02,98.9,(iv)
+8,5,DINOv3,PPCA r=100,3.0,99.055,98.93,
+8,5,DINOv3,PPCA r=100,10.0,99.125,99.03,
+8,5,DINOv3,PPCA r=100,30.0,99.055,98.97,(v)
+8,5,DINOv3,PPCA r=100,100.0,98.74,98.62,(ii) (iii)
+8,5,DINOv3,full covariance,0.03,98.765,98.67,(i)
+8,5,DINOv3,full covariance,0.1,98.825,98.71,
+8,5,DINOv3,full covariance,0.3,98.875,98.79,
+8,5,DINOv3,full covariance,1.0,99.01,98.88,
+8,5,DINOv3,full covariance,3.0,99.04,98.92,(iv)
+8,5,DINOv3,full covariance,10.0,99.105,99.01,
+8,5,DINOv3,full covariance,30.0,99.06,98.98,(v)
+8,5,DINOv3,full covariance,100.0,98.725,98.61,(ii) (iii)
+8,5,DINOv3,FeCAM,0.1,98.785,98.69,(i) (v)
+8,5,DINOv3,FeCAM,0.3,98.885,98.79,
+8,5,DINOv3,FeCAM,1.0,98.99,98.86,
+8,5,DINOv3,FeCAM,3.0,99.09,98.96,(iv)
+8,5,DINOv3,FeCAM,10.0,99.16,99.04,
+8,5,DINOv3,FeCAM,30.0,99.145,99.07,(ii) (iii)
+8,5,DINOv3,FeCAM,100.0,98.91,98.82,
+8,5,DINOv3,shared covariance,0.001,99.095,98.97,
+8,5,DINOv3,shared covariance,0.003,99.095,98.97,
+8,5,DINOv3,shared covariance,0.01,99.115,99.01,
+8,5,DINOv3,shared covariance,0.03,99.095,99.01,
+8,5,DINOv3,shared covariance,0.1,99.125,99.03,(i)
+8,5,DINOv3,shared covariance,0.3,99.155,99.07,
+8,5,DINOv3,shared covariance,1.0,99.08,98.96,(iv)
+8,5,DINOv3,shared covariance,3.0,98.945,98.73,(ii) (iii) (v)
+8,5,DINOv3,ridge,1e-05,99.055,98.97,
+8,5,DINOv3,ridge,3e-05,99.055,98.97,
+8,5,DINOv3,ridge,0.0001,99.055,98.97,
+8,5,DINOv3,ridge,0.0003,99.055,98.97,
+8,5,DINOv3,ridge,0.001,99.06,98.98,
+8,5,DINOv3,ridge,0.003,99.085,98.99,
+8,5,DINOv3,ridge,0.01,99.1,99.0,
+8,5,DINOv3,ridge,0.03,99.105,99.01,
+8,5,DINOv3,ridge,0.1,99.125,99.05,(i) (ii) (iii) (iv) (v)
+9,2,"ViT-B/16, adapted",PPCA r=20,0.0,97.6943,95.33,(i) (v)
+9,2,"ViT-B/16, adapted",PPCA r=20,0.03,97.8075,95.55,
+9,2,"ViT-B/16, adapted",PPCA r=20,0.1,98.0415,95.97,
+9,2,"ViT-B/16, adapted",PPCA r=20,0.3,98.3125,96.35,
+9,2,"ViT-B/16, adapted",PPCA r=20,1.0,98.5255,96.79,(iv)
+9,2,"ViT-B/16, adapted",PPCA r=20,3.0,98.6353,97.01,
+9,2,"ViT-B/16, adapted",PPCA r=20,10.0,98.5808,96.95,
+9,2,"ViT-B/16, adapted",PPCA r=20,30.0,98.5478,96.96,
+9,2,"ViT-B/16, adapted",PPCA r=20,100.0,98.4143,96.83,(ii) (iii)
+9,2,"ViT-B/16, adapted",PPCA r=100,0.0,97.72,95.05,(i) (v)
+9,2,"ViT-B/16, adapted",PPCA r=100,0.03,97.9475,95.5,
+9,2,"ViT-B/16, adapted",PPCA r=100,0.1,98.2382,96.02,
+9,2,"ViT-B/16, adapted",PPCA r=100,0.3,98.4728,96.51,
+9,2,"ViT-B/16, adapted",PPCA r=100,1.0,98.5895,96.86,(iv)
+9,2,"ViT-B/16, adapted",PPCA r=100,3.0,98.6205,96.99,
+9,2,"ViT-B/16, adapted",PPCA r=100,10.0,98.615,97.05,
+9,2,"ViT-B/16, adapted",PPCA r=100,30.0,98.5492,96.95,
+9,2,"ViT-B/16, adapted",PPCA r=100,100.0,98.39,96.8,(ii) (iii)
+9,2,"ViT-B/16, adapted",full covariance,0.03,98.2983,96.35,(i) (v)
+9,2,"ViT-B/16, adapted",full covariance,0.1,98.3865,96.47,
+9,2,"ViT-B/16, adapted",full covariance,0.3,98.49,96.7,
+9,2,"ViT-B/16, adapted",full covariance,1.0,98.6055,96.94,
+9,2,"ViT-B/16, adapted",full covariance,3.0,98.5878,96.96,(iv)
+9,2,"ViT-B/16, adapted",full covariance,10.0,98.6215,97.07,
+9,2,"ViT-B/16, adapted",full covariance,30.0,98.5363,96.94,
+9,2,"ViT-B/16, adapted",full covariance,100.0,98.3875,96.8,(ii) (iii)
+9,2,"ViT-B/16, adapted",FeCAM,0.1,97.3743,94.68,(i) (v)
+9,2,"ViT-B/16, adapted",FeCAM,0.3,97.5898,95.02,
+9,2,"ViT-B/16, adapted",FeCAM,1.0,97.8637,95.51,
+9,2,"ViT-B/16, adapted",FeCAM,3.0,98.1303,96.11,(iv)
+9,2,"ViT-B/16, adapted",FeCAM,10.0,98.3445,96.61,
+9,2,"ViT-B/16, adapted",FeCAM,30.0,98.4077,96.68,
+9,2,"ViT-B/16, adapted",FeCAM,100.0,98.3228,96.66,(ii) (iii)
+9,2,"ViT-B/16, adapted",shared covariance,0.001,98.6677,97.18,(i) (v)
+9,2,"ViT-B/16, adapted",shared covariance,0.003,98.696,97.18,
+9,2,"ViT-B/16, adapted",shared covariance,0.01,98.7257,97.22,
+9,2,"ViT-B/16, adapted",shared covariance,0.03,98.7478,97.26,
+9,2,"ViT-B/16, adapted",shared covariance,0.1,98.7968,97.33,(iv)
+9,2,"ViT-B/16, adapted",shared covariance,0.3,98.8312,97.41,
+9,2,"ViT-B/16, adapted",shared covariance,1.0,98.8203,97.41,
+9,2,"ViT-B/16, adapted",shared covariance,3.0,98.7148,97.27,(ii) (iii)
+9,2,"ViT-B/16, adapted",ridge,1e-05,98.6743,97.28,
+9,2,"ViT-B/16, adapted",ridge,3e-05,98.6743,97.28,
+9,2,"ViT-B/16, adapted",ridge,0.0001,98.6743,97.28,
+9,2,"ViT-B/16, adapted",ridge,0.0003,98.6743,97.28,(i) (v)
+9,2,"ViT-B/16, adapted",ridge,0.001,98.6743,97.28,
+9,2,"ViT-B/16, adapted",ridge,0.003,98.7123,97.27,
+9,2,"ViT-B/16, adapted",ridge,0.01,98.735,97.3,(iv)
+9,2,"ViT-B/16, adapted",ridge,0.03,98.768,97.34,
+9,2,"ViT-B/16, adapted",ridge,0.1,98.8265,97.42,(ii) (iii)
+9,2,ViT-B/16,PPCA r=20,0.0,95.585,92.3,
+9,2,ViT-B/16,PPCA r=20,0.03,95.9328,92.71,
+9,2,ViT-B/16,PPCA r=20,0.1,96.4325,93.5,(i) (v)
+9,2,ViT-B/16,PPCA r=20,0.3,96.9737,94.26,
+9,2,ViT-B/16,PPCA r=20,1.0,97.4012,94.86,
+9,2,ViT-B/16,PPCA r=20,3.0,97.4612,95.16,(iv)
+9,2,ViT-B/16,PPCA r=20,10.0,97.4232,95.07,
+9,2,ViT-B/16,PPCA r=20,30.0,97.3697,94.89,
+9,2,ViT-B/16,PPCA r=20,100.0,96.8827,94.23,(ii) (iii)
+9,2,ViT-B/16,PPCA r=100,0.0,95.804,92.42,(i) (v)
+9,2,ViT-B/16,PPCA r=100,0.03,96.2567,93.1,
+9,2,ViT-B/16,PPCA r=100,0.1,96.8653,93.96,
+9,2,ViT-B/16,PPCA r=100,0.3,97.3175,94.6,
+9,2,ViT-B/16,PPCA r=100,1.0,97.5297,95.09,(iv)
+9,2,ViT-B/16,PPCA r=100,3.0,97.5193,95.28,
+9,2,ViT-B/16,PPCA r=100,10.0,97.4652,95.18,
+9,2,ViT-B/16,PPCA r=100,30.0,97.3673,94.92,
+9,2,ViT-B/16,PPCA r=100,100.0,96.8678,94.21,(ii) (iii)
+9,2,ViT-B/16,full covariance,0.03,97.2872,94.44,(i) (v)
+9,2,ViT-B/16,full covariance,0.1,97.3863,94.69,
+9,2,ViT-B/16,full covariance,0.3,97.4563,94.89,
+9,2,ViT-B/16,full covariance,1.0,97.5053,95.06,
+9,2,ViT-B/16,full covariance,3.0,97.5642,95.35,(iv)
+9,2,ViT-B/16,full covariance,10.0,97.4755,95.19,
+9,2,ViT-B/16,full covariance,30.0,97.3712,94.91,
+9,2,ViT-B/16,full covariance,100.0,96.8678,94.21,(ii) (iii)
+9,2,ViT-B/16,FeCAM,0.1,95.4688,91.54,(i) (v)
+9,2,ViT-B/16,FeCAM,0.3,95.7722,92.04,
+9,2,ViT-B/16,FeCAM,1.0,96.2447,92.84,
+9,2,ViT-B/16,FeCAM,3.0,96.7852,93.83,(iv)
+9,2,ViT-B/16,FeCAM,10.0,97.1553,94.46,
+9,2,ViT-B/16,FeCAM,30.0,97.0957,94.32,
+9,2,ViT-B/16,FeCAM,100.0,96.7772,93.99,(ii) (iii)
+9,2,ViT-B/16,shared covariance,0.001,97.811,95.98,(i) (v)
+9,2,ViT-B/16,shared covariance,0.003,97.8082,95.97,
+9,2,ViT-B/16,shared covariance,0.01,97.8257,95.97,
+9,2,ViT-B/16,shared covariance,0.03,97.923,95.99,
+9,2,ViT-B/16,shared covariance,0.1,97.9838,96.04,(iv)
+9,2,ViT-B/16,shared covariance,0.3,97.9817,96.05,
+9,2,ViT-B/16,shared covariance,1.0,97.9822,95.99,
+9,2,ViT-B/16,shared covariance,3.0,97.8198,95.77,(ii) (iii)
+9,2,ViT-B/16,ridge,1e-05,97.7905,95.99,(i) (v)
+9,2,ViT-B/16,ridge,3e-05,97.7905,95.99,
+9,2,ViT-B/16,ridge,0.0001,97.8025,96.0,
+9,2,ViT-B/16,ridge,0.0003,97.8025,96.0,
+9,2,ViT-B/16,ridge,0.001,97.8367,96.0,(iv)
+9,2,ViT-B/16,ridge,0.003,97.8743,96.03,
+9,2,ViT-B/16,ridge,0.01,97.9012,96.01,
+9,2,ViT-B/16,ridge,0.03,97.9667,96.0,
+9,2,ViT-B/16,ridge,0.1,98.0047,95.99,(ii) (iii)
+9,2,DINOv3,PPCA r=20,0.0,98.2068,96.68,(i) (v)
+9,2,DINOv3,PPCA r=20,0.03,98.4623,97.07,
+9,2,DINOv3,PPCA r=20,0.1,98.8575,97.65,
+9,2,DINOv3,PPCA r=20,0.3,99.1937,98.31,
+9,2,DINOv3,PPCA r=20,1.0,99.4913,98.84,(iv)
+9,2,DINOv3,PPCA r=20,3.0,99.5442,99.0,
+9,2,DINOv3,PPCA r=20,10.0,99.5427,99.03,
+9,2,DINOv3,PPCA r=20,30.0,99.4907,98.97,
+9,2,DINOv3,PPCA r=20,100.0,99.2225,98.6,(ii) (iii)
+9,2,DINOv3,PPCA r=100,0.0,99.0968,98.23,(i) (v)
+9,2,DINOv3,PPCA r=100,0.03,99.2347,98.44,
+9,2,DINOv3,PPCA r=100,0.1,99.3985,98.68,
+9,2,DINOv3,PPCA r=100,0.3,99.4675,98.8,
+9,2,DINOv3,PPCA r=100,1.0,99.5357,98.92,(iv)
+9,2,DINOv3,PPCA r=100,3.0,99.5298,98.97,
+9,2,DINOv3,PPCA r=100,10.0,99.5455,99.04,
+9,2,DINOv3,PPCA r=100,30.0,99.4728,98.91,
+9,2,DINOv3,PPCA r=100,100.0,99.2135,98.58,(ii) (iii)
+9,2,DINOv3,full covariance,0.03,99.4312,98.66,(i) (v)
+9,2,DINOv3,full covariance,0.1,99.414,98.67,
+9,2,DINOv3,full covariance,0.3,99.4395,98.76,
+9,2,DINOv3,full covariance,1.0,99.4977,98.88,
+9,2,DINOv3,full covariance,3.0,99.515,98.95,(iv)
+9,2,DINOv3,full covariance,10.0,99.5377,99.03,
+9,2,DINOv3,full covariance,30.0,99.4683,98.9,
+9,2,DINOv3,full covariance,100.0,99.209,98.57,(ii) (iii)
+9,2,DINOv3,FeCAM,0.1,99.4278,98.66,(i) (v)
+9,2,DINOv3,FeCAM,0.3,99.4398,98.72,
+9,2,DINOv3,FeCAM,1.0,99.4635,98.78,
+9,2,DINOv3,FeCAM,3.0,99.517,98.91,(iv)
+9,2,DINOv3,FeCAM,10.0,99.5762,99.06,
+9,2,DINOv3,FeCAM,30.0,99.5362,99.01,
+9,2,DINOv3,FeCAM,100.0,99.3217,98.8,(ii) (iii)
+9,2,DINOv3,shared covariance,0.001,99.5232,98.97,(i) (v)
+9,2,DINOv3,shared covariance,0.003,99.5432,98.97,
+9,2,DINOv3,shared covariance,0.01,99.5493,98.98,
+9,2,DINOv3,shared covariance,0.03,99.5662,99.01,
+9,2,DINOv3,shared covariance,0.1,99.5707,99.02,(iv)
+9,2,DINOv3,shared covariance,0.3,99.5837,99.06,
+9,2,DINOv3,shared covariance,1.0,99.5383,98.95,
+9,2,DINOv3,shared covariance,3.0,99.4573,98.82,(ii) (iii)
+9,2,DINOv3,ridge,1e-05,98.6487,99.06,
+9,2,DINOv3,ridge,3e-05,98.8687,99.06,
+9,2,DINOv3,ridge,0.0001,99.2787,99.06,
+9,2,DINOv3,ridge,0.0003,99.4867,99.05,(i) (v)
+9,2,DINOv3,ridge,0.001,99.53,99.05,
+9,2,DINOv3,ridge,0.003,99.552,99.06,
+9,2,DINOv3,ridge,0.01,99.5715,99.07,(iv)
+9,2,DINOv3,ridge,0.03,99.567,99.06,
+9,2,DINOv3,ridge,0.1,99.5903,99.06,(ii) (iii)
+9,5,"ViT-B/16, adapted",PPCA r=20,0.0,97.82,96.56,
+9,5,"ViT-B/16, adapted",PPCA r=20,0.03,97.925,96.73,
+9,5,"ViT-B/16, adapted",PPCA r=20,0.1,98.13,96.98,
+9,5,"ViT-B/16, adapted",PPCA r=20,0.3,98.47,97.54,(i)
+9,5,"ViT-B/16, adapted",PPCA r=20,1.0,98.675,97.85,(v)
+9,5,"ViT-B/16, adapted",PPCA r=20,3.0,98.795,98.05,
+9,5,"ViT-B/16, adapted",PPCA r=20,10.0,98.835,98.13,(iv)
+9,5,"ViT-B/16, adapted",PPCA r=20,30.0,98.785,98.01,
+9,5,"ViT-B/16, adapted",PPCA r=20,100.0,98.675,97.81,(ii) (iii)
+9,5,"ViT-B/16, adapted",PPCA r=100,0.0,97.87,96.6,
+9,5,"ViT-B/16, adapted",PPCA r=100,0.03,98.07,96.92,
+9,5,"ViT-B/16, adapted",PPCA r=100,0.1,98.355,97.37,
+9,5,"ViT-B/16, adapted",PPCA r=100,0.3,98.66,97.82,(i)
+9,5,"ViT-B/16, adapted",PPCA r=100,1.0,98.765,97.99,
+9,5,"ViT-B/16, adapted",PPCA r=100,3.0,98.845,98.15,(v)
+9,5,"ViT-B/16, adapted",PPCA r=100,10.0,98.83,98.14,(iv)
+9,5,"ViT-B/16, adapted",PPCA r=100,30.0,98.785,98.01,
+9,5,"ViT-B/16, adapted",PPCA r=100,100.0,98.68,97.84,(ii) (iii)
+9,5,"ViT-B/16, adapted",full covariance,0.03,98.66,97.86,
+9,5,"ViT-B/16, adapted",full covariance,0.1,98.7,97.94,
+9,5,"ViT-B/16, adapted",full covariance,0.3,98.735,97.97,(i)
+9,5,"ViT-B/16, adapted",full covariance,1.0,98.765,98.03,
+9,5,"ViT-B/16, adapted",full covariance,3.0,98.825,98.13,(v)
+9,5,"ViT-B/16, adapted",full covariance,10.0,98.835,98.15,(iv)
+9,5,"ViT-B/16, adapted",full covariance,30.0,98.775,97.99,
+9,5,"ViT-B/16, adapted",full covariance,100.0,98.68,97.84,(ii) (iii)
+9,5,"ViT-B/16, adapted",FeCAM,0.1,98.28,97.2,(i)
+9,5,"ViT-B/16, adapted",FeCAM,0.3,98.355,97.33,
+9,5,"ViT-B/16, adapted",FeCAM,1.0,98.525,97.61,
+9,5,"ViT-B/16, adapted",FeCAM,3.0,98.7,97.9,(iv)
+9,5,"ViT-B/16, adapted",FeCAM,10.0,98.755,97.99,(v)
+9,5,"ViT-B/16, adapted",FeCAM,30.0,98.72,97.9,
+9,5,"ViT-B/16, adapted",FeCAM,100.0,98.67,97.78,(ii) (iii)
+9,5,"ViT-B/16, adapted",shared covariance,0.001,98.855,98.09,(i) (v)
+9,5,"ViT-B/16, adapted",shared covariance,0.003,98.865,98.11,
+9,5,"ViT-B/16, adapted",shared covariance,0.01,98.875,98.11,
+9,5,"ViT-B/16, adapted",shared covariance,0.03,98.875,98.11,
+9,5,"ViT-B/16, adapted",shared covariance,0.1,98.87,98.1,(iv)
+9,5,"ViT-B/16, adapted",shared covariance,0.3,98.865,98.09,
+9,5,"ViT-B/16, adapted",shared covariance,1.0,98.805,97.99,
+9,5,"ViT-B/16, adapted",shared covariance,3.0,98.805,98.03,(ii) (iii)
+9,5,"ViT-B/16, adapted",ridge,1e-05,98.905,98.15,(i)
+9,5,"ViT-B/16, adapted",ridge,3e-05,98.905,98.15,
+9,5,"ViT-B/16, adapted",ridge,0.0001,98.905,98.15,
+9,5,"ViT-B/16, adapted",ridge,0.0003,98.905,98.15,
+9,5,"ViT-B/16, adapted",ridge,0.001,98.905,98.15,(iv)
+9,5,"ViT-B/16, adapted",ridge,0.003,98.895,98.13,
+9,5,"ViT-B/16, adapted",ridge,0.01,98.905,98.15,
+9,5,"ViT-B/16, adapted",ridge,0.03,98.9,98.14,
+9,5,"ViT-B/16, adapted",ridge,0.1,98.925,98.19,(ii) (iii) (v)
+9,5,ViT-B/16,PPCA r=20,0.0,94.39,92.3,
+9,5,ViT-B/16,PPCA r=20,0.03,94.76,92.7,
+9,5,ViT-B/16,PPCA r=20,0.1,95.305,93.43,
+9,5,ViT-B/16,PPCA r=20,0.3,95.89,94.22,
+9,5,ViT-B/16,PPCA r=20,1.0,96.35,94.82,
+9,5,ViT-B/16,PPCA r=20,3.0,96.535,95.15,(i) (v)
+9,5,ViT-B/16,PPCA r=20,10.0,96.465,95.07,(ii) (iii) (iv)
+9,5,ViT-B/16,PPCA r=20,30.0,96.39,94.9,
+9,5,ViT-B/16,PPCA r=20,100.0,95.89,94.3,
+9,5,ViT-B/16,PPCA r=100,0.0,94.49,92.42,
+9,5,ViT-B/16,PPCA r=100,0.03,94.97,93.06,
+9,5,ViT-B/16,PPCA r=100,0.1,95.56,93.84,
+9,5,ViT-B/16,PPCA r=100,0.3,96.18,94.54,
+9,5,ViT-B/16,PPCA r=100,1.0,96.505,95.09,
+9,5,ViT-B/16,PPCA r=100,3.0,96.61,95.28,(i) (v)
+9,5,ViT-B/16,PPCA r=100,10.0,96.485,95.17,(ii) (iii) (iv)
+9,5,ViT-B/16,PPCA r=100,30.0,96.385,94.93,
+9,5,ViT-B/16,PPCA r=100,100.0,95.89,94.28,
+9,5,ViT-B/16,full covariance,0.03,96.185,94.43,
+9,5,ViT-B/16,full covariance,0.1,96.325,94.67,
+9,5,ViT-B/16,full covariance,0.3,96.42,94.9,
+9,5,ViT-B/16,full covariance,1.0,96.515,95.03,(i) (v)
+9,5,ViT-B/16,full covariance,3.0,96.66,95.34,(iv)
+9,5,ViT-B/16,full covariance,10.0,96.48,95.16,(ii) (iii)
+9,5,ViT-B/16,full covariance,30.0,96.39,94.94,
+9,5,ViT-B/16,full covariance,100.0,95.885,94.27,
+9,5,ViT-B/16,FeCAM,0.1,94.04,91.54,
+9,5,ViT-B/16,FeCAM,0.3,94.37,92.04,
+9,5,ViT-B/16,FeCAM,1.0,94.99,92.84,
+9,5,ViT-B/16,FeCAM,3.0,95.695,93.83,(i)
+9,5,ViT-B/16,FeCAM,10.0,96.17,94.46,(ii) (iii) (iv) (v)
+9,5,ViT-B/16,FeCAM,30.0,96.1,94.32,
+9,5,ViT-B/16,FeCAM,100.0,95.735,93.99,
+9,5,ViT-B/16,shared covariance,0.001,97.09,95.98,
+9,5,ViT-B/16,shared covariance,0.003,97.085,95.97,
+9,5,ViT-B/16,shared covariance,0.01,97.115,95.97,
+9,5,ViT-B/16,shared covariance,0.03,97.135,95.99,
+9,5,ViT-B/16,shared covariance,0.1,97.19,96.04,
+9,5,ViT-B/16,shared covariance,0.3,97.245,96.05,(i) (ii) (iii) (iv) (v)
+9,5,ViT-B/16,shared covariance,1.0,97.235,95.99,
+9,5,ViT-B/16,shared covariance,3.0,96.995,95.77,
+9,5,ViT-B/16,ridge,1e-05,97.065,95.99,
+9,5,ViT-B/16,ridge,3e-05,97.065,95.99,
+9,5,ViT-B/16,ridge,0.0001,97.07,96.0,
+9,5,ViT-B/16,ridge,0.0003,97.07,96.0,
+9,5,ViT-B/16,ridge,0.001,97.08,96.0,
+9,5,ViT-B/16,ridge,0.003,97.115,96.03,
+9,5,ViT-B/16,ridge,0.01,97.125,96.01,(i)
+9,5,ViT-B/16,ridge,0.03,97.2,96.0,(iv)
+9,5,ViT-B/16,ridge,0.1,97.185,95.99,(ii) (iii) (v)
+9,5,DINOv3,PPCA r=20,0.0,97.56,96.68,
+9,5,DINOv3,PPCA r=20,0.03,97.83,97.0,
+9,5,DINOv3,PPCA r=20,0.1,98.345,97.55,
+9,5,DINOv3,PPCA r=20,0.3,98.815,98.25,
+9,5,DINOv3,PPCA r=20,1.0,99.25,98.8,
+9,5,DINOv3,PPCA r=20,3.0,99.375,99.01,
+9,5,DINOv3,PPCA r=20,10.0,99.365,99.01,
+9,5,DINOv3,PPCA r=20,30.0,99.32,99.0,(i) (v)
+9,5,DINOv3,PPCA r=20,100.0,99.005,98.67,(ii) (iii) (iv)
+9,5,DINOv3,PPCA r=100,0.0,98.735,98.23,
+9,5,DINOv3,PPCA r=100,0.03,98.9,98.4,
+9,5,DINOv3,PPCA r=100,0.1,99.105,98.65,
+9,5,DINOv3,PPCA r=100,0.3,99.215,98.77,
+9,5,DINOv3,PPCA r=100,1.0,99.305,98.91,
+9,5,DINOv3,PPCA r=100,3.0,99.315,98.95,
+9,5,DINOv3,PPCA r=100,10.0,99.365,99.05,(i) (v)
+9,5,DINOv3,PPCA r=100,30.0,99.275,98.95,(iv)
+9,5,DINOv3,PPCA r=100,100.0,98.995,98.65,(ii) (iii)
+9,5,DINOv3,full covariance,0.03,99.14,98.66,
+9,5,DINOv3,full covariance,0.1,99.125,98.67,
+9,5,DINOv3,full covariance,0.3,99.17,98.74,
+9,5,DINOv3,full covariance,1.0,99.25,98.86,
+9,5,DINOv3,full covariance,3.0,99.305,98.95,
+9,5,DINOv3,full covariance,10.0,99.36,99.04,(i) (v)
+9,5,DINOv3,full covariance,30.0,99.285,98.97,(iv)
+9,5,DINOv3,full covariance,100.0,98.995,98.65,(ii) (iii)
+9,5,DINOv3,FeCAM,0.1,99.14,98.66,
+9,5,DINOv3,FeCAM,0.3,99.17,98.72,
+9,5,DINOv3,FeCAM,1.0,99.21,98.78,
+9,5,DINOv3,FeCAM,3.0,99.295,98.91,
+9,5,DINOv3,FeCAM,10.0,99.39,99.06,(i) (v)
+9,5,DINOv3,FeCAM,30.0,99.355,99.01,(iv)
+9,5,DINOv3,FeCAM,100.0,99.14,98.8,(ii) (iii)
+9,5,DINOv3,shared covariance,0.001,99.335,98.97,(i)
+9,5,DINOv3,shared covariance,0.003,99.335,98.97,
+9,5,DINOv3,shared covariance,0.01,99.34,98.98,
+9,5,DINOv3,shared covariance,0.03,99.345,99.01,
+9,5,DINOv3,shared covariance,0.1,99.35,99.02,(iv)
+9,5,DINOv3,shared covariance,0.3,99.36,99.06,
+9,5,DINOv3,shared covariance,1.0,99.295,98.95,
+9,5,DINOv3,shared covariance,3.0,99.22,98.82,(ii) (iii) (v)
+9,5,DINOv3,ridge,1e-05,99.41,99.06,(i)
+9,5,DINOv3,ridge,3e-05,99.41,99.06,
+9,5,DINOv3,ridge,0.0001,99.41,99.06,
+9,5,DINOv3,ridge,0.0003,99.405,99.05,
+9,5,DINOv3,ridge,0.001,99.405,99.05,(iv)
+9,5,DINOv3,ridge,0.003,99.41,99.06,
+9,5,DINOv3,ridge,0.01,99.415,99.07,
+9,5,DINOv3,ridge,0.03,99.41,99.06,
+9,5,DINOv3,ridge,0.1,99.4,99.06,(ii) (iii) (v)

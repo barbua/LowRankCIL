@@ -1,0 +1,76 @@
+classifier,protocol,steps,order,average,final,constant
+PPCA r=20,equal,10,-1,93.9071,90.08,30
+PPCA r=100,equal,10,-1,93.9854,90.32,1
+FeCAM,equal,10,-1,93.9573,90.1,10.0
+shared covariance,equal,10,-1,93.9626,90.08,0.1
+ridge,equal,10,-1,94.2027,90.18,1e-05
+PPCA r=20,equal,10,0,93.055,89.19,1
+PPCA r=100,equal,10,0,93.8353,90.58,3
+FeCAM,equal,10,0,92.8438,89.14,3.0
+shared covariance,equal,10,0,93.8307,90.09,0.001
+ridge,equal,10,0,93.8462,89.95,0.1
+PPCA r=20,equal,10,1,93.9179,90.97,10
+PPCA r=100,equal,10,1,93.9227,90.93,10
+FeCAM,equal,10,1,91.2727,86.99,0.3
+shared covariance,equal,10,1,93.9213,90.46,0.001
+ridge,equal,10,1,93.9055,90.51,1e-05
+PPCA r=20,equal,10,2,93.3351,90.01,3
+PPCA r=100,equal,10,2,93.5434,90.52,3
+FeCAM,equal,10,2,93.0287,89.78,10.0
+shared covariance,equal,10,2,93.5869,89.89,0.001
+ridge,equal,10,2,93.5429,89.78,1e-05
+PPCA r=20,equal,10,3,91.0519,86.95,0.3
+PPCA r=100,equal,10,3,90.5496,86.63,0.1
+FeCAM,equal,10,3,91.8595,87.58,1.0
+shared covariance,equal,10,3,93.3562,89.62,0.3
+ridge,equal,10,3,93.5492,89.77,0.01
+PPCA r=20,equal,10,4,93.9049,90.67,10
+PPCA r=100,equal,10,4,94.0647,91.07,3
+FeCAM,equal,10,4,91.3303,86.98,0.1
+shared covariance,equal,10,4,93.8165,90.47,0.001
+ridge,equal,10,4,93.8527,90.47,0.1
+PPCA r=20,equal,5,-1,94.0105,90.74,3
+PPCA r=100,equal,5,-1,94.0703,90.96,1
+FeCAM,equal,5,-1,94.1488,90.84,10.0
+shared covariance,equal,5,-1,93.5998,89.87,3.0
+ridge,equal,5,-1,94.328,90.64,0.003
+PPCA r=20,equal,5,0,93.1353,89.96,100
+PPCA r=100,equal,5,0,93.822,91.01,30
+FeCAM,equal,5,0,93.5117,90.55,30.0
+shared covariance,equal,5,0,93.6183,90.55,0.001
+ridge,equal,5,0,93.7765,90.62,0.01
+PPCA r=20,equal,5,1,93.8517,91.15,10
+PPCA r=100,equal,5,1,94.0042,91.3,10
+FeCAM,equal,5,1,93.1728,90.11,100.0
+shared covariance,equal,5,1,93.4968,90.58,0.001
+ridge,equal,5,1,93.8655,90.94,1e-05
+PPCA r=20,equal,5,2,93.1635,90.38,30
+PPCA r=100,equal,5,2,93.5213,90.89,1
+FeCAM,equal,5,2,93.3182,90.52,10.0
+shared covariance,equal,5,2,93.4848,90.57,0.001
+ridge,equal,5,2,93.459,90.57,1e-05
+PPCA r=20,equal,5,3,93.9395,91.06,10
+PPCA r=100,equal,5,3,92.8357,89.82,0.3
+FeCAM,equal,5,3,93.5847,90.44,3.0
+shared covariance,equal,5,3,93.7827,90.53,0.1
+ridge,equal,5,3,93.7838,90.44,1e-05
+PPCA r=20,equal,5,4,93.424,90.57,30
+PPCA r=100,equal,5,4,93.4508,90.65,30
+FeCAM,equal,5,4,93.3195,90.51,30.0
+shared covariance,equal,5,4,93.3788,90.34,0.01
+ridge,equal,5,4,93.6053,90.51,0.03
+PPCA r=20,half-base,10,0,93.1986,91.81,10
+PPCA r=100,half-base,10,0,93.2092,91.86,3
+FeCAM,half-base,10,0,93.0368,91.59,3.0
+shared covariance,half-base,10,0,93.0077,91.33,0.001
+ridge,half-base,10,0,92.975,91.23,1e-05
+PPCA r=20,half-base,10,1,93.2579,91.93,30
+PPCA r=100,half-base,10,1,93.4487,92.23,10
+FeCAM,half-base,10,1,93.316,92.05,10.0
+shared covariance,half-base,10,1,93.1466,91.63,0.1
+ridge,half-base,10,1,93.1248,91.64,0.003
+PPCA r=20,half-base,10,2,93.3299,91.42,30
+PPCA r=100,half-base,10,2,93.6376,91.82,10
+FeCAM,half-base,10,2,93.0397,91.15,3.0
+shared covariance,half-base,10,2,93.108,91.23,0.001
+ridge,half-base,10,2,93.1324,91.22,0.03

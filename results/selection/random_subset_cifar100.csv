@@ -1,0 +1,41 @@
+subset,k,order,average,final
+"SNR, first task",200,0,92.864,91.47
+random,200,0,92.844,91.66
+"SNR, first task",200,1,92.64,91.61
+random,200,1,92.272,91.38
+"SNR, first task",200,2,92.679,91.58
+random,200,2,92.771,91.72
+"SNR, first task",200,3,92.896,91.3
+random,200,3,93.026,91.42
+"SNR, first task",200,4,91.898,91.33
+random,200,4,91.933,91.3
+"SNR, first task",200,5,92.945,91.34
+random,200,5,92.876,91.46
+"SNR, first task",200,6,92.869,91.45
+random,200,6,92.731,91.34
+"SNR, first task",200,7,93.122,91.35
+random,200,7,93.23,91.41
+"SNR, first task",200,8,92.87,91.75
+random,200,8,92.441,91.38
+"SNR, first task",200,9,92.993,91.6
+random,200,9,92.922,91.4
+"SNR, first task",200,10,92.15,91.5
+random,200,10,92.097,91.36
+"SNR, first task",200,11,92.821,91.4
+random,200,11,92.861,91.21
+"SNR, first task",200,12,92.249,91.57
+random,200,12,92.088,91.51
+"SNR, first task",200,13,92.829,91.63
+random,200,13,92.74,91.64
+"SNR, first task",200,14,92.948,91.51
+random,200,14,92.817,91.31
+"SNR, first task",200,15,93.585,91.48
+random,200,15,93.404,91.41
+"SNR, first task",200,16,93.017,91.51
+random,200,16,92.855,91.12
+"SNR, first task",200,17,92.991,91.47
+random,200,17,92.867,91.33
+"SNR, first task",200,18,93.012,91.6
+random,200,18,92.995,91.42
+"SNR, first task",200,19,93.166,91.6
+random,200,19,92.863,91.26

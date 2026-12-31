@@ -1,0 +1,51 @@
+classifier,protocol,steps,order,average,final,constant
+PPCA r=20,half-base,10,0,76.712,73.348,10.0
+PPCA r=20,half-base,5,0,76.761,73.348,10.0
+PPCA r=20,half-base,10,1,76.257,73.348,10.0
+PPCA r=20,half-base,5,1,76.309,73.348,10.0
+PPCA r=20,half-base,10,2,76.368,73.348,10.0
+PPCA r=20,half-base,5,2,76.397,73.348,10.0
+PPCA r=20,half-base,10,3,76.654,73.348,10.0
+PPCA r=20,half-base,5,3,76.727,73.348,10.0
+PPCA r=20,half-base,10,4,76.402,73.348,10.0
+PPCA r=20,half-base,5,4,76.418,73.348,10.0
+PPCA r=100,half-base,10,0,76.704,73.466,3.0
+PPCA r=100,half-base,5,0,76.748,73.466,3.0
+PPCA r=100,half-base,10,1,76.36,73.466,3.0
+PPCA r=100,half-base,5,1,76.397,73.466,3.0
+PPCA r=100,half-base,10,2,76.409,73.466,3.0
+PPCA r=100,half-base,5,2,76.455,73.466,3.0
+PPCA r=100,half-base,10,3,76.722,73.466,3.0
+PPCA r=100,half-base,5,3,76.794,73.466,3.0
+PPCA r=100,half-base,10,4,76.511,73.466,3.0
+PPCA r=100,half-base,5,4,76.528,73.466,3.0
+FeCAM,half-base,10,0,75.139,71.906,10.0
+FeCAM,half-base,5,0,75.177,71.906,10.0
+FeCAM,half-base,10,1,74.838,71.906,10.0
+FeCAM,half-base,5,1,74.868,71.906,10.0
+FeCAM,half-base,10,2,74.893,71.906,10.0
+FeCAM,half-base,5,2,74.932,71.906,10.0
+FeCAM,half-base,10,3,75.354,71.906,10.0
+FeCAM,half-base,5,3,75.417,71.906,10.0
+FeCAM,half-base,10,4,74.927,71.906,10.0
+FeCAM,half-base,5,4,74.933,71.906,10.0
+shared covariance,half-base,10,0,74.0873,70.292,0.3
+shared covariance,half-base,5,0,74.1751,70.292,0.3
+ridge,half-base,10,0,67.3058,62.428,0.003
+ridge,half-base,5,0,67.3753,62.428,0.003
+shared covariance,half-base,10,1,73.602,70.282,0.1
+shared covariance,half-base,5,1,73.6175,70.282,0.1
+ridge,half-base,10,1,66.4116,62.426,0.0001
+ridge,half-base,5,1,66.4721,62.426,0.0001
+shared covariance,half-base,10,2,73.6578,70.292,0.3
+shared covariance,half-base,5,2,73.6828,70.292,0.3
+ridge,half-base,10,2,67.0529,62.428,1e-05
+ridge,half-base,5,2,67.1297,62.428,1e-05
+shared covariance,half-base,10,3,74.087,70.292,0.3
+shared covariance,half-base,5,3,74.1599,70.292,0.3
+ridge,half-base,10,3,67.5342,62.43,0.0003
+ridge,half-base,5,3,67.6397,62.43,0.0003
+shared covariance,half-base,10,4,73.8914,70.282,0.1
+shared covariance,half-base,5,4,73.9118,70.282,0.1
+ridge,half-base,10,4,67.6007,62.428,1e-05
+ridge,half-base,5,4,67.6351,62.428,1e-05

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# large files: data sets, network weights and extracted features
+/data/
+/weights/
+/features/
+/figures/

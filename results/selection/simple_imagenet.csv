@@ -1,0 +1,13 @@
+quantity,method,k,constant,validation,test
+"overlap of PPCA and variance, mean over the classes",,200,,,0.8692
+"overlap of PPCA and variance, mean over the classes",,400,,,0.8878
+accuracy,PPCA,200,0.3,84.23,82.12
+accuracy,PPCA,400,0.3,86.42,84.29
+accuracy,variance,200,0.1,83.71,81.33
+accuracy,variance,400,0.3,86.42,84.27
+accuracy,shared PPCA,200,1.0,86.24,84.35
+accuracy,shared PPCA,400,1.0,86.91,85.08
+accuracy,random 0,200,0.3,84.07,81.75
+accuracy,random 0,400,0.3,86.09,83.99
+low-rank classifier,PPCA r=20,1024,3.0,87.05,85.27
+low-rank classifier,PPCA r=20,1024,0,79.75,76.8

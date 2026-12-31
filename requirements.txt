@@ -1,0 +1,10 @@
+# Tested with Python 3.14, torch 2.14.1 (CUDA 13.2), torchvision 0.29.1, timm 1.0.32, numpy 2.4.6, scipy 1.18.1 and
+# matplotlib 3.11.0 on Windows 11 with an RTX 5080 Laptop GPU (16 GB). Install torch for your CUDA version first:
+# https://pytorch.org
+torch>=2.3
+torchvision>=0.18
+timm>=1.0.20
+safetensors
+numpy
+scipy
+matplotlib>=3.7

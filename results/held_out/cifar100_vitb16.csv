@@ -1,0 +1,411 @@
+classifier,protocol,steps,order,average,final,constant
+PPCA r=20,equal,10,2,87.0577,82.11,1
+PPCA r=20,equal,5,2,86.2703,82.11,1
+PPCA r=20,equal,10,3,87.485,82.11,1
+PPCA r=20,equal,5,10,85.3503,82.11,1
+PPCA r=20,equal,5,12,86.1528,82.11,1
+PPCA r=20,equal,10,14,86.7926,82.11,1
+PPCA r=20,equal,5,17,86.5037,82.11,1
+PPCA r=20,equal,10,18,88.2255,82.11,1
+PPCA r=20,equal,5,19,87.0237,82.11,1
+PPCA r=20,half-base,10,1,85.1224,83.43,3
+PPCA r=20,half-base,5,1,85.1029,83.43,3
+PPCA r=20,half-base,10,5,85.8488,83.43,3
+PPCA r=20,half-base,5,5,85.8157,83.43,3
+PPCA r=20,half-base,10,6,85.7023,83.43,3
+PPCA r=20,half-base,5,6,85.8471,83.43,3
+PPCA r=20,half-base,10,7,86.227,83.43,3
+PPCA r=20,half-base,5,7,86.3177,83.43,3
+PPCA r=20,half-base,10,8,85.3816,83.43,3
+PPCA r=20,half-base,5,8,85.4694,83.43,3
+PPCA r=20,half-base,10,9,85.5337,83.43,3
+PPCA r=20,half-base,5,9,85.6239,83.43,3
+PPCA r=20,half-base,10,10,84.6537,83.43,3
+PPCA r=20,half-base,5,10,84.6976,83.43,3
+PPCA r=20,half-base,10,16,85.9208,83.43,3
+PPCA r=20,half-base,5,16,85.834,83.43,3
+PPCA r=20,half-base,10,17,85.8497,83.43,3
+PPCA r=20,half-base,5,17,85.9631,83.43,3
+PPCA r=20,equal,5,-1,87.536,83.43,3
+PPCA r=20,equal,10,0,88.0847,83.43,3
+PPCA r=20,equal,5,1,86.8685,83.43,3
+PPCA r=20,equal,5,3,87.8918,83.43,3
+PPCA r=20,equal,10,4,87.7119,83.43,3
+PPCA r=20,equal,5,4,87.061,83.43,3
+PPCA r=20,equal,10,5,89.0594,83.43,3
+PPCA r=20,equal,10,6,88.6158,83.43,3
+PPCA r=20,equal,5,6,87.5768,83.43,3
+PPCA r=20,equal,10,8,88.145,83.43,3
+PPCA r=20,equal,5,9,87.216,83.43,3
+PPCA r=20,equal,10,10,87.1352,83.43,3
+PPCA r=20,equal,10,13,87.4345,83.43,3
+PPCA r=20,equal,5,14,86.9385,83.43,3
+PPCA r=20,equal,10,15,88.4619,83.43,3
+PPCA r=20,equal,5,15,87.8843,83.43,3
+PPCA r=20,equal,10,16,87.9745,83.43,3
+PPCA r=20,equal,5,16,87.5902,83.43,3
+PPCA r=20,equal,5,18,88.1127,83.43,3
+PPCA r=20,equal,10,19,88.7301,83.43,3
+PPCA r=20,half-base,10,0,85.1359,83.1,10
+PPCA r=20,half-base,5,0,85.2359,83.1,10
+PPCA r=20,half-base,10,2,85.2778,83.1,10
+PPCA r=20,half-base,5,2,85.2749,83.1,10
+PPCA r=20,half-base,10,3,85.9551,83.1,10
+PPCA r=20,half-base,5,3,85.9606,83.1,10
+PPCA r=20,half-base,10,4,84.7819,83.1,10
+PPCA r=20,half-base,5,4,84.84,83.1,10
+PPCA r=20,half-base,10,11,85.4955,83.1,10
+PPCA r=20,half-base,5,11,85.556,83.1,10
+PPCA r=20,half-base,10,12,84.308,83.1,10
+PPCA r=20,half-base,5,12,84.3061,83.1,10
+PPCA r=20,half-base,10,13,84.5987,83.1,10
+PPCA r=20,half-base,5,13,84.6597,83.1,10
+PPCA r=20,half-base,10,14,85.1059,83.1,10
+PPCA r=20,half-base,5,14,85.0676,83.1,10
+PPCA r=20,half-base,10,15,85.9998,83.1,10
+PPCA r=20,half-base,5,15,85.9754,83.1,10
+PPCA r=20,half-base,10,18,86.0607,83.1,10
+PPCA r=20,half-base,5,18,85.9601,83.1,10
+PPCA r=20,half-base,10,19,85.8025,83.1,10
+PPCA r=20,half-base,5,19,85.7216,83.1,10
+PPCA r=20,equal,10,-1,88.309,83.1,10
+PPCA r=20,equal,5,0,87.0108,83.1,10
+PPCA r=20,equal,10,1,87.5024,83.1,10
+PPCA r=20,equal,5,5,88.025,83.1,10
+PPCA r=20,equal,10,7,88.9061,83.1,10
+PPCA r=20,equal,5,7,88.3275,83.1,10
+PPCA r=20,equal,5,8,87.3017,83.1,10
+PPCA r=20,equal,5,13,86.1675,83.1,10
+PPCA r=20,equal,10,17,87.7735,83.1,10
+PPCA r=20,equal,10,9,86.8719,81.85,30
+PPCA r=20,equal,5,11,86.735,81.85,30
+PPCA r=20,equal,10,12,86.6733,81.85,30
+PPCA r=20,equal,10,11,85.7509,79.84,100
+PPCA r=100,equal,10,16,87.6721,82.87,0.3
+PPCA r=100,equal,10,18,88.6596,82.87,0.3
+PPCA r=100,half-base,10,0,86.0111,84.08,1
+PPCA r=100,half-base,5,0,86.0888,84.08,1
+PPCA r=100,half-base,10,7,86.6906,84.08,1
+PPCA r=100,half-base,5,7,86.7921,84.08,1
+PPCA r=100,half-base,10,13,85.6603,84.08,1
+PPCA r=100,half-base,5,13,85.7224,84.08,1
+PPCA r=100,half-base,10,14,85.9623,84.08,1
+PPCA r=100,half-base,5,14,85.9269,84.08,1
+PPCA r=100,half-base,10,19,86.6023,84.08,1
+PPCA r=100,half-base,5,19,86.5427,84.08,1
+PPCA r=100,equal,10,-1,89.3245,84.08,1
+PPCA r=100,equal,5,-1,88.4518,84.08,1
+PPCA r=100,equal,10,1,88.3761,84.08,1
+PPCA r=100,equal,10,2,88.5832,84.08,1
+PPCA r=100,equal,5,2,87.8752,84.08,1
+PPCA r=100,equal,10,3,88.8987,84.08,1
+PPCA r=100,equal,10,5,89.3215,84.08,1
+PPCA r=100,equal,5,7,89.0952,84.08,1
+PPCA r=100,equal,10,8,88.7472,84.08,1
+PPCA r=100,equal,5,8,88.0485,84.08,1
+PPCA r=100,equal,10,9,88.5826,84.08,1
+PPCA r=100,equal,5,9,87.6093,84.08,1
+PPCA r=100,equal,10,10,87.7165,84.08,1
+PPCA r=100,equal,5,10,86.9893,84.08,1
+PPCA r=100,equal,10,11,88.45,84.08,1
+PPCA r=100,equal,10,13,88.0076,84.08,1
+PPCA r=100,equal,10,14,88.4695,84.08,1
+PPCA r=100,equal,10,15,88.8059,84.08,1
+PPCA r=100,equal,5,16,88.3602,84.08,1
+PPCA r=100,equal,10,17,88.476,84.08,1
+PPCA r=100,equal,10,19,89.3923,84.08,1
+PPCA r=100,equal,5,19,88.6435,84.08,1
+PPCA r=100,half-base,10,1,86.0448,84.22,3
+PPCA r=100,half-base,5,1,86.0286,84.22,3
+PPCA r=100,half-base,10,2,86.2263,84.22,3
+PPCA r=100,half-base,5,2,86.2346,84.22,3
+PPCA r=100,half-base,10,3,86.7646,84.22,3
+PPCA r=100,half-base,5,3,86.768,84.22,3
+PPCA r=100,half-base,10,4,85.733,84.22,3
+PPCA r=100,half-base,5,4,85.7846,84.22,3
+PPCA r=100,half-base,10,5,86.4288,84.22,3
+PPCA r=100,half-base,5,5,86.3967,84.22,3
+PPCA r=100,half-base,10,6,86.4898,84.22,3
+PPCA r=100,half-base,5,6,86.6324,84.22,3
+PPCA r=100,half-base,10,8,86.2781,84.22,3
+PPCA r=100,half-base,5,8,86.3669,84.22,3
+PPCA r=100,half-base,10,9,86.363,84.22,3
+PPCA r=100,half-base,5,9,86.4456,84.22,3
+PPCA r=100,half-base,10,10,85.4233,84.22,3
+PPCA r=100,half-base,5,10,85.4766,84.22,3
+PPCA r=100,half-base,10,11,86.3629,84.22,3
+PPCA r=100,half-base,5,11,86.4266,84.22,3
+PPCA r=100,half-base,10,12,85.3722,84.22,3
+PPCA r=100,half-base,5,12,85.3771,84.22,3
+PPCA r=100,half-base,10,15,86.8849,84.22,3
+PPCA r=100,half-base,5,15,86.8687,84.22,3
+PPCA r=100,half-base,10,16,86.744,84.22,3
+PPCA r=100,half-base,5,16,86.6409,84.22,3
+PPCA r=100,half-base,10,17,86.5783,84.22,3
+PPCA r=100,half-base,5,17,86.6688,84.22,3
+PPCA r=100,half-base,10,18,86.9216,84.22,3
+PPCA r=100,half-base,5,18,86.8432,84.22,3
+PPCA r=100,equal,5,0,87.8957,84.22,3
+PPCA r=100,equal,5,1,87.8107,84.22,3
+PPCA r=100,equal,5,3,88.459,84.22,3
+PPCA r=100,equal,10,4,88.2908,84.22,3
+PPCA r=100,equal,5,4,87.7415,84.22,3
+PPCA r=100,equal,10,6,89.1619,84.22,3
+PPCA r=100,equal,5,6,88.2098,84.22,3
+PPCA r=100,equal,10,7,89.6557,84.22,3
+PPCA r=100,equal,5,11,88.1948,84.22,3
+PPCA r=100,equal,10,12,88.2979,84.22,3
+PPCA r=100,equal,5,12,87.639,84.22,3
+PPCA r=100,equal,5,14,87.7815,84.22,3
+PPCA r=100,equal,5,15,88.5307,84.22,3
+PPCA r=100,equal,5,17,88.0707,84.22,3
+PPCA r=100,equal,5,18,88.8623,84.22,3
+PPCA r=100,equal,10,0,88.2538,83.44,10
+PPCA r=100,equal,5,5,88.2055,83.44,10
+PPCA r=100,equal,5,13,86.4255,83.44,10
+FeCAM,equal,10,2,85.1667,79.63,3.0
+FeCAM,equal,10,3,85.7976,79.63,3.0
+FeCAM,half-base,10,0,83.7484,81.54,10.0
+FeCAM,half-base,5,0,83.8644,81.54,10.0
+FeCAM,half-base,10,1,83.2863,81.54,10.0
+FeCAM,half-base,5,1,83.2935,81.54,10.0
+FeCAM,half-base,10,2,83.7298,81.54,10.0
+FeCAM,half-base,5,2,83.7424,81.54,10.0
+FeCAM,half-base,10,3,84.4388,81.54,10.0
+FeCAM,half-base,5,3,84.4422,81.54,10.0
+FeCAM,half-base,10,4,83.1641,81.54,10.0
+FeCAM,half-base,5,4,83.2467,81.54,10.0
+FeCAM,half-base,10,6,84.0811,81.54,10.0
+FeCAM,half-base,5,6,84.2277,81.54,10.0
+FeCAM,half-base,10,7,84.4899,81.54,10.0
+FeCAM,half-base,5,7,84.5731,81.54,10.0
+FeCAM,half-base,10,8,83.7453,81.54,10.0
+FeCAM,half-base,5,8,83.8547,81.54,10.0
+FeCAM,half-base,10,9,84.0081,81.54,10.0
+FeCAM,half-base,5,9,84.1011,81.54,10.0
+FeCAM,half-base,10,10,82.8522,81.54,10.0
+FeCAM,half-base,5,10,82.9048,81.54,10.0
+FeCAM,half-base,10,11,83.8855,81.54,10.0
+FeCAM,half-base,5,11,83.9475,81.54,10.0
+FeCAM,half-base,10,12,82.9045,81.54,10.0
+FeCAM,half-base,5,12,82.8934,81.54,10.0
+FeCAM,half-base,10,13,83.0812,81.54,10.0
+FeCAM,half-base,5,13,83.1535,81.54,10.0
+FeCAM,half-base,10,14,83.6539,81.54,10.0
+FeCAM,half-base,5,14,83.6328,81.54,10.0
+FeCAM,half-base,10,15,84.377,81.54,10.0
+FeCAM,half-base,5,15,84.3351,81.54,10.0
+FeCAM,half-base,10,16,84.3,81.54,10.0
+FeCAM,half-base,5,16,84.2113,81.54,10.0
+FeCAM,half-base,10,17,84.1536,81.54,10.0
+FeCAM,half-base,5,17,84.2619,81.54,10.0
+FeCAM,half-base,10,18,84.6511,81.54,10.0
+FeCAM,half-base,5,18,84.5495,81.54,10.0
+FeCAM,half-base,10,19,84.4179,81.54,10.0
+FeCAM,half-base,5,19,84.3191,81.54,10.0
+FeCAM,equal,5,-1,85.848,81.54,10.0
+FeCAM,equal,5,2,85.6988,81.54,10.0
+FeCAM,equal,10,4,86.0572,81.54,10.0
+FeCAM,equal,5,4,85.3447,81.54,10.0
+FeCAM,equal,10,5,87.2012,81.54,10.0
+FeCAM,equal,5,5,86.2522,81.54,10.0
+FeCAM,equal,10,6,87.0724,81.54,10.0
+FeCAM,equal,5,6,85.9555,81.54,10.0
+FeCAM,equal,5,7,86.9188,81.54,10.0
+FeCAM,equal,10,8,86.9011,81.54,10.0
+FeCAM,equal,5,8,86.0213,81.54,10.0
+FeCAM,equal,10,10,85.592,81.54,10.0
+FeCAM,equal,5,10,84.8255,81.54,10.0
+FeCAM,equal,10,11,86.6202,81.54,10.0
+FeCAM,equal,5,11,85.9755,81.54,10.0
+FeCAM,equal,10,13,85.5296,81.54,10.0
+FeCAM,equal,5,13,84.6655,81.54,10.0
+FeCAM,equal,10,14,86.428,81.54,10.0
+FeCAM,equal,5,14,85.5038,81.54,10.0
+FeCAM,equal,10,15,86.916,81.54,10.0
+FeCAM,equal,5,16,86.2138,81.54,10.0
+FeCAM,equal,10,17,86.2838,81.54,10.0
+FeCAM,equal,10,18,87.7338,81.54,10.0
+FeCAM,equal,5,18,86.8738,81.54,10.0
+FeCAM,equal,10,19,87.2256,81.54,10.0
+FeCAM,equal,5,19,86.5172,81.54,10.0
+FeCAM,half-base,10,5,83.5784,81.1,30.0
+FeCAM,half-base,5,5,83.5301,81.1,30.0
+FeCAM,equal,10,-1,86.5727,81.1,30.0
+FeCAM,equal,10,0,86.4589,81.1,30.0
+FeCAM,equal,5,0,85.3775,81.1,30.0
+FeCAM,equal,10,1,85.7295,81.1,30.0
+FeCAM,equal,5,1,85.0642,81.1,30.0
+FeCAM,equal,5,3,86.2367,81.1,30.0
+FeCAM,equal,10,7,87.1305,81.1,30.0
+FeCAM,equal,10,9,86.4582,81.1,30.0
+FeCAM,equal,5,9,85.3658,81.1,30.0
+FeCAM,equal,10,12,86.0233,81.1,30.0
+FeCAM,equal,5,12,85.2092,81.1,30.0
+FeCAM,equal,5,15,85.97,81.1,30.0
+FeCAM,equal,10,16,86.4272,81.1,30.0
+FeCAM,equal,5,17,85.375,81.1,30.0
+shared covariance,half-base,10,0,86.0961,83.54,0.001
+shared covariance,half-base,5,0,86.1726,83.54,0.001
+shared covariance,half-base,10,1,85.909,83.54,0.001
+shared covariance,half-base,5,1,85.8938,83.54,0.001
+shared covariance,half-base,10,2,85.8273,83.46,0.03
+shared covariance,half-base,5,2,85.8639,83.46,0.03
+shared covariance,half-base,10,3,86.5056,83.54,0.003
+shared covariance,half-base,5,3,86.4783,83.54,0.003
+shared covariance,half-base,10,4,85.0774,83.54,0.001
+shared covariance,half-base,5,4,85.1431,83.54,0.001
+shared covariance,half-base,10,5,86.2064,83.54,0.001
+shared covariance,half-base,5,5,86.1446,83.54,0.001
+shared covariance,half-base,10,6,86.0004,83.54,0.001
+shared covariance,half-base,5,6,86.122,83.54,0.001
+shared covariance,half-base,10,7,86.6382,83.46,0.03
+shared covariance,half-base,5,7,86.6957,83.46,0.03
+shared covariance,half-base,10,8,85.9597,83.54,0.001
+shared covariance,half-base,5,8,86.0545,83.54,0.001
+shared covariance,half-base,10,9,86.068,83.54,0.001
+shared covariance,half-base,5,9,86.0989,83.54,0.001
+shared covariance,half-base,10,10,85.0963,83.54,0.003
+shared covariance,half-base,5,10,85.1362,83.54,0.003
+shared covariance,half-base,10,11,85.9235,83.22,0.1
+shared covariance,half-base,5,11,85.9891,83.22,0.1
+shared covariance,half-base,10,12,85.4861,83.54,0.003
+shared covariance,half-base,5,12,85.5369,83.54,0.003
+shared covariance,half-base,10,13,85.2478,83.54,0.003
+shared covariance,half-base,5,13,85.3337,83.54,0.003
+shared covariance,half-base,10,14,85.6474,83.54,0.001
+shared covariance,half-base,5,14,85.6356,83.54,0.001
+shared covariance,half-base,10,15,86.5662,83.54,0.001
+shared covariance,half-base,5,15,86.5695,83.54,0.001
+shared covariance,half-base,10,16,86.54,83.46,0.03
+shared covariance,half-base,5,16,86.4633,83.46,0.03
+shared covariance,half-base,10,17,86.2601,83.56,0.01
+shared covariance,half-base,5,17,86.367,83.56,0.01
+shared covariance,half-base,10,18,86.5565,83.54,0.001
+shared covariance,half-base,5,18,86.4779,83.54,0.001
+shared covariance,half-base,10,19,86.739,83.54,0.001
+shared covariance,half-base,5,19,86.662,83.54,0.001
+shared covariance,equal,10,-1,89.1687,83.54,0.001
+shared covariance,equal,5,-1,87.8128,83.06,0.3
+shared covariance,equal,10,0,88.5796,83.06,0.3
+shared covariance,equal,5,0,88.0503,83.46,0.03
+shared covariance,equal,10,1,88.3954,83.06,0.3
+shared covariance,equal,5,1,88.0753,83.46,0.03
+shared covariance,equal,10,2,88.7218,83.54,0.001
+shared covariance,equal,5,2,87.9572,83.54,0.001
+shared covariance,equal,10,3,88.9738,83.46,0.03
+shared covariance,equal,5,3,88.3422,83.54,0.001
+shared covariance,equal,10,4,88.3175,83.54,0.001
+shared covariance,equal,5,4,87.523,83.54,0.001
+shared covariance,equal,10,5,89.5768,83.54,0.001
+shared covariance,equal,5,5,88.4865,83.22,0.1
+shared covariance,equal,10,6,88.7982,83.06,0.3
+shared covariance,equal,5,6,87.9165,83.22,0.1
+shared covariance,equal,10,7,88.9224,82.62,1.0
+shared covariance,equal,5,7,89.3638,83.54,0.001
+shared covariance,equal,10,8,88.9277,83.54,0.001
+shared covariance,equal,5,8,88.1647,83.54,0.003
+shared covariance,equal,10,9,88.626,83.22,0.1
+shared covariance,equal,5,9,87.8747,83.54,0.001
+shared covariance,equal,10,10,87.9768,83.46,0.03
+shared covariance,equal,5,10,87.2047,83.54,0.001
+shared covariance,equal,10,11,88.5203,83.06,0.3
+shared covariance,equal,5,11,87.8837,83.06,0.3
+shared covariance,equal,10,12,87.7379,82.62,1.0
+shared covariance,equal,5,12,87.7782,83.22,0.1
+shared covariance,equal,10,13,87.5643,83.06,0.3
+shared covariance,equal,5,13,86.9688,83.54,0.001
+shared covariance,equal,10,14,88.4305,83.54,0.001
+shared covariance,equal,5,14,86.9128,83.06,0.3
+shared covariance,equal,10,15,89.1592,83.54,0.001
+shared covariance,equal,5,15,88.4722,83.54,0.001
+shared covariance,equal,10,16,88.7925,83.22,0.1
+shared covariance,equal,5,16,88.387,83.46,0.03
+shared covariance,equal,10,17,88.0004,83.06,0.3
+shared covariance,equal,5,17,88.0062,83.46,0.03
+shared covariance,equal,10,18,89.6209,83.54,0.001
+shared covariance,equal,5,18,88.7303,83.46,0.03
+shared covariance,equal,10,19,89.5423,83.22,0.1
+shared covariance,equal,5,19,88.9788,83.54,0.001
+ridge,half-base,10,0,87.058,84.65,1e-05
+ridge,half-base,5,0,87.1311,84.65,1e-05
+ridge,half-base,10,1,87.0184,84.56,0.01
+ridge,half-base,5,1,87.0251,84.56,0.01
+ridge,half-base,10,2,87.1334,84.56,0.01
+ridge,half-base,5,2,87.1068,84.56,0.01
+ridge,half-base,10,3,87.6402,84.65,1e-05
+ridge,half-base,5,3,87.6437,84.65,1e-05
+ridge,half-base,10,4,86.311,84.65,1e-05
+ridge,half-base,5,4,86.3679,84.65,1e-05
+ridge,half-base,10,5,87.5479,84.65,1e-05
+ridge,half-base,5,5,87.4895,84.65,1e-05
+ridge,half-base,10,6,87.2714,84.65,1e-05
+ridge,half-base,5,6,87.4094,84.65,1e-05
+ridge,half-base,10,7,87.8744,84.65,1e-05
+ridge,half-base,5,7,87.964,84.65,1e-05
+ridge,half-base,10,8,86.998,84.59,0.003
+ridge,half-base,5,8,87.0696,84.59,0.003
+ridge,half-base,10,9,87.3155,84.65,1e-05
+ridge,half-base,5,9,87.3825,84.65,1e-05
+ridge,half-base,10,10,86.2387,84.56,0.01
+ridge,half-base,5,10,86.3183,84.56,0.01
+ridge,half-base,10,11,87.3411,84.56,0.01
+ridge,half-base,5,11,87.3922,84.56,0.01
+ridge,half-base,10,12,86.2954,84.59,0.003
+ridge,half-base,5,12,86.3066,84.59,0.003
+ridge,half-base,10,13,86.4986,84.37,0.03
+ridge,half-base,5,13,86.601,84.37,0.03
+ridge,half-base,10,14,87.1226,84.65,1e-05
+ridge,half-base,5,14,87.1212,84.65,1e-05
+ridge,half-base,10,15,87.8109,84.65,1e-05
+ridge,half-base,5,15,87.7792,84.65,1e-05
+ridge,half-base,10,16,87.6613,84.65,1e-05
+ridge,half-base,5,16,87.5542,84.65,1e-05
+ridge,half-base,10,17,87.4592,84.65,1e-05
+ridge,half-base,5,17,87.5509,84.65,1e-05
+ridge,half-base,10,18,87.5775,84.59,0.003
+ridge,half-base,5,18,87.5423,84.59,0.003
+ridge,half-base,10,19,87.6773,84.65,1e-05
+ridge,half-base,5,19,87.5696,84.65,1e-05
+ridge,equal,10,-1,89.9214,84.09,0.1
+ridge,equal,5,-1,89.0238,84.09,0.1
+ridge,equal,10,0,89.8399,84.56,0.01
+ridge,equal,5,0,88.8348,84.37,0.03
+ridge,equal,10,1,89.469,84.09,0.1
+ridge,equal,5,1,88.9157,84.37,0.03
+ridge,equal,10,2,89.8015,84.65,1e-05
+ridge,equal,5,2,89.0438,84.59,0.003
+ridge,equal,10,3,89.9829,84.65,1e-05
+ridge,equal,5,3,89.323,84.59,0.003
+ridge,equal,10,4,89.2037,84.37,0.03
+ridge,equal,5,4,88.3213,84.09,0.1
+ridge,equal,10,5,90.5812,84.65,1e-05
+ridge,equal,5,5,89.5757,84.37,0.03
+ridge,equal,10,6,90.2706,84.65,1e-05
+ridge,equal,5,6,89.2937,84.56,0.01
+ridge,equal,10,7,90.854,84.59,0.003
+ridge,equal,5,7,90.3083,84.65,1e-05
+ridge,equal,10,8,89.7386,84.37,0.03
+ridge,equal,5,8,89.1533,84.65,1e-05
+ridge,equal,10,9,89.673,84.37,0.03
+ridge,equal,5,9,88.4705,84.09,0.1
+ridge,equal,10,10,88.8513,84.09,0.1
+ridge,equal,5,10,88.3065,84.62,0.001
+ridge,equal,10,11,89.5664,84.09,0.1
+ridge,equal,5,11,89.3417,84.65,1e-05
+ridge,equal,10,12,89.1925,84.09,0.1
+ridge,equal,5,12,88.855,84.65,1e-05
+ridge,equal,10,13,89.0293,84.65,1e-05
+ridge,equal,5,13,88.1012,84.56,0.01
+ridge,equal,10,14,89.6794,84.65,1e-05
+ridge,equal,5,14,88.8,84.65,1e-05
+ridge,equal,10,15,89.8046,84.09,0.1
+ridge,equal,5,15,89.5525,84.65,1e-05
+ridge,equal,10,16,89.5137,84.09,0.1
+ridge,equal,5,16,89.365,84.65,1e-05
+ridge,equal,10,17,89.3041,84.09,0.1
+ridge,equal,5,17,89.22,84.65,1e-05
+ridge,equal,10,18,90.5354,84.65,1e-05
+ridge,equal,5,18,89.7483,84.65,1e-05
+ridge,equal,10,19,90.3109,84.65,1e-05
+ridge,equal,5,19,89.5892,84.65,1e-05

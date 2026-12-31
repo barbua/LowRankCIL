@@ -1,0 +1,31 @@
+quantity,method,k,constant,validation,test
+"overlap of PPCA and variance, mean over the classes",,200,,,0.8756
+"overlap of PPCA and variance, mean over the classes",,400,,,0.897
+"overlap of PPCA and variance, mean over the classes",,600,,,0.9188
+"overlap of PPCA and variance, mean over the classes",,800,,,0.9467
+accuracy,PPCA,200,0.3,90.58,90.55
+accuracy,PPCA,400,0.3,91.62,91.89
+accuracy,PPCA,600,1.0,92.16,92.45
+accuracy,PPCA,800,1.0,92.34,92.4
+accuracy,variance,200,0.3,90.3,90.52
+accuracy,variance,400,1.0,91.6,91.87
+accuracy,variance,600,1.0,92.28,92.49
+accuracy,variance,800,1.0,92.68,92.31
+accuracy,shared PPCA,200,1.0,91.44,91.58
+accuracy,shared PPCA,400,1.0,92.04,92.15
+accuracy,shared PPCA,600,1.0,92.4,92.31
+accuracy,shared PPCA,800,1.0,92.66,92.39
+accuracy,random 0,200,0.1,88.62,89.13
+accuracy,random 0,400,0.3,91.32,91.06
+accuracy,random 0,600,1.0,91.84,91.85
+accuracy,random 0,800,1.0,92.36,92.29
+accuracy,random 1,200,0.1,88.62,89.01
+accuracy,random 1,400,0.1,91.08,90.81
+accuracy,random 1,600,1.0,91.82,91.57
+accuracy,random 1,800,1.0,92.28,92.29
+accuracy,random 2,200,0.1,88.84,88.89
+accuracy,random 2,400,0.1,91.14,90.84
+accuracy,random 2,600,1.0,91.76,91.85
+accuracy,random 2,800,0.3,92.22,92.02
+low-rank classifier,PPCA r=20,1024,3.0,92.22,92.42
+low-rank classifier,PPCA r=20,1024,0,87.18,87.15

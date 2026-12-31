@@ -1,0 +1,2461 @@
+classifier,protocol,steps,order,average,final,constant
+nearest class mean,half-base,10,0,91.8791,90.26,
+nearest class mean,half-base,5,0,91.9515,90.26,
+nearest class mean,half-base,10,1,91.6389,90.26,
+nearest class mean,half-base,5,1,91.6651,90.26,
+nearest class mean,half-base,10,2,91.4248,90.26,
+nearest class mean,half-base,5,2,91.4567,90.26,
+nearest class mean,half-base,10,3,92.0587,90.26,
+nearest class mean,half-base,5,3,92.0659,90.26,
+nearest class mean,half-base,10,4,91.0012,90.26,
+nearest class mean,half-base,5,4,91.0191,90.26,
+nearest class mean,half-base,10,5,91.8761,90.26,
+nearest class mean,half-base,5,5,91.8357,90.26,
+nearest class mean,half-base,10,6,91.675,90.26,
+nearest class mean,half-base,5,6,91.7888,90.26,
+nearest class mean,half-base,10,7,92.4958,90.26,
+nearest class mean,half-base,5,7,92.5496,90.26,
+nearest class mean,half-base,10,8,91.5364,90.26,
+nearest class mean,half-base,5,8,91.5811,90.26,
+nearest class mean,half-base,10,9,92.1491,90.26,
+nearest class mean,half-base,5,9,92.1601,90.26,
+nearest class mean,half-base,10,10,90.9036,90.26,
+nearest class mean,half-base,5,10,90.9754,90.26,
+nearest class mean,half-base,10,11,92.1104,90.26,
+nearest class mean,half-base,5,11,92.1168,90.26,
+nearest class mean,half-base,10,12,91.2009,90.26,
+nearest class mean,half-base,5,12,91.1864,90.26,
+nearest class mean,half-base,10,13,91.5462,90.26,
+nearest class mean,half-base,5,13,91.5984,90.26,
+nearest class mean,half-base,10,14,91.8536,90.26,
+nearest class mean,half-base,5,14,91.8088,90.26,
+nearest class mean,half-base,10,15,92.7163,90.26,
+nearest class mean,half-base,5,15,92.6856,90.26,
+nearest class mean,half-base,10,16,92.2905,90.26,
+nearest class mean,half-base,5,16,92.1919,90.26,
+nearest class mean,half-base,10,17,91.876,90.26,
+nearest class mean,half-base,5,17,91.912,90.26,
+nearest class mean,half-base,10,18,92.0436,90.26,
+nearest class mean,half-base,5,18,91.9686,90.26,
+nearest class mean,half-base,10,19,92.0801,90.26,
+nearest class mean,half-base,5,19,92.0182,90.26,
+nearest class mean,equal,10,-1,93.8806,90.26,
+nearest class mean,equal,5,-1,93.3737,90.26,
+nearest class mean,equal,10,0,93.8909,90.26,
+nearest class mean,equal,5,0,93.2637,90.26,
+nearest class mean,equal,10,1,93.3082,90.26,
+nearest class mean,equal,5,1,92.852,90.26,
+nearest class mean,equal,10,2,93.0782,90.26,
+nearest class mean,equal,5,2,92.5003,90.26,
+nearest class mean,equal,10,3,93.252,90.26,
+nearest class mean,equal,5,3,92.9153,90.26,
+nearest class mean,equal,10,4,92.8615,90.26,
+nearest class mean,equal,5,4,92.4387,90.26,
+nearest class mean,equal,10,5,93.8873,90.26,
+nearest class mean,equal,5,5,93.3037,90.26,
+nearest class mean,equal,10,6,93.8324,90.26,
+nearest class mean,equal,5,6,93.2295,90.26,
+nearest class mean,equal,10,7,94.3339,90.26,
+nearest class mean,equal,5,7,94.0895,90.26,
+nearest class mean,equal,10,8,93.2812,90.26,
+nearest class mean,equal,5,8,92.7337,90.26,
+nearest class mean,equal,10,9,93.4786,90.26,
+nearest class mean,equal,5,9,92.8353,90.26,
+nearest class mean,equal,10,10,92.7752,90.26,
+nearest class mean,equal,5,10,92.2987,90.26,
+nearest class mean,equal,10,11,93.6751,90.26,
+nearest class mean,equal,5,11,93.3762,90.26,
+nearest class mean,equal,10,12,93.3968,90.26,
+nearest class mean,equal,5,12,93.0228,90.26,
+nearest class mean,equal,10,13,92.7049,90.26,
+nearest class mean,equal,5,13,92.092,90.26,
+nearest class mean,equal,10,14,93.1195,90.26,
+nearest class mean,equal,5,14,92.5387,90.26,
+nearest class mean,equal,10,15,94.0739,90.26,
+nearest class mean,equal,5,15,93.7137,90.26,
+nearest class mean,equal,10,16,93.7234,90.26,
+nearest class mean,equal,5,16,93.3687,90.26,
+nearest class mean,equal,10,17,93.0172,90.26,
+nearest class mean,equal,5,17,92.8695,90.26,
+nearest class mean,equal,10,18,93.9528,90.26,
+nearest class mean,equal,5,18,93.5137,90.26,
+nearest class mean,equal,10,19,93.9059,90.26,
+nearest class mean,equal,5,19,93.427,90.26,
+PPCA r=0,half-base,10,0,90.014,88.6,10.0
+PPCA r=0,half-base,5,0,90.0805,88.6,10.0
+PPCA r=0,half-base,10,1,89.8444,88.6,10.0
+PPCA r=0,half-base,5,1,89.9019,88.6,10.0
+PPCA r=0,half-base,10,2,90.0657,88.6,10.0
+PPCA r=0,half-base,5,2,90.1178,88.6,10.0
+PPCA r=0,half-base,10,3,90.5279,88.6,10.0
+PPCA r=0,half-base,5,3,90.5663,88.6,10.0
+PPCA r=0,half-base,10,4,89.6828,88.6,10.0
+PPCA r=0,half-base,5,4,89.6804,88.6,10.0
+PPCA r=0,half-base,10,5,90.4268,88.59,10.0
+PPCA r=0,half-base,5,5,90.3955,88.59,10.0
+PPCA r=0,half-base,10,6,90.0247,88.6,10.0
+PPCA r=0,half-base,5,6,90.1305,88.6,10.0
+PPCA r=0,half-base,10,7,90.9735,88.63,10.0
+PPCA r=0,half-base,5,7,91.0072,88.63,10.0
+PPCA r=0,half-base,10,8,90.074,88.6,10.0
+PPCA r=0,half-base,5,8,90.1348,88.6,10.0
+PPCA r=0,half-base,10,9,90.9744,88.6,10.0
+PPCA r=0,half-base,5,9,90.9616,88.6,10.0
+PPCA r=0,half-base,10,10,89.6354,88.6,10.0
+PPCA r=0,half-base,5,10,89.6926,88.6,10.0
+PPCA r=0,half-base,10,11,90.6872,88.6,10.0
+PPCA r=0,half-base,5,11,90.6771,88.6,10.0
+PPCA r=0,half-base,10,12,89.6367,88.6,10.0
+PPCA r=0,half-base,5,12,89.6039,88.6,10.0
+PPCA r=0,half-base,10,13,90.1269,88.6,10.0
+PPCA r=0,half-base,5,13,90.1964,88.6,10.0
+PPCA r=0,half-base,10,14,89.9405,88.6,10.0
+PPCA r=0,half-base,5,14,89.8902,88.6,10.0
+PPCA r=0,half-base,10,15,90.8542,88.6,10.0
+PPCA r=0,half-base,5,15,90.8046,88.6,10.0
+PPCA r=0,half-base,10,16,90.7548,88.6,10.0
+PPCA r=0,half-base,5,16,90.6434,88.6,10.0
+PPCA r=0,half-base,10,17,89.9753,88.6,10.0
+PPCA r=0,half-base,5,17,89.9973,88.6,10.0
+PPCA r=0,half-base,10,18,90.4472,88.6,10.0
+PPCA r=0,half-base,5,18,90.3481,88.6,10.0
+PPCA r=0,half-base,10,19,90.7217,88.6,10.0
+PPCA r=0,half-base,5,19,90.6143,88.6,10.0
+PPCA r=0,equal,10,-1,92.7549,88.6,10.0
+PPCA r=0,equal,5,-1,92.1475,88.6,10.0
+PPCA r=0,equal,10,0,92.2143,88.6,10.0
+PPCA r=0,equal,5,0,91.5708,88.6,10.0
+PPCA r=0,equal,10,1,91.7618,88.61,10.0
+PPCA r=0,equal,5,1,91.2578,88.61,10.0
+PPCA r=0,equal,10,2,91.8294,88.6,10.0
+PPCA r=0,equal,5,2,91.2075,88.6,10.0
+PPCA r=0,equal,10,3,91.934,88.62,10.0
+PPCA r=0,equal,5,3,91.5317,88.6,10.0
+PPCA r=0,equal,10,4,91.6191,88.6,10.0
+PPCA r=0,equal,5,4,91.195,88.6,10.0
+PPCA r=0,equal,10,5,92.3067,88.6,10.0
+PPCA r=0,equal,5,5,91.7283,88.6,10.0
+PPCA r=0,equal,10,6,92.0625,88.6,10.0
+PPCA r=0,equal,5,6,91.515,88.6,10.0
+PPCA r=0,equal,10,7,93.0206,88.62,10.0
+PPCA r=0,equal,5,7,92.6058,88.6,10.0
+PPCA r=0,equal,10,8,91.6192,88.6,10.0
+PPCA r=0,equal,5,8,91.0433,88.6,10.0
+PPCA r=0,equal,10,9,92.362,88.6,10.0
+PPCA r=0,equal,5,9,91.6425,88.6,10.0
+PPCA r=0,equal,10,10,91.6972,88.6,10.0
+PPCA r=0,equal,5,10,91.1467,88.6,10.0
+PPCA r=0,equal,10,11,92.3229,88.62,10.0
+PPCA r=0,equal,5,11,92.0258,88.6,10.0
+PPCA r=0,equal,10,12,91.8316,88.59,10.0
+PPCA r=0,equal,5,12,91.4445,88.61,10.0
+PPCA r=0,equal,10,13,91.3502,88.59,10.0
+PPCA r=0,equal,5,13,90.685,88.6,10.0
+PPCA r=0,equal,10,14,91.1891,88.6,10.0
+PPCA r=0,equal,5,14,90.4973,88.62,10.0
+PPCA r=0,equal,10,15,92.2928,88.6,10.0
+PPCA r=0,equal,5,15,91.958,88.59,10.0
+PPCA r=0,equal,10,16,92.4299,88.59,10.0
+PPCA r=0,equal,5,16,92.0575,88.6,10.0
+PPCA r=0,equal,10,17,91.2851,88.6,10.0
+PPCA r=0,equal,5,17,91.2258,88.6,10.0
+PPCA r=0,equal,10,18,92.4514,88.6,10.0
+PPCA r=0,equal,5,18,92.0158,88.6,10.0
+PPCA r=0,equal,10,19,92.4036,88.6,10.0
+PPCA r=0,equal,5,19,92.0308,88.6,10.0
+"PPCA r=0, likelihood",half-base,10,0,90.1202,88.62,0.3
+"PPCA r=0, likelihood",half-base,5,0,90.1809,88.62,0.3
+"PPCA r=0, likelihood",half-base,10,1,89.8655,88.62,0.3
+"PPCA r=0, likelihood",half-base,5,1,89.9196,88.62,0.3
+"PPCA r=0, likelihood",half-base,10,2,90.013,88.63,0.3
+"PPCA r=0, likelihood",half-base,5,2,90.0658,88.63,0.3
+"PPCA r=0, likelihood",half-base,10,3,90.6088,88.65,0.3
+"PPCA r=0, likelihood",half-base,5,3,90.6383,88.65,0.3
+"PPCA r=0, likelihood",half-base,10,4,89.5689,88.62,0.3
+"PPCA r=0, likelihood",half-base,5,4,89.5896,88.62,0.3
+"PPCA r=0, likelihood",half-base,10,5,90.4004,88.64,0.3
+"PPCA r=0, likelihood",half-base,5,5,90.374,88.64,0.3
+"PPCA r=0, likelihood",half-base,10,6,89.9923,88.63,0.3
+"PPCA r=0, likelihood",half-base,5,6,90.0947,88.63,0.3
+"PPCA r=0, likelihood",half-base,10,7,90.9185,88.61,0.3
+"PPCA r=0, likelihood",half-base,5,7,90.9579,88.61,0.3
+"PPCA r=0, likelihood",half-base,10,8,90.0455,88.63,0.3
+"PPCA r=0, likelihood",half-base,5,8,90.1058,88.63,0.3
+"PPCA r=0, likelihood",half-base,10,9,90.9096,88.65,0.3
+"PPCA r=0, likelihood",half-base,5,9,90.9017,88.65,0.3
+"PPCA r=0, likelihood",half-base,10,10,89.6519,88.65,0.3
+"PPCA r=0, likelihood",half-base,5,10,89.7145,88.65,0.3
+"PPCA r=0, likelihood",half-base,10,11,90.594,88.63,0.3
+"PPCA r=0, likelihood",half-base,5,11,90.577,88.63,0.3
+"PPCA r=0, likelihood",half-base,10,12,89.5905,88.62,0.3
+"PPCA r=0, likelihood",half-base,5,12,89.5509,88.62,0.3
+"PPCA r=0, likelihood",half-base,10,13,90.1096,88.62,0.3
+"PPCA r=0, likelihood",half-base,5,13,90.181,88.62,0.3
+"PPCA r=0, likelihood",half-base,10,14,90.0188,88.64,0.3
+"PPCA r=0, likelihood",half-base,5,14,89.9573,88.64,0.3
+"PPCA r=0, likelihood",half-base,10,15,90.9706,88.65,0.3
+"PPCA r=0, likelihood",half-base,5,15,90.9209,88.65,0.3
+"PPCA r=0, likelihood",half-base,10,16,90.7871,88.63,0.3
+"PPCA r=0, likelihood",half-base,5,16,90.6733,88.63,0.3
+"PPCA r=0, likelihood",half-base,10,17,89.9926,88.63,0.3
+"PPCA r=0, likelihood",half-base,5,17,90.0154,88.63,0.3
+"PPCA r=0, likelihood",half-base,10,18,90.5108,88.65,0.3
+"PPCA r=0, likelihood",half-base,5,18,90.4237,88.65,0.3
+"PPCA r=0, likelihood",half-base,10,19,90.6194,88.65,0.3
+"PPCA r=0, likelihood",half-base,5,19,90.5297,88.65,0.3
+"PPCA r=0, likelihood",equal,10,-1,92.6656,88.65,0.3
+"PPCA r=0, likelihood",equal,5,-1,92.08,88.65,0.3
+"PPCA r=0, likelihood",equal,10,0,92.2758,88.65,0.3
+"PPCA r=0, likelihood",equal,5,0,91.621,88.63,0.3
+"PPCA r=0, likelihood",equal,10,1,91.6851,88.64,0.3
+"PPCA r=0, likelihood",equal,5,1,91.2497,88.64,0.3
+"PPCA r=0, likelihood",equal,10,2,91.7434,88.66,0.3
+"PPCA r=0, likelihood",equal,5,2,91.1098,88.62,0.3
+"PPCA r=0, likelihood",equal,10,3,91.9507,88.64,0.3
+"PPCA r=0, likelihood",equal,5,3,91.5922,88.64,0.3
+"PPCA r=0, likelihood",equal,10,4,91.598,88.62,0.3
+"PPCA r=0, likelihood",equal,5,4,91.1318,88.63,0.3
+"PPCA r=0, likelihood",equal,10,5,92.2252,88.65,0.3
+"PPCA r=0, likelihood",equal,5,5,91.6408,88.65,0.3
+"PPCA r=0, likelihood",equal,10,6,92.0037,88.6,0.3
+"PPCA r=0, likelihood",equal,5,6,91.444,88.62,0.3
+"PPCA r=0, likelihood",equal,10,7,92.9114,88.61,0.3
+"PPCA r=0, likelihood",equal,5,7,92.5678,88.61,0.3
+"PPCA r=0, likelihood",equal,10,8,91.5255,88.62,0.3
+"PPCA r=0, likelihood",equal,5,8,90.9783,88.65,0.3
+"PPCA r=0, likelihood",equal,10,9,92.2813,88.66,0.3
+"PPCA r=0, likelihood",equal,5,9,91.5592,88.65,0.3
+"PPCA r=0, likelihood",equal,10,10,91.7533,88.65,0.3
+"PPCA r=0, likelihood",equal,5,10,91.1847,88.64,0.3
+"PPCA r=0, likelihood",equal,10,11,92.162,88.61,0.3
+"PPCA r=0, likelihood",equal,5,11,91.9148,88.62,0.3
+"PPCA r=0, likelihood",equal,10,12,91.7656,88.58,0.3
+"PPCA r=0, likelihood",equal,5,12,91.3557,88.62,0.3
+"PPCA r=0, likelihood",equal,10,13,91.3286,88.7,0.3
+"PPCA r=0, likelihood",equal,5,13,90.631,88.63,0.3
+"PPCA r=0, likelihood",equal,10,14,91.1842,88.65,0.3
+"PPCA r=0, likelihood",equal,5,14,90.5638,88.64,0.3
+"PPCA r=0, likelihood",equal,10,15,92.3612,88.63,0.3
+"PPCA r=0, likelihood",equal,5,15,92.0472,88.64,0.3
+"PPCA r=0, likelihood",equal,10,16,92.4199,88.7,0.3
+"PPCA r=0, likelihood",equal,5,16,91.9785,88.63,0.3
+"PPCA r=0, likelihood",equal,10,17,91.2921,88.62,0.3
+"PPCA r=0, likelihood",equal,5,17,91.2292,88.65,0.3
+"PPCA r=0, likelihood",equal,10,18,92.5338,88.65,0.3
+"PPCA r=0, likelihood",equal,5,18,92.0942,88.65,0.3
+"PPCA r=0, likelihood",equal,10,19,92.3293,88.62,0.3
+"PPCA r=0, likelihood",equal,5,19,91.9592,88.65,0.3
+PPCA r=1,half-base,10,0,91.5665,90.27,10.0
+PPCA r=1,half-base,5,0,91.6106,90.27,10.0
+PPCA r=1,half-base,10,1,91.5374,90.27,10.0
+PPCA r=1,half-base,5,1,91.5377,90.27,10.0
+PPCA r=1,half-base,10,2,91.572,90.27,10.0
+PPCA r=1,half-base,5,2,91.6135,90.27,10.0
+PPCA r=1,half-base,10,3,91.9362,90.27,10.0
+PPCA r=1,half-base,5,3,91.9664,90.27,10.0
+PPCA r=1,half-base,10,4,91.0103,90.26,10.0
+PPCA r=1,half-base,5,4,91.0278,90.26,10.0
+PPCA r=1,half-base,10,5,91.822,90.28,10.0
+PPCA r=1,half-base,5,5,91.7698,90.28,10.0
+PPCA r=1,half-base,10,6,91.5356,90.27,10.0
+PPCA r=1,half-base,5,6,91.6351,90.27,10.0
+PPCA r=1,half-base,10,7,92.1718,90.28,10.0
+PPCA r=1,half-base,5,7,92.2425,90.28,10.0
+PPCA r=1,half-base,10,8,91.2084,90.27,10.0
+PPCA r=1,half-base,5,8,91.236,90.27,10.0
+PPCA r=1,half-base,10,9,92.2109,90.27,10.0
+PPCA r=1,half-base,5,9,92.2253,90.27,10.0
+PPCA r=1,half-base,10,10,91.1541,90.27,10.0
+PPCA r=1,half-base,5,10,91.2125,90.27,10.0
+PPCA r=1,half-base,10,11,91.9602,90.27,10.0
+PPCA r=1,half-base,5,11,91.9399,90.27,10.0
+PPCA r=1,half-base,10,12,90.6896,90.27,10.0
+PPCA r=1,half-base,5,12,90.6527,90.27,10.0
+PPCA r=1,half-base,10,13,91.5058,90.27,10.0
+PPCA r=1,half-base,5,13,91.582,90.27,10.0
+PPCA r=1,half-base,10,14,91.5751,90.27,10.0
+PPCA r=1,half-base,5,14,91.5231,90.27,10.0
+PPCA r=1,half-base,10,15,92.404,90.27,10.0
+PPCA r=1,half-base,5,15,92.3812,90.27,10.0
+PPCA r=1,half-base,10,16,92.0493,90.27,10.0
+PPCA r=1,half-base,5,16,91.9542,90.27,10.0
+PPCA r=1,half-base,10,17,91.6886,90.27,10.0
+PPCA r=1,half-base,5,17,91.7079,90.27,10.0
+PPCA r=1,half-base,10,18,91.9026,90.27,10.0
+PPCA r=1,half-base,5,18,91.8321,90.27,10.0
+PPCA r=1,half-base,10,19,91.9822,90.27,10.0
+PPCA r=1,half-base,5,19,91.9108,90.27,10.0
+PPCA r=1,equal,10,-1,93.6396,90.27,10.0
+PPCA r=1,equal,5,-1,93.1365,90.27,10.0
+PPCA r=1,equal,10,0,93.4735,90.27,10.0
+PPCA r=1,equal,5,0,92.774,90.27,10.0
+PPCA r=1,equal,10,1,93.1463,90.28,10.0
+PPCA r=1,equal,5,1,92.5718,90.28,10.0
+PPCA r=1,equal,10,2,93.0358,90.29,10.0
+PPCA r=1,equal,5,2,92.4457,90.27,10.0
+PPCA r=1,equal,10,3,93.2016,90.28,10.0
+PPCA r=1,equal,5,3,92.8223,90.27,10.0
+PPCA r=1,equal,10,4,92.8223,90.27,10.0
+PPCA r=1,equal,5,4,92.4782,90.27,10.0
+PPCA r=1,equal,10,5,93.583,90.28,10.0
+PPCA r=1,equal,5,5,93.014,90.27,10.0
+PPCA r=1,equal,10,6,93.3495,90.33,10.0
+PPCA r=1,equal,5,6,92.7687,90.26,10.0
+PPCA r=1,equal,10,7,94.2272,90.28,10.0
+PPCA r=1,equal,5,7,93.9382,90.27,10.0
+PPCA r=1,equal,10,8,92.7905,90.26,10.0
+PPCA r=1,equal,5,8,92.2782,90.27,10.0
+PPCA r=1,equal,10,9,93.2319,90.28,10.0
+PPCA r=1,equal,5,9,92.5548,90.27,10.0
+PPCA r=1,equal,10,10,92.8683,90.27,10.0
+PPCA r=1,equal,5,10,92.4015,90.27,10.0
+PPCA r=1,equal,10,11,93.3288,90.28,10.0
+PPCA r=1,equal,5,11,93.0715,90.27,10.0
+PPCA r=1,equal,10,12,92.9049,90.29,10.0
+PPCA r=1,equal,5,12,92.5458,90.3,10.0
+PPCA r=1,equal,10,13,92.7628,90.29,10.0
+PPCA r=1,equal,5,13,92.1273,90.27,10.0
+PPCA r=1,equal,10,14,92.7645,90.28,10.0
+PPCA r=1,equal,5,14,92.121,90.28,10.0
+PPCA r=1,equal,10,15,93.4881,90.27,10.0
+PPCA r=1,equal,5,15,93.1177,90.28,10.0
+PPCA r=1,equal,10,16,93.2625,90.28,10.0
+PPCA r=1,equal,5,16,92.9057,90.27,10.0
+PPCA r=1,equal,10,17,92.8486,90.27,10.0
+PPCA r=1,equal,5,17,92.669,90.27,10.0
+PPCA r=1,equal,10,18,93.7026,90.27,10.0
+PPCA r=1,equal,5,18,93.3207,90.27,10.0
+PPCA r=1,equal,10,19,93.6594,90.27,10.0
+PPCA r=1,equal,5,19,93.2682,90.27,10.0
+"PPCA r=1, likelihood",half-base,10,0,91.2006,89.75,0.3
+"PPCA r=1, likelihood",half-base,5,0,91.2555,89.75,0.3
+"PPCA r=1, likelihood",half-base,10,1,90.9566,89.75,0.3
+"PPCA r=1, likelihood",half-base,5,1,90.9526,89.75,0.3
+"PPCA r=1, likelihood",half-base,10,2,91.0669,89.72,0.3
+"PPCA r=1, likelihood",half-base,5,2,91.0964,89.72,0.3
+"PPCA r=1, likelihood",half-base,10,3,91.4906,89.72,0.3
+"PPCA r=1, likelihood",half-base,5,3,91.5247,89.72,0.3
+"PPCA r=1, likelihood",half-base,10,4,90.6283,89.75,0.3
+"PPCA r=1, likelihood",half-base,5,4,90.6691,89.75,0.3
+"PPCA r=1, likelihood",half-base,10,5,91.2927,89.72,0.3
+"PPCA r=1, likelihood",half-base,5,5,91.2546,89.72,0.3
+"PPCA r=1, likelihood",half-base,10,6,91.1099,89.72,0.3
+"PPCA r=1, likelihood",half-base,5,6,91.2049,89.72,0.3
+"PPCA r=1, likelihood",half-base,10,7,91.8391,89.77,0.3
+"PPCA r=1, likelihood",half-base,5,7,91.926,89.77,0.3
+"PPCA r=1, likelihood",half-base,10,8,90.6665,89.72,0.3
+"PPCA r=1, likelihood",half-base,5,8,90.7249,89.72,0.3
+"PPCA r=1, likelihood",half-base,10,9,91.7151,89.72,0.3
+"PPCA r=1, likelihood",half-base,5,9,91.7281,89.72,0.3
+"PPCA r=1, likelihood",half-base,10,10,90.6086,89.71,0.3
+"PPCA r=1, likelihood",half-base,5,10,90.6765,89.71,0.3
+"PPCA r=1, likelihood",half-base,10,11,91.4388,89.75,0.3
+"PPCA r=1, likelihood",half-base,5,11,91.4149,89.75,0.3
+"PPCA r=1, likelihood",half-base,10,12,90.3693,89.75,0.3
+"PPCA r=1, likelihood",half-base,5,12,90.3466,89.75,0.3
+"PPCA r=1, likelihood",half-base,10,13,90.977,89.75,0.3
+"PPCA r=1, likelihood",half-base,5,13,91.0606,89.75,0.3
+"PPCA r=1, likelihood",half-base,10,14,91.2106,89.72,0.3
+"PPCA r=1, likelihood",half-base,5,14,91.1554,89.72,0.3
+"PPCA r=1, likelihood",half-base,10,15,91.8244,89.72,0.3
+"PPCA r=1, likelihood",half-base,5,15,91.816,89.72,0.3
+"PPCA r=1, likelihood",half-base,10,16,91.6348,89.75,0.3
+"PPCA r=1, likelihood",half-base,5,16,91.5147,89.75,0.3
+"PPCA r=1, likelihood",half-base,10,17,91.1988,89.73,0.3
+"PPCA r=1, likelihood",half-base,5,17,91.2187,89.73,0.3
+"PPCA r=1, likelihood",half-base,10,18,91.4989,89.72,0.3
+"PPCA r=1, likelihood",half-base,5,18,91.4215,89.72,0.3
+"PPCA r=1, likelihood",half-base,10,19,91.4885,89.72,0.3
+"PPCA r=1, likelihood",half-base,5,19,91.4188,89.72,0.3
+"PPCA r=1, likelihood",equal,10,-1,93.3008,89.72,0.3
+"PPCA r=1, likelihood",equal,5,-1,92.7673,89.72,0.3
+"PPCA r=1, likelihood",equal,10,0,93.2305,89.72,0.3
+"PPCA r=1, likelihood",equal,5,0,92.5482,89.72,0.3
+"PPCA r=1, likelihood",equal,10,1,92.5914,89.71,0.3
+"PPCA r=1, likelihood",equal,5,1,92.0757,89.72,0.3
+"PPCA r=1, likelihood",equal,10,2,92.5472,89.71,0.3
+"PPCA r=1, likelihood",equal,5,2,92.0292,89.75,0.3
+"PPCA r=1, likelihood",equal,10,3,92.8163,89.72,0.3
+"PPCA r=1, likelihood",equal,5,3,92.4468,89.73,0.3
+"PPCA r=1, likelihood",equal,10,4,92.4831,89.75,0.3
+"PPCA r=1, likelihood",equal,5,4,92.068,89.74,0.3
+"PPCA r=1, likelihood",equal,10,5,93.1545,89.71,0.3
+"PPCA r=1, likelihood",equal,5,5,92.5615,89.72,0.3
+"PPCA r=1, likelihood",equal,10,6,92.986,89.78,0.3
+"PPCA r=1, likelihood",equal,5,6,92.365,89.75,0.3
+"PPCA r=1, likelihood",equal,10,7,94.0089,89.77,0.3
+"PPCA r=1, likelihood",equal,5,7,93.7162,89.76,0.3
+"PPCA r=1, likelihood",equal,10,8,92.3616,89.75,0.3
+"PPCA r=1, likelihood",equal,5,8,91.8007,89.72,0.3
+"PPCA r=1, likelihood",equal,10,9,92.8803,89.71,0.3
+"PPCA r=1, likelihood",equal,5,9,92.2732,89.72,0.3
+"PPCA r=1, likelihood",equal,10,10,92.5094,89.72,0.3
+"PPCA r=1, likelihood",equal,5,10,92.0482,89.72,0.3
+"PPCA r=1, likelihood",equal,10,11,92.9897,89.77,0.3
+"PPCA r=1, likelihood",equal,5,11,92.67,89.75,0.3
+"PPCA r=1, likelihood",equal,10,12,92.4901,89.78,0.3
+"PPCA r=1, likelihood",equal,5,12,92.166,89.78,0.3
+"PPCA r=1, likelihood",equal,10,13,92.3421,89.71,0.3
+"PPCA r=1, likelihood",equal,5,13,91.7413,89.74,0.3
+"PPCA r=1, likelihood",equal,10,14,92.4272,89.72,0.3
+"PPCA r=1, likelihood",equal,5,14,91.7873,89.72,0.3
+"PPCA r=1, likelihood",equal,10,15,93.0226,89.74,0.3
+"PPCA r=1, likelihood",equal,5,15,92.6165,89.72,0.3
+"PPCA r=1, likelihood",equal,10,16,92.9612,89.71,0.3
+"PPCA r=1, likelihood",equal,5,16,92.6205,89.74,0.3
+"PPCA r=1, likelihood",equal,10,17,92.536,89.75,0.3
+"PPCA r=1, likelihood",equal,5,17,92.2998,89.72,0.3
+"PPCA r=1, likelihood",equal,10,18,93.3336,89.72,0.3
+"PPCA r=1, likelihood",equal,5,18,92.9598,89.72,0.3
+"PPCA r=1, likelihood",equal,10,19,93.2702,89.75,0.3
+"PPCA r=1, likelihood",equal,5,19,92.8132,89.72,0.3
+PPCA r=2,half-base,10,0,92.4786,91.15,10.0
+PPCA r=2,half-base,5,0,92.5195,91.15,10.0
+PPCA r=2,half-base,10,1,92.1262,91.15,10.0
+PPCA r=2,half-base,5,1,92.125,91.15,10.0
+PPCA r=2,half-base,10,2,92.4218,91.15,10.0
+PPCA r=2,half-base,5,2,92.4438,91.15,10.0
+PPCA r=2,half-base,10,3,92.817,91.15,10.0
+PPCA r=2,half-base,5,3,92.8434,91.15,10.0
+PPCA r=2,half-base,10,4,91.943,91.15,10.0
+PPCA r=2,half-base,5,4,91.9749,91.15,10.0
+PPCA r=2,half-base,10,5,92.4425,91.14,10.0
+PPCA r=2,half-base,5,5,92.4106,91.14,10.0
+PPCA r=2,half-base,10,6,92.5213,91.15,10.0
+PPCA r=2,half-base,5,6,92.6129,91.15,10.0
+PPCA r=2,half-base,10,7,93.0808,91.14,10.0
+PPCA r=2,half-base,5,7,93.1473,91.14,10.0
+PPCA r=2,half-base,10,8,92.0819,91.15,10.0
+PPCA r=2,half-base,5,8,92.1029,91.15,10.0
+PPCA r=2,half-base,10,9,93.0685,91.14,10.0
+PPCA r=2,half-base,5,9,93.0846,91.14,10.0
+PPCA r=2,half-base,10,10,92.0565,91.15,10.0
+PPCA r=2,half-base,5,10,92.0856,91.15,10.0
+PPCA r=2,half-base,10,11,92.6331,91.15,10.0
+PPCA r=2,half-base,5,11,92.6105,91.15,10.0
+PPCA r=2,half-base,10,12,91.5864,91.15,10.0
+PPCA r=2,half-base,5,12,91.5506,91.15,10.0
+PPCA r=2,half-base,10,13,92.3966,91.15,10.0
+PPCA r=2,half-base,5,13,92.4749,91.15,10.0
+PPCA r=2,half-base,10,14,92.3911,91.15,10.0
+PPCA r=2,half-base,5,14,92.3434,91.15,10.0
+PPCA r=2,half-base,10,15,93.2565,91.15,10.0
+PPCA r=2,half-base,5,15,93.2369,91.15,10.0
+PPCA r=2,half-base,10,16,92.8794,91.15,10.0
+PPCA r=2,half-base,5,16,92.7958,91.15,10.0
+PPCA r=2,half-base,10,17,92.7287,91.15,10.0
+PPCA r=2,half-base,5,17,92.7421,91.15,10.0
+PPCA r=2,half-base,10,18,92.8014,91.14,10.0
+PPCA r=2,half-base,5,18,92.7417,91.14,10.0
+PPCA r=2,half-base,10,19,92.6009,91.14,10.0
+PPCA r=2,half-base,5,19,92.5497,91.14,10.0
+PPCA r=2,equal,10,-1,94.2636,91.14,10.0
+PPCA r=2,equal,5,-1,93.7372,91.14,10.0
+PPCA r=2,equal,10,0,94.2159,91.15,10.0
+PPCA r=2,equal,5,0,93.6425,91.15,10.0
+PPCA r=2,equal,10,1,93.5007,91.14,10.0
+PPCA r=2,equal,5,1,93.0022,91.14,10.0
+PPCA r=2,equal,10,2,93.7595,91.14,10.0
+PPCA r=2,equal,5,2,93.2975,91.15,10.0
+PPCA r=2,equal,10,3,93.9726,91.14,10.0
+PPCA r=2,equal,5,3,93.6258,91.15,10.0
+PPCA r=2,equal,10,4,93.5008,91.15,10.0
+PPCA r=2,equal,5,4,93.1975,91.15,10.0
+PPCA r=2,equal,10,5,94.2235,91.14,10.0
+PPCA r=2,equal,5,5,93.6597,91.14,10.0
+PPCA r=2,equal,10,6,94.3373,91.15,10.0
+PPCA r=2,equal,5,6,93.7842,91.15,10.0
+PPCA r=2,equal,10,7,94.8159,91.14,10.0
+PPCA r=2,equal,5,7,94.523,91.14,10.0
+PPCA r=2,equal,10,8,93.6357,91.15,10.0
+PPCA r=2,equal,5,8,93.1367,91.15,10.0
+PPCA r=2,equal,10,9,94.1016,91.14,10.0
+PPCA r=2,equal,5,9,93.57,91.15,10.0
+PPCA r=2,equal,10,10,93.5732,91.14,10.0
+PPCA r=2,equal,5,10,93.1567,91.15,10.0
+PPCA r=2,equal,10,11,93.796,91.14,10.0
+PPCA r=2,equal,5,11,93.5817,91.15,10.0
+PPCA r=2,equal,10,12,93.5621,91.17,10.0
+PPCA r=2,equal,5,12,93.25,91.15,10.0
+PPCA r=2,equal,10,13,93.6729,91.15,10.0
+PPCA r=2,equal,5,13,93.1342,91.15,10.0
+PPCA r=2,equal,10,14,93.6204,91.14,10.0
+PPCA r=2,equal,5,14,92.9805,91.14,10.0
+PPCA r=2,equal,10,15,94.4163,91.15,10.0
+PPCA r=2,equal,5,15,94.0272,91.14,10.0
+PPCA r=2,equal,10,16,94.0043,91.15,10.0
+PPCA r=2,equal,5,16,93.7117,91.15,10.0
+PPCA r=2,equal,10,17,93.6652,91.15,10.0
+PPCA r=2,equal,5,17,93.4797,91.14,10.0
+PPCA r=2,equal,10,18,94.4642,91.14,10.0
+PPCA r=2,equal,5,18,94.1188,91.14,10.0
+PPCA r=2,equal,10,19,94.2223,91.15,10.0
+PPCA r=2,equal,5,19,93.8113,91.14,10.0
+"PPCA r=2, likelihood",half-base,10,0,92.1141,90.67,0.3
+"PPCA r=2, likelihood",half-base,5,0,92.1567,90.67,0.3
+"PPCA r=2, likelihood",half-base,10,1,91.6713,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,1,91.6714,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,2,91.956,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,2,91.9686,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,3,92.3823,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,3,92.4163,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,4,91.4754,90.67,0.3
+"PPCA r=2, likelihood",half-base,5,4,91.5237,90.67,0.3
+"PPCA r=2, likelihood",half-base,10,5,92.0716,90.67,0.3
+"PPCA r=2, likelihood",half-base,5,5,92.036,90.67,0.3
+"PPCA r=2, likelihood",half-base,10,6,92.1359,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,6,92.2294,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,7,92.6972,90.66,0.3
+"PPCA r=2, likelihood",half-base,5,7,92.7645,90.66,0.3
+"PPCA r=2, likelihood",half-base,10,8,91.623,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,8,91.6765,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,9,92.5393,90.67,0.3
+"PPCA r=2, likelihood",half-base,5,9,92.5626,90.67,0.3
+"PPCA r=2, likelihood",half-base,10,10,91.5084,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,10,91.5535,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,11,92.1808,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,11,92.1677,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,12,91.1941,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,12,91.1587,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,13,91.9389,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,13,92.014,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,14,92.178,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,14,92.1331,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,15,92.6974,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,15,92.6859,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,16,92.5152,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,16,92.423,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,17,92.2582,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,17,92.278,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,18,92.4532,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,18,92.3973,90.68,0.3
+"PPCA r=2, likelihood",half-base,10,19,92.2068,90.68,0.3
+"PPCA r=2, likelihood",half-base,5,19,92.1716,90.68,0.3
+"PPCA r=2, likelihood",equal,10,-1,93.9923,90.68,0.3
+"PPCA r=2, likelihood",equal,5,-1,93.4468,90.68,0.3
+"PPCA r=2, likelihood",equal,10,0,93.9867,90.68,0.3
+"PPCA r=2, likelihood",equal,5,0,93.3885,90.68,0.3
+"PPCA r=2, likelihood",equal,10,1,93.0154,90.66,0.3
+"PPCA r=2, likelihood",equal,5,1,92.5162,90.66,0.3
+"PPCA r=2, likelihood",equal,10,2,93.3793,90.66,0.3
+"PPCA r=2, likelihood",equal,5,2,92.901,90.68,0.3
+"PPCA r=2, likelihood",equal,10,3,93.6532,90.66,0.3
+"PPCA r=2, likelihood",equal,5,3,93.3343,90.68,0.3
+"PPCA r=2, likelihood",equal,10,4,93.1701,90.68,0.3
+"PPCA r=2, likelihood",equal,5,4,92.7693,90.68,0.3
+"PPCA r=2, likelihood",equal,10,5,93.908,90.65,0.3
+"PPCA r=2, likelihood",equal,5,5,93.3543,90.68,0.3
+"PPCA r=2, likelihood",equal,10,6,93.9234,90.62,0.3
+"PPCA r=2, likelihood",equal,5,6,93.3523,90.67,0.3
+"PPCA r=2, likelihood",equal,10,7,94.4687,90.65,0.3
+"PPCA r=2, likelihood",equal,5,7,94.2083,90.65,0.3
+"PPCA r=2, likelihood",equal,10,8,93.2717,90.67,0.3
+"PPCA r=2, likelihood",equal,5,8,92.7727,90.68,0.3
+"PPCA r=2, likelihood",equal,10,9,93.6876,90.65,0.3
+"PPCA r=2, likelihood",equal,5,9,93.1635,90.68,0.3
+"PPCA r=2, likelihood",equal,10,10,93.1402,90.68,0.3
+"PPCA r=2, likelihood",equal,5,10,92.7027,90.68,0.3
+"PPCA r=2, likelihood",equal,10,11,93.482,90.66,0.3
+"PPCA r=2, likelihood",equal,5,11,93.2568,90.68,0.3
+"PPCA r=2, likelihood",equal,10,12,93.0945,90.6,0.3
+"PPCA r=2, likelihood",equal,5,12,92.857,90.61,0.3
+"PPCA r=2, likelihood",equal,10,13,93.3044,90.65,0.3
+"PPCA r=2, likelihood",equal,5,13,92.841,90.68,0.3
+"PPCA r=2, likelihood",equal,10,14,93.4236,90.68,0.3
+"PPCA r=2, likelihood",equal,5,14,92.7878,90.66,0.3
+"PPCA r=2, likelihood",equal,10,15,93.8859,90.68,0.3
+"PPCA r=2, likelihood",equal,5,15,93.529,90.67,0.3
+"PPCA r=2, likelihood",equal,10,16,93.7329,90.66,0.3
+"PPCA r=2, likelihood",equal,5,16,93.4393,90.68,0.3
+"PPCA r=2, likelihood",equal,10,17,93.3556,90.68,0.3
+"PPCA r=2, likelihood",equal,5,17,93.1193,90.68,0.3
+"PPCA r=2, likelihood",equal,10,18,94.2108,90.67,0.3
+"PPCA r=2, likelihood",equal,5,18,93.8527,90.68,0.3
+"PPCA r=2, likelihood",equal,10,19,93.9805,90.68,0.3
+"PPCA r=2, likelihood",equal,5,19,93.5377,90.68,0.3
+PPCA r=5,half-base,10,0,93.3735,92.02,10.0
+PPCA r=5,half-base,5,0,93.4267,92.02,10.0
+PPCA r=5,half-base,10,1,92.9257,92.01,10.0
+PPCA r=5,half-base,5,1,92.9269,92.01,10.0
+PPCA r=5,half-base,10,2,93.2404,92.01,10.0
+PPCA r=5,half-base,5,2,93.2533,92.01,10.0
+PPCA r=5,half-base,10,3,93.6116,92.01,10.0
+PPCA r=5,half-base,5,3,93.6307,92.01,10.0
+PPCA r=5,half-base,10,4,92.7584,92.02,10.0
+PPCA r=5,half-base,5,4,92.7826,92.02,10.0
+PPCA r=5,half-base,10,5,93.3293,92.02,10.0
+PPCA r=5,half-base,5,5,93.3098,92.02,10.0
+PPCA r=5,half-base,10,6,93.4663,92.01,10.0
+PPCA r=5,half-base,5,6,93.5656,92.01,10.0
+PPCA r=5,half-base,10,7,93.7774,92.03,10.0
+PPCA r=5,half-base,5,7,93.8544,92.03,10.0
+PPCA r=5,half-base,10,8,92.9882,92.01,10.0
+PPCA r=5,half-base,5,8,93.0091,92.01,10.0
+PPCA r=5,half-base,10,9,93.7009,92.02,10.0
+PPCA r=5,half-base,5,9,93.7216,92.02,10.0
+PPCA r=5,half-base,10,10,92.8423,92.02,10.0
+PPCA r=5,half-base,5,10,92.8808,92.02,10.0
+PPCA r=5,half-base,10,11,93.3613,92.01,10.0
+PPCA r=5,half-base,5,11,93.3617,92.01,10.0
+PPCA r=5,half-base,10,12,92.5274,92.01,10.0
+PPCA r=5,half-base,5,12,92.5029,92.01,10.0
+PPCA r=5,half-base,10,13,93.1423,92.02,10.0
+PPCA r=5,half-base,5,13,93.1959,92.02,10.0
+PPCA r=5,half-base,10,14,93.4363,92.01,10.0
+PPCA r=5,half-base,5,14,93.4022,92.01,10.0
+PPCA r=5,half-base,10,15,93.8668,92.01,10.0
+PPCA r=5,half-base,5,15,93.8334,92.01,10.0
+PPCA r=5,half-base,10,16,93.5031,92.01,10.0
+PPCA r=5,half-base,5,16,93.443,92.01,10.0
+PPCA r=5,half-base,10,17,93.582,92.01,10.0
+PPCA r=5,half-base,5,17,93.585,92.01,10.0
+PPCA r=5,half-base,10,18,93.5082,92.02,10.0
+PPCA r=5,half-base,5,18,93.4636,92.02,10.0
+PPCA r=5,half-base,10,19,93.4887,92.02,10.0
+PPCA r=5,half-base,5,19,93.4277,92.02,10.0
+PPCA r=5,equal,10,-1,94.9816,92.02,10.0
+PPCA r=5,equal,5,-1,94.4807,92.02,10.0
+PPCA r=5,equal,10,0,95.1406,92.01,10.0
+PPCA r=5,equal,5,0,94.6245,92.01,10.0
+PPCA r=5,equal,10,1,94.2861,92.02,10.0
+PPCA r=5,equal,5,1,93.7865,92.02,10.0
+PPCA r=5,equal,10,2,94.4588,92.0,10.0
+PPCA r=5,equal,5,2,94.0298,92.02,10.0
+PPCA r=5,equal,10,3,94.8367,92.03,10.0
+PPCA r=5,equal,5,3,94.532,92.01,10.0
+PPCA r=5,equal,10,4,94.3087,92.01,10.0
+PPCA r=5,equal,5,4,94.022,92.01,10.0
+PPCA r=5,equal,10,5,95.0168,92.01,10.0
+PPCA r=5,equal,5,5,94.519,92.02,10.0
+PPCA r=5,equal,10,6,95.1954,92.03,10.0
+PPCA r=5,equal,5,6,94.6415,92.02,10.0
+PPCA r=5,equal,10,7,95.4043,92.03,10.0
+PPCA r=5,equal,5,7,95.1352,92.03,10.0
+PPCA r=5,equal,10,8,94.4385,92.02,10.0
+PPCA r=5,equal,5,8,94.0212,92.01,10.0
+PPCA r=5,equal,10,9,94.7572,92.0,10.0
+PPCA r=5,equal,5,9,94.2012,92.01,10.0
+PPCA r=5,equal,10,10,94.274,92.02,10.0
+PPCA r=5,equal,5,10,93.8287,92.01,10.0
+PPCA r=5,equal,10,11,94.4816,92.03,10.0
+PPCA r=5,equal,5,11,94.2453,92.01,10.0
+PPCA r=5,equal,10,12,94.3091,92.01,10.0
+PPCA r=5,equal,5,12,94.0497,92.04,10.0
+PPCA r=5,equal,10,13,94.2288,92.0,10.0
+PPCA r=5,equal,5,13,93.7437,92.01,10.0
+PPCA r=5,equal,10,14,94.6304,92.02,10.0
+PPCA r=5,equal,5,14,94.0918,92.03,10.0
+PPCA r=5,equal,10,15,94.8934,92.01,10.0
+PPCA r=5,equal,5,15,94.644,92.02,10.0
+PPCA r=5,equal,10,16,94.6618,92.0,10.0
+PPCA r=5,equal,5,16,94.442,92.01,10.0
+PPCA r=5,equal,10,17,94.507,92.02,10.0
+PPCA r=5,equal,5,17,94.3115,92.02,10.0
+PPCA r=5,equal,10,18,95.0397,92.02,10.0
+PPCA r=5,equal,5,18,94.6765,92.02,10.0
+PPCA r=5,equal,10,19,95.0395,92.01,10.0
+PPCA r=5,equal,5,19,94.6548,92.02,10.0
+"PPCA r=5, likelihood",half-base,10,0,92.7895,91.36,0.3
+"PPCA r=5, likelihood",half-base,5,0,92.8327,91.36,0.3
+"PPCA r=5, likelihood",half-base,10,1,92.4264,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,1,92.4387,91.35,0.3
+"PPCA r=5, likelihood",half-base,10,2,92.6328,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,2,92.65,91.35,0.3
+"PPCA r=5, likelihood",half-base,10,3,93.0938,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,3,93.109,91.35,0.3
+"PPCA r=5, likelihood",half-base,10,4,92.2487,91.36,0.3
+"PPCA r=5, likelihood",half-base,5,4,92.278,91.36,0.3
+"PPCA r=5, likelihood",half-base,10,5,92.7918,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,5,92.7613,91.35,0.3
+"PPCA r=5, likelihood",half-base,10,6,92.9219,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,6,93.0206,91.35,0.3
+"PPCA r=5, likelihood",half-base,10,7,93.211,91.33,0.3
+"PPCA r=5, likelihood",half-base,5,7,93.2754,91.33,0.3
+"PPCA r=5, likelihood",half-base,10,8,92.436,91.36,0.3
+"PPCA r=5, likelihood",half-base,5,8,92.4756,91.36,0.3
+"PPCA r=5, likelihood",half-base,10,9,93.1719,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,9,93.1968,91.35,0.3
+"PPCA r=5, likelihood",half-base,10,10,92.14,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,10,92.1697,91.35,0.3
+"PPCA r=5, likelihood",half-base,10,11,92.7552,91.36,0.3
+"PPCA r=5, likelihood",half-base,5,11,92.7555,91.36,0.3
+"PPCA r=5, likelihood",half-base,10,12,92.0118,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,12,91.987,91.35,0.3
+"PPCA r=5, likelihood",half-base,10,13,92.5967,91.36,0.3
+"PPCA r=5, likelihood",half-base,5,13,92.6453,91.36,0.3
+"PPCA r=5, likelihood",half-base,10,14,92.9183,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,14,92.8802,91.35,0.3
+"PPCA r=5, likelihood",half-base,10,15,93.3433,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,15,93.3275,91.35,0.3
+"PPCA r=5, likelihood",half-base,10,16,93.0431,91.36,0.3
+"PPCA r=5, likelihood",half-base,5,16,92.9714,91.36,0.3
+"PPCA r=5, likelihood",half-base,10,17,92.9681,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,17,92.9879,91.35,0.3
+"PPCA r=5, likelihood",half-base,10,18,93.0745,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,18,93.0343,91.35,0.3
+"PPCA r=5, likelihood",half-base,10,19,92.9774,91.35,0.3
+"PPCA r=5, likelihood",half-base,5,19,92.9159,91.35,0.3
+"PPCA r=5, likelihood",equal,10,-1,94.566,91.35,0.3
+"PPCA r=5, likelihood",equal,5,-1,94.0633,91.35,0.3
+"PPCA r=5, likelihood",equal,10,0,94.6142,91.35,0.3
+"PPCA r=5, likelihood",equal,5,0,94.1037,91.36,0.3
+"PPCA r=5, likelihood",equal,10,1,93.8529,91.36,0.3
+"PPCA r=5, likelihood",equal,5,1,93.3467,91.35,0.3
+"PPCA r=5, likelihood",equal,10,2,94.0488,91.34,0.3
+"PPCA r=5, likelihood",equal,5,2,93.6162,91.36,0.3
+"PPCA r=5, likelihood",equal,10,3,94.4244,91.36,0.3
+"PPCA r=5, likelihood",equal,5,3,94.07,91.35,0.3
+"PPCA r=5, likelihood",equal,10,4,94.0517,91.35,0.3
+"PPCA r=5, likelihood",equal,5,4,93.692,91.36,0.3
+"PPCA r=5, likelihood",equal,10,5,94.7065,91.35,0.3
+"PPCA r=5, likelihood",equal,5,5,94.1367,91.35,0.3
+"PPCA r=5, likelihood",equal,10,6,94.7087,91.33,0.3
+"PPCA r=5, likelihood",equal,5,6,94.092,91.36,0.3
+"PPCA r=5, likelihood",equal,10,7,94.9327,91.33,0.3
+"PPCA r=5, likelihood",equal,5,7,94.626,91.33,0.3
+"PPCA r=5, likelihood",equal,10,8,94.0598,91.35,0.3
+"PPCA r=5, likelihood",equal,5,8,93.6333,91.35,0.3
+"PPCA r=5, likelihood",equal,10,9,94.3957,91.35,0.3
+"PPCA r=5, likelihood",equal,5,9,93.8325,91.35,0.3
+"PPCA r=5, likelihood",equal,10,10,93.8268,91.35,0.3
+"PPCA r=5, likelihood",equal,5,10,93.3225,91.35,0.3
+"PPCA r=5, likelihood",equal,10,11,94.0885,91.34,0.3
+"PPCA r=5, likelihood",equal,5,11,93.8092,91.35,0.3
+"PPCA r=5, likelihood",equal,10,12,93.8599,91.33,0.3
+"PPCA r=5, likelihood",equal,5,12,93.5447,91.34,0.3
+"PPCA r=5, likelihood",equal,10,13,93.7493,91.36,0.3
+"PPCA r=5, likelihood",equal,5,13,93.2428,91.36,0.3
+"PPCA r=5, likelihood",equal,10,14,94.2806,91.35,0.3
+"PPCA r=5, likelihood",equal,5,14,93.6837,91.36,0.3
+"PPCA r=5, likelihood",equal,10,15,94.56,91.36,0.3
+"PPCA r=5, likelihood",equal,5,15,94.235,91.35,0.3
+"PPCA r=5, likelihood",equal,10,16,94.3454,91.38,0.3
+"PPCA r=5, likelihood",equal,5,16,94.0645,91.36,0.3
+"PPCA r=5, likelihood",equal,10,17,94.0167,91.36,0.3
+"PPCA r=5, likelihood",equal,5,17,93.8292,91.35,0.3
+"PPCA r=5, likelihood",equal,10,18,94.8132,91.35,0.3
+"PPCA r=5, likelihood",equal,5,18,94.3917,91.35,0.3
+"PPCA r=5, likelihood",equal,10,19,94.6607,91.35,0.3
+"PPCA r=5, likelihood",equal,5,19,94.2542,91.35,0.3
+PPCA r=10,half-base,10,0,93.4896,92.16,10.0
+PPCA r=10,half-base,5,0,93.5383,92.16,10.0
+PPCA r=10,half-base,10,1,93.1534,92.16,10.0
+PPCA r=10,half-base,5,1,93.1457,92.16,10.0
+PPCA r=10,half-base,10,2,93.2836,92.18,10.0
+PPCA r=10,half-base,5,2,93.2865,92.18,10.0
+PPCA r=10,half-base,10,3,93.8046,92.18,10.0
+PPCA r=10,half-base,5,3,93.8223,92.18,10.0
+PPCA r=10,half-base,10,4,92.9351,92.16,10.0
+PPCA r=10,half-base,5,4,92.9539,92.16,10.0
+PPCA r=10,half-base,10,5,93.4878,92.19,10.0
+PPCA r=10,half-base,5,5,93.4653,92.19,10.0
+PPCA r=10,half-base,10,6,93.6195,92.18,10.0
+PPCA r=10,half-base,5,6,93.722,92.18,10.0
+PPCA r=10,half-base,10,7,93.8923,92.15,10.0
+PPCA r=10,half-base,5,7,93.9631,92.15,10.0
+PPCA r=10,half-base,10,8,93.1757,92.18,10.0
+PPCA r=10,half-base,5,8,93.2051,92.18,10.0
+PPCA r=10,half-base,10,9,93.7275,92.17,10.0
+PPCA r=10,half-base,5,9,93.7505,92.17,10.0
+PPCA r=10,half-base,10,10,92.9055,92.18,10.0
+PPCA r=10,half-base,5,10,92.948,92.18,10.0
+PPCA r=10,half-base,10,11,93.662,92.17,10.0
+PPCA r=10,half-base,5,11,93.6486,92.17,10.0
+PPCA r=10,half-base,10,12,92.6663,92.16,10.0
+PPCA r=10,half-base,5,12,92.6516,92.16,10.0
+PPCA r=10,half-base,10,13,93.3617,92.16,10.0
+PPCA r=10,half-base,5,13,93.4091,92.16,10.0
+PPCA r=10,half-base,10,14,93.5701,92.18,10.0
+PPCA r=10,half-base,5,14,93.53,92.18,10.0
+PPCA r=10,half-base,10,15,94.0636,92.18,10.0
+PPCA r=10,half-base,5,15,94.0387,92.18,10.0
+PPCA r=10,half-base,10,16,93.6568,92.17,10.0
+PPCA r=10,half-base,5,16,93.5987,92.17,10.0
+PPCA r=10,half-base,10,17,93.6954,92.18,10.0
+PPCA r=10,half-base,5,17,93.7189,92.18,10.0
+PPCA r=10,half-base,10,18,93.6812,92.18,10.0
+PPCA r=10,half-base,5,18,93.6354,92.18,10.0
+PPCA r=10,half-base,10,19,93.7423,92.18,10.0
+PPCA r=10,half-base,5,19,93.6897,92.18,10.0
+PPCA r=10,equal,10,-1,95.126,92.18,10.0
+PPCA r=10,equal,5,-1,94.6443,92.18,10.0
+PPCA r=10,equal,10,0,95.2191,92.18,10.0
+PPCA r=10,equal,5,0,94.7202,92.18,10.0
+PPCA r=10,equal,10,1,94.4896,92.19,10.0
+PPCA r=10,equal,5,1,94.0338,92.19,10.0
+PPCA r=10,equal,10,2,94.4606,92.19,10.0
+PPCA r=10,equal,5,2,94.0428,92.16,10.0
+PPCA r=10,equal,10,3,95.0044,92.19,10.0
+PPCA r=10,equal,5,3,94.7085,92.18,10.0
+PPCA r=10,equal,10,4,94.4657,92.16,10.0
+PPCA r=10,equal,5,4,94.1943,92.18,10.0
+PPCA r=10,equal,10,5,95.2005,92.2,10.0
+PPCA r=10,equal,5,5,94.6818,92.18,10.0
+PPCA r=10,equal,10,6,95.3157,92.12,10.0
+PPCA r=10,equal,5,6,94.7737,92.16,10.0
+PPCA r=10,equal,10,7,95.4618,92.15,10.0
+PPCA r=10,equal,5,7,95.2578,92.16,10.0
+PPCA r=10,equal,10,8,94.6145,92.16,10.0
+PPCA r=10,equal,5,8,94.2327,92.18,10.0
+PPCA r=10,equal,10,9,94.801,92.19,10.0
+PPCA r=10,equal,5,9,94.2302,92.18,10.0
+PPCA r=10,equal,10,10,94.3255,92.18,10.0
+PPCA r=10,equal,5,10,93.9185,92.18,10.0
+PPCA r=10,equal,10,11,94.8492,92.16,10.0
+PPCA r=10,equal,5,11,94.5928,92.16,10.0
+PPCA r=10,equal,10,12,94.4487,92.1,10.0
+PPCA r=10,equal,5,12,94.1622,92.14,10.0
+PPCA r=10,equal,10,13,94.3844,92.19,10.0
+PPCA r=10,equal,5,13,93.9048,92.17,10.0
+PPCA r=10,equal,10,14,94.7197,92.18,10.0
+PPCA r=10,equal,5,14,94.2147,92.19,10.0
+PPCA r=10,equal,10,15,95.0668,92.17,10.0
+PPCA r=10,equal,5,15,94.768,92.19,10.0
+PPCA r=10,equal,10,16,94.7785,92.19,10.0
+PPCA r=10,equal,5,16,94.5402,92.18,10.0
+PPCA r=10,equal,10,17,94.679,92.16,10.0
+PPCA r=10,equal,5,17,94.4652,92.18,10.0
+PPCA r=10,equal,10,18,95.1875,92.17,10.0
+PPCA r=10,equal,5,18,94.8302,92.18,10.0
+PPCA r=10,equal,10,19,95.2607,92.16,10.0
+PPCA r=10,equal,5,19,94.8893,92.18,10.0
+"PPCA r=10, likelihood",half-base,10,0,92.7623,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,0,92.8123,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,1,92.3888,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,1,92.3922,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,2,92.5492,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,2,92.5518,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,3,93.1924,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,3,93.2332,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,4,92.2756,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,4,92.3333,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,5,92.8599,91.41,0.3
+"PPCA r=10, likelihood",half-base,5,5,92.8239,91.41,0.3
+"PPCA r=10, likelihood",half-base,10,6,92.9128,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,6,93.0102,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,7,93.2051,91.41,0.3
+"PPCA r=10, likelihood",half-base,5,7,93.2769,91.41,0.3
+"PPCA r=10, likelihood",half-base,10,8,92.453,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,8,92.516,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,9,92.9788,91.42,0.3
+"PPCA r=10, likelihood",half-base,5,9,92.995,91.42,0.3
+"PPCA r=10, likelihood",half-base,10,10,92.2394,91.41,0.3
+"PPCA r=10, likelihood",half-base,5,10,92.3001,91.41,0.3
+"PPCA r=10, likelihood",half-base,10,11,93.0399,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,11,93.0142,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,12,91.8816,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,12,91.8689,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,13,92.735,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,13,92.7954,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,14,92.8787,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,14,92.8374,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,15,93.3964,91.41,0.3
+"PPCA r=10, likelihood",half-base,5,15,93.378,91.41,0.3
+"PPCA r=10, likelihood",half-base,10,16,93.089,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,16,93.0117,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,17,93.0437,91.4,0.3
+"PPCA r=10, likelihood",half-base,5,17,93.0555,91.4,0.3
+"PPCA r=10, likelihood",half-base,10,18,93.1463,91.41,0.3
+"PPCA r=10, likelihood",half-base,5,18,93.1137,91.41,0.3
+"PPCA r=10, likelihood",half-base,10,19,93.0317,91.41,0.3
+"PPCA r=10, likelihood",half-base,5,19,92.9745,91.41,0.3
+"PPCA r=10, likelihood",equal,10,-1,94.6833,91.41,0.3
+"PPCA r=10, likelihood",equal,5,-1,94.2082,91.42,0.3
+"PPCA r=10, likelihood",equal,10,0,94.6757,91.4,0.3
+"PPCA r=10, likelihood",equal,5,0,94.1492,91.4,0.3
+"PPCA r=10, likelihood",equal,10,1,93.8942,91.39,0.3
+"PPCA r=10, likelihood",equal,5,1,93.4325,91.4,0.3
+"PPCA r=10, likelihood",equal,10,2,93.9274,91.41,0.3
+"PPCA r=10, likelihood",equal,5,2,93.4617,91.4,0.3
+"PPCA r=10, likelihood",equal,10,3,94.5887,91.4,0.3
+"PPCA r=10, likelihood",equal,5,3,94.3,91.4,0.3
+"PPCA r=10, likelihood",equal,10,4,94.1066,91.4,0.3
+"PPCA r=10, likelihood",equal,5,4,93.75,91.4,0.3
+"PPCA r=10, likelihood",equal,10,5,94.778,91.41,0.3
+"PPCA r=10, likelihood",equal,5,5,94.2045,91.41,0.3
+"PPCA r=10, likelihood",equal,10,6,94.6303,91.39,0.3
+"PPCA r=10, likelihood",equal,5,6,93.9775,91.4,0.3
+"PPCA r=10, likelihood",equal,10,7,94.9611,91.41,0.3
+"PPCA r=10, likelihood",equal,5,7,94.7495,91.41,0.3
+"PPCA r=10, likelihood",equal,10,8,94.2064,91.41,0.3
+"PPCA r=10, likelihood",equal,5,8,93.7525,91.4,0.3
+"PPCA r=10, likelihood",equal,10,9,94.2021,91.41,0.3
+"PPCA r=10, likelihood",equal,5,9,93.5967,91.4,0.3
+"PPCA r=10, likelihood",equal,10,10,93.9076,91.41,0.3
+"PPCA r=10, likelihood",equal,5,10,93.4317,91.4,0.3
+"PPCA r=10, likelihood",equal,10,11,94.4192,91.42,0.3
+"PPCA r=10, likelihood",equal,5,11,94.16,91.4,0.3
+"PPCA r=10, likelihood",equal,10,12,93.9369,91.41,0.3
+"PPCA r=10, likelihood",equal,5,12,93.603,91.39,0.3
+"PPCA r=10, likelihood",equal,10,13,93.8577,91.4,0.3
+"PPCA r=10, likelihood",equal,5,13,93.3542,91.4,0.3
+"PPCA r=10, likelihood",equal,10,14,94.2838,91.42,0.3
+"PPCA r=10, likelihood",equal,5,14,93.7042,91.4,0.3
+"PPCA r=10, likelihood",equal,10,15,94.6257,91.4,0.3
+"PPCA r=10, likelihood",equal,5,15,94.2628,91.41,0.3
+"PPCA r=10, likelihood",equal,10,16,94.2066,91.37,0.3
+"PPCA r=10, likelihood",equal,5,16,93.9592,91.4,0.3
+"PPCA r=10, likelihood",equal,10,17,94.1633,91.4,0.3
+"PPCA r=10, likelihood",equal,5,17,93.982,91.41,0.3
+"PPCA r=10, likelihood",equal,10,18,94.8817,91.42,0.3
+"PPCA r=10, likelihood",equal,5,18,94.5003,91.41,0.3
+"PPCA r=10, likelihood",equal,10,19,94.698,91.4,0.3
+"PPCA r=10, likelihood",equal,5,19,94.3037,91.41,0.3
+PPCA r=20,half-base,10,0,93.732,92.45,10.0
+PPCA r=20,half-base,5,0,93.7783,92.45,10.0
+PPCA r=20,half-base,10,1,93.4514,92.45,10.0
+PPCA r=20,half-base,5,1,93.4383,92.45,10.0
+PPCA r=20,half-base,10,2,93.5187,92.45,10.0
+PPCA r=20,half-base,5,2,93.5204,92.45,10.0
+PPCA r=20,half-base,10,3,94.0498,92.44,10.0
+PPCA r=20,half-base,5,3,94.0756,92.44,10.0
+PPCA r=20,half-base,10,4,93.1407,92.45,10.0
+PPCA r=20,half-base,5,4,93.1569,92.45,10.0
+PPCA r=20,half-base,10,5,93.7741,92.42,10.0
+PPCA r=20,half-base,5,5,93.7472,92.42,10.0
+PPCA r=20,half-base,10,6,93.7834,92.45,10.0
+PPCA r=20,half-base,5,6,93.8753,92.45,10.0
+PPCA r=20,half-base,10,7,94.1699,92.45,10.0
+PPCA r=20,half-base,5,7,94.2406,92.45,10.0
+PPCA r=20,half-base,10,8,93.4676,92.45,10.0
+PPCA r=20,half-base,5,8,93.4843,92.45,10.0
+PPCA r=20,half-base,10,9,93.9229,92.43,10.0
+PPCA r=20,half-base,5,9,93.9432,92.43,10.0
+PPCA r=20,half-base,10,10,93.184,92.44,10.0
+PPCA r=20,half-base,5,10,93.2212,92.44,10.0
+PPCA r=20,half-base,10,11,93.8795,92.45,10.0
+PPCA r=20,half-base,5,11,93.8584,92.45,10.0
+PPCA r=20,half-base,10,12,92.8872,92.45,10.0
+PPCA r=20,half-base,5,12,92.8601,92.45,10.0
+PPCA r=20,half-base,10,13,93.548,92.45,10.0
+PPCA r=20,half-base,5,13,93.5936,92.45,10.0
+PPCA r=20,half-base,10,14,93.7965,92.45,10.0
+PPCA r=20,half-base,5,14,93.7539,92.45,10.0
+PPCA r=20,half-base,10,15,94.3152,92.44,10.0
+PPCA r=20,half-base,5,15,94.296,92.44,10.0
+PPCA r=20,half-base,10,16,93.8849,92.45,10.0
+PPCA r=20,half-base,5,16,93.8293,92.45,10.0
+PPCA r=20,half-base,10,17,93.9874,92.45,10.0
+PPCA r=20,half-base,5,17,93.999,92.45,10.0
+PPCA r=20,half-base,10,18,93.8838,92.44,10.0
+PPCA r=20,half-base,5,18,93.8304,92.44,10.0
+PPCA r=20,half-base,10,19,93.9486,92.44,10.0
+PPCA r=20,half-base,5,19,93.8962,92.44,10.0
+PPCA r=20,equal,10,-1,95.2713,92.44,10.0
+PPCA r=20,equal,5,-1,94.776,92.43,10.0
+PPCA r=20,equal,10,0,95.3725,92.44,10.0
+PPCA r=20,equal,5,0,94.8775,92.45,10.0
+PPCA r=20,equal,10,1,94.6792,92.43,10.0
+PPCA r=20,equal,5,1,94.2323,92.42,10.0
+PPCA r=20,equal,10,2,94.6064,92.44,10.0
+PPCA r=20,equal,5,2,94.2308,92.45,10.0
+PPCA r=20,equal,10,3,95.1762,92.42,10.0
+PPCA r=20,equal,5,3,94.8858,92.45,10.0
+PPCA r=20,equal,10,4,94.64,92.45,10.0
+PPCA r=20,equal,5,4,94.3508,92.45,10.0
+PPCA r=20,equal,10,5,95.4471,92.44,10.0
+PPCA r=20,equal,5,5,94.9488,92.44,10.0
+PPCA r=20,equal,10,6,95.4155,92.43,10.0
+PPCA r=20,equal,5,6,94.9,92.45,10.0
+PPCA r=20,equal,10,7,95.6661,92.45,10.0
+PPCA r=20,equal,5,7,95.4533,92.45,10.0
+PPCA r=20,equal,10,8,94.8606,92.45,10.0
+PPCA r=20,equal,5,8,94.4922,92.44,10.0
+PPCA r=20,equal,10,9,94.9189,92.44,10.0
+PPCA r=20,equal,5,9,94.3922,92.44,10.0
+PPCA r=20,equal,10,10,94.5118,92.43,10.0
+PPCA r=20,equal,5,10,94.1333,92.45,10.0
+PPCA r=20,equal,10,11,94.9562,92.45,10.0
+PPCA r=20,equal,5,11,94.7417,92.45,10.0
+PPCA r=20,equal,10,12,94.6187,92.41,10.0
+PPCA r=20,equal,5,12,94.3472,92.44,10.0
+PPCA r=20,equal,10,13,94.5353,92.44,10.0
+PPCA r=20,equal,5,13,94.0608,92.45,10.0
+PPCA r=20,equal,10,14,94.974,92.43,10.0
+PPCA r=20,equal,5,14,94.4532,92.42,10.0
+PPCA r=20,equal,10,15,95.2911,92.45,10.0
+PPCA r=20,equal,5,15,95.004,92.42,10.0
+PPCA r=20,equal,10,16,94.9536,92.43,10.0
+PPCA r=20,equal,5,16,94.7325,92.45,10.0
+PPCA r=20,equal,10,17,94.901,92.45,10.0
+PPCA r=20,equal,5,17,94.7022,92.44,10.0
+PPCA r=20,equal,10,18,95.3564,92.43,10.0
+PPCA r=20,equal,5,18,94.9872,92.44,10.0
+PPCA r=20,equal,10,19,95.3496,92.45,10.0
+PPCA r=20,equal,5,19,94.9835,92.43,10.0
+"PPCA r=20, likelihood",half-base,10,0,92.876,91.55,0.3
+"PPCA r=20, likelihood",half-base,5,0,92.9372,91.55,0.3
+"PPCA r=20, likelihood",half-base,10,1,92.417,91.54,0.3
+"PPCA r=20, likelihood",half-base,5,1,92.4216,91.54,0.3
+"PPCA r=20, likelihood",half-base,10,2,92.7347,91.52,0.3
+"PPCA r=20, likelihood",half-base,5,2,92.7361,91.52,0.3
+"PPCA r=20, likelihood",half-base,10,3,93.2387,91.51,0.3
+"PPCA r=20, likelihood",half-base,5,3,93.2814,91.51,0.3
+"PPCA r=20, likelihood",half-base,10,4,92.3422,91.55,0.3
+"PPCA r=20, likelihood",half-base,5,4,92.3858,91.55,0.3
+"PPCA r=20, likelihood",half-base,10,5,93.0486,91.51,0.3
+"PPCA r=20, likelihood",half-base,5,5,93.0177,91.51,0.3
+"PPCA r=20, likelihood",half-base,10,6,92.972,91.52,0.3
+"PPCA r=20, likelihood",half-base,5,6,93.0737,91.52,0.3
+"PPCA r=20, likelihood",half-base,10,7,93.2486,91.52,0.3
+"PPCA r=20, likelihood",half-base,5,7,93.3173,91.52,0.3
+"PPCA r=20, likelihood",half-base,10,8,92.5478,91.52,0.3
+"PPCA r=20, likelihood",half-base,5,8,92.61,91.52,0.3
+"PPCA r=20, likelihood",half-base,10,9,92.9937,91.51,0.3
+"PPCA r=20, likelihood",half-base,5,9,93.0169,91.51,0.3
+"PPCA r=20, likelihood",half-base,10,10,92.3649,91.51,0.3
+"PPCA r=20, likelihood",half-base,5,10,92.4055,91.51,0.3
+"PPCA r=20, likelihood",half-base,10,11,92.9639,91.53,0.3
+"PPCA r=20, likelihood",half-base,5,11,92.932,91.53,0.3
+"PPCA r=20, likelihood",half-base,10,12,92.0668,91.54,0.3
+"PPCA r=20, likelihood",half-base,5,12,92.0373,91.54,0.3
+"PPCA r=20, likelihood",half-base,10,13,92.7897,91.54,0.3
+"PPCA r=20, likelihood",half-base,5,13,92.8443,91.54,0.3
+"PPCA r=20, likelihood",half-base,10,14,92.9206,91.52,0.3
+"PPCA r=20, likelihood",half-base,5,14,92.8716,91.52,0.3
+"PPCA r=20, likelihood",half-base,10,15,93.4222,91.51,0.3
+"PPCA r=20, likelihood",half-base,5,15,93.3916,91.51,0.3
+"PPCA r=20, likelihood",half-base,10,16,93.2085,91.54,0.3
+"PPCA r=20, likelihood",half-base,5,16,93.1428,91.54,0.3
+"PPCA r=20, likelihood",half-base,10,17,93.0654,91.52,0.3
+"PPCA r=20, likelihood",half-base,5,17,93.0748,91.52,0.3
+"PPCA r=20, likelihood",half-base,10,18,93.21,91.51,0.3
+"PPCA r=20, likelihood",half-base,5,18,93.164,91.51,0.3
+"PPCA r=20, likelihood",half-base,10,19,93.165,91.51,0.3
+"PPCA r=20, likelihood",half-base,5,19,93.1099,91.51,0.3
+"PPCA r=20, likelihood",equal,10,-1,94.6071,91.51,0.3
+"PPCA r=20, likelihood",equal,5,-1,94.1178,91.51,0.3
+"PPCA r=20, likelihood",equal,10,0,94.7075,91.51,0.3
+"PPCA r=20, likelihood",equal,5,0,94.1707,91.52,0.3
+"PPCA r=20, likelihood",equal,10,1,93.9315,91.53,0.3
+"PPCA r=20, likelihood",equal,5,1,93.4537,91.51,0.3
+"PPCA r=20, likelihood",equal,10,2,94.0432,91.54,0.3
+"PPCA r=20, likelihood",equal,5,2,93.5813,91.54,0.3
+"PPCA r=20, likelihood",equal,10,3,94.6554,91.53,0.3
+"PPCA r=20, likelihood",equal,5,3,94.334,91.52,0.3
+"PPCA r=20, likelihood",equal,10,4,94.0969,91.54,0.3
+"PPCA r=20, likelihood",equal,5,4,93.7068,91.53,0.3
+"PPCA r=20, likelihood",equal,10,5,94.9465,91.55,0.3
+"PPCA r=20, likelihood",equal,5,5,94.3845,91.51,0.3
+"PPCA r=20, likelihood",equal,10,6,94.7412,91.54,0.3
+"PPCA r=20, likelihood",equal,5,6,94.1075,91.55,0.3
+"PPCA r=20, likelihood",equal,10,7,94.98,91.53,0.3
+"PPCA r=20, likelihood",equal,5,7,94.803,91.54,0.3
+"PPCA r=20, likelihood",equal,10,8,94.2374,91.55,0.3
+"PPCA r=20, likelihood",equal,5,8,93.7637,91.51,0.3
+"PPCA r=20, likelihood",equal,10,9,94.2893,91.54,0.3
+"PPCA r=20, likelihood",equal,5,9,93.7103,91.51,0.3
+"PPCA r=20, likelihood",equal,10,10,93.8717,91.51,0.3
+"PPCA r=20, likelihood",equal,5,10,93.4765,91.52,0.3
+"PPCA r=20, likelihood",equal,10,11,94.3393,91.52,0.3
+"PPCA r=20, likelihood",equal,5,11,94.0597,91.54,0.3
+"PPCA r=20, likelihood",equal,10,12,93.9292,91.5,0.3
+"PPCA r=20, likelihood",equal,5,12,93.6243,91.53,0.3
+"PPCA r=20, likelihood",equal,10,13,93.977,91.55,0.3
+"PPCA r=20, likelihood",equal,5,13,93.456,91.53,0.3
+"PPCA r=20, likelihood",equal,10,14,94.2945,91.51,0.3
+"PPCA r=20, likelihood",equal,5,14,93.7352,91.53,0.3
+"PPCA r=20, likelihood",equal,10,15,94.5711,91.53,0.3
+"PPCA r=20, likelihood",equal,5,15,94.2745,91.51,0.3
+"PPCA r=20, likelihood",equal,10,16,94.3683,91.53,0.3
+"PPCA r=20, likelihood",equal,5,16,94.0493,91.53,0.3
+"PPCA r=20, likelihood",equal,10,17,94.1485,91.54,0.3
+"PPCA r=20, likelihood",equal,5,17,93.9128,91.51,0.3
+"PPCA r=20, likelihood",equal,10,18,94.9351,91.51,0.3
+"PPCA r=20, likelihood",equal,5,18,94.522,91.51,0.3
+"PPCA r=20, likelihood",equal,10,19,94.8183,91.54,0.3
+"PPCA r=20, likelihood",equal,5,19,94.3987,91.51,0.3
+PPCA r=50,half-base,10,0,93.7266,92.36,10.0
+PPCA r=50,half-base,5,0,93.7749,92.36,10.0
+PPCA r=50,half-base,10,1,93.3729,92.37,10.0
+PPCA r=50,half-base,5,1,93.363,92.37,10.0
+PPCA r=50,half-base,10,2,93.3604,92.37,10.0
+PPCA r=50,half-base,5,2,93.3535,92.37,10.0
+PPCA r=50,half-base,10,3,94.0042,92.38,10.0
+PPCA r=50,half-base,5,3,94.0142,92.38,10.0
+PPCA r=50,half-base,10,4,93.0664,92.37,10.0
+PPCA r=50,half-base,5,4,93.084,92.37,10.0
+PPCA r=50,half-base,10,5,93.7743,92.38,10.0
+PPCA r=50,half-base,5,5,93.7527,92.38,10.0
+PPCA r=50,half-base,10,6,93.7487,92.37,10.0
+PPCA r=50,half-base,5,6,93.8419,92.37,10.0
+PPCA r=50,half-base,10,7,94.0991,92.36,10.0
+PPCA r=50,half-base,5,7,94.1575,92.36,10.0
+PPCA r=50,half-base,10,8,93.4117,92.37,10.0
+PPCA r=50,half-base,5,8,93.4379,92.37,10.0
+PPCA r=50,half-base,10,9,93.8919,92.37,10.0
+PPCA r=50,half-base,5,9,93.9098,92.37,10.0
+PPCA r=50,half-base,10,10,93.0894,92.38,10.0
+PPCA r=50,half-base,5,10,93.1343,92.38,10.0
+PPCA r=50,half-base,10,11,93.7869,92.37,10.0
+PPCA r=50,half-base,5,11,93.7707,92.37,10.0
+PPCA r=50,half-base,10,12,92.9173,92.37,10.0
+PPCA r=50,half-base,5,12,92.8915,92.37,10.0
+PPCA r=50,half-base,10,13,93.4511,92.36,10.0
+PPCA r=50,half-base,5,13,93.493,92.36,10.0
+PPCA r=50,half-base,10,14,93.715,92.37,10.0
+PPCA r=50,half-base,5,14,93.6734,92.37,10.0
+PPCA r=50,half-base,10,15,94.2166,92.38,10.0
+PPCA r=50,half-base,5,15,94.1918,92.38,10.0
+PPCA r=50,half-base,10,16,93.766,92.37,10.0
+PPCA r=50,half-base,5,16,93.7135,92.37,10.0
+PPCA r=50,half-base,10,17,93.8114,92.37,10.0
+PPCA r=50,half-base,5,17,93.8428,92.37,10.0
+PPCA r=50,half-base,10,18,93.9019,92.38,10.0
+PPCA r=50,half-base,5,18,93.8427,92.38,10.0
+PPCA r=50,half-base,10,19,93.8865,92.38,10.0
+PPCA r=50,half-base,5,19,93.8277,92.38,10.0
+PPCA r=50,equal,10,-1,95.2319,92.38,10.0
+PPCA r=50,equal,5,-1,94.7173,92.37,10.0
+PPCA r=50,equal,10,0,95.3894,92.38,10.0
+PPCA r=50,equal,5,0,94.8332,92.37,10.0
+PPCA r=50,equal,10,1,94.6481,92.38,10.0
+PPCA r=50,equal,5,1,94.2393,92.38,10.0
+PPCA r=50,equal,10,2,94.4428,92.36,10.0
+PPCA r=50,equal,5,2,94.0662,92.36,10.0
+PPCA r=50,equal,10,3,95.1348,92.38,10.0
+PPCA r=50,equal,5,3,94.859,92.37,10.0
+PPCA r=50,equal,10,4,94.5109,92.37,10.0
+PPCA r=50,equal,5,4,94.224,92.37,10.0
+PPCA r=50,equal,10,5,95.4135,92.37,10.0
+PPCA r=50,equal,5,5,94.9243,92.38,10.0
+PPCA r=50,equal,10,6,95.418,92.36,10.0
+PPCA r=50,equal,5,6,94.8957,92.37,10.0
+PPCA r=50,equal,10,7,95.5565,92.36,10.0
+PPCA r=50,equal,5,7,95.365,92.35,10.0
+PPCA r=50,equal,10,8,94.8263,92.37,10.0
+PPCA r=50,equal,5,8,94.4282,92.37,10.0
+PPCA r=50,equal,10,9,94.9289,92.36,10.0
+PPCA r=50,equal,5,9,94.4202,92.38,10.0
+PPCA r=50,equal,10,10,94.4186,92.37,10.0
+PPCA r=50,equal,5,10,94.0215,92.37,10.0
+PPCA r=50,equal,10,11,94.8915,92.36,10.0
+PPCA r=50,equal,5,11,94.704,92.37,10.0
+PPCA r=50,equal,10,12,94.6172,92.35,10.0
+PPCA r=50,equal,5,12,94.312,92.36,10.0
+PPCA r=50,equal,10,13,94.4686,92.36,10.0
+PPCA r=50,equal,5,13,94.0415,92.37,10.0
+PPCA r=50,equal,10,14,94.9088,92.38,10.0
+PPCA r=50,equal,5,14,94.3727,92.38,10.0
+PPCA r=50,equal,10,15,95.2391,92.37,10.0
+PPCA r=50,equal,5,15,94.9585,92.38,10.0
+PPCA r=50,equal,10,16,94.9115,92.37,10.0
+PPCA r=50,equal,5,16,94.664,92.37,10.0
+PPCA r=50,equal,10,17,94.7137,92.36,10.0
+PPCA r=50,equal,5,17,94.516,92.38,10.0
+PPCA r=50,equal,10,18,95.3917,92.37,10.0
+PPCA r=50,equal,5,18,95.0068,92.38,10.0
+PPCA r=50,equal,10,19,95.31,92.36,10.0
+PPCA r=50,equal,5,19,94.9432,92.37,10.0
+"PPCA r=50, likelihood",half-base,10,0,92.753,91.54,0.3
+"PPCA r=50, likelihood",half-base,5,0,92.8259,91.54,0.3
+"PPCA r=50, likelihood",half-base,10,1,92.5182,91.54,0.3
+"PPCA r=50, likelihood",half-base,5,1,92.5124,91.54,0.3
+"PPCA r=50, likelihood",half-base,10,2,92.6582,91.53,0.3
+"PPCA r=50, likelihood",half-base,5,2,92.6424,91.53,0.3
+"PPCA r=50, likelihood",half-base,10,3,93.2409,91.52,0.3
+"PPCA r=50, likelihood",half-base,5,3,93.2702,91.52,0.3
+"PPCA r=50, likelihood",half-base,10,4,92.1742,91.53,0.3
+"PPCA r=50, likelihood",half-base,5,4,92.2224,91.53,0.3
+"PPCA r=50, likelihood",half-base,10,5,93.1437,91.53,0.3
+"PPCA r=50, likelihood",half-base,5,5,93.1103,91.53,0.3
+"PPCA r=50, likelihood",half-base,10,6,92.919,91.53,0.3
+"PPCA r=50, likelihood",half-base,5,6,93.0076,91.53,0.3
+"PPCA r=50, likelihood",half-base,10,7,93.1272,91.52,0.3
+"PPCA r=50, likelihood",half-base,5,7,93.1865,91.52,0.3
+"PPCA r=50, likelihood",half-base,10,8,92.6794,91.53,0.3
+"PPCA r=50, likelihood",half-base,5,8,92.7198,91.53,0.3
+"PPCA r=50, likelihood",half-base,10,9,92.9696,91.53,0.3
+"PPCA r=50, likelihood",half-base,5,9,93.0074,91.53,0.3
+"PPCA r=50, likelihood",half-base,10,10,92.1611,91.52,0.3
+"PPCA r=50, likelihood",half-base,5,10,92.2247,91.52,0.3
+"PPCA r=50, likelihood",half-base,10,11,93.0595,91.54,0.3
+"PPCA r=50, likelihood",half-base,5,11,93.0398,91.54,0.3
+"PPCA r=50, likelihood",half-base,10,12,92.1041,91.54,0.3
+"PPCA r=50, likelihood",half-base,5,12,92.0923,91.54,0.3
+"PPCA r=50, likelihood",half-base,10,13,92.6501,91.54,0.3
+"PPCA r=50, likelihood",half-base,5,13,92.6973,91.54,0.3
+"PPCA r=50, likelihood",half-base,10,14,92.931,91.52,0.3
+"PPCA r=50, likelihood",half-base,5,14,92.8728,91.52,0.3
+"PPCA r=50, likelihood",half-base,10,15,93.4242,91.52,0.3
+"PPCA r=50, likelihood",half-base,5,15,93.3756,91.52,0.3
+"PPCA r=50, likelihood",half-base,10,16,92.911,91.54,0.3
+"PPCA r=50, likelihood",half-base,5,16,92.8496,91.54,0.3
+"PPCA r=50, likelihood",half-base,10,17,93.0576,91.53,0.3
+"PPCA r=50, likelihood",half-base,5,17,93.0982,91.53,0.3
+"PPCA r=50, likelihood",half-base,10,18,93.3552,91.53,0.3
+"PPCA r=50, likelihood",half-base,5,18,93.3059,91.53,0.3
+"PPCA r=50, likelihood",half-base,10,19,93.1084,91.51,0.3
+"PPCA r=50, likelihood",half-base,5,19,93.0373,91.51,0.3
+"PPCA r=50, likelihood",equal,10,-1,94.5569,91.51,0.3
+"PPCA r=50, likelihood",equal,5,-1,94.0707,91.52,0.3
+"PPCA r=50, likelihood",equal,10,0,94.5778,91.52,0.3
+"PPCA r=50, likelihood",equal,5,0,94.0202,91.53,0.3
+"PPCA r=50, likelihood",equal,10,1,94.0797,91.53,0.3
+"PPCA r=50, likelihood",equal,5,1,93.6435,91.53,0.3
+"PPCA r=50, likelihood",equal,10,2,93.9528,91.53,0.3
+"PPCA r=50, likelihood",equal,5,2,93.4755,91.54,0.3
+"PPCA r=50, likelihood",equal,10,3,94.646,91.53,0.3
+"PPCA r=50, likelihood",equal,5,3,94.3318,91.53,0.3
+"PPCA r=50, likelihood",equal,10,4,94.0102,91.54,0.3
+"PPCA r=50, likelihood",equal,5,4,93.628,91.54,0.3
+"PPCA r=50, likelihood",equal,10,5,94.9822,91.54,0.3
+"PPCA r=50, likelihood",equal,5,5,94.447,91.51,0.3
+"PPCA r=50, likelihood",equal,10,6,94.7232,91.57,0.3
+"PPCA r=50, likelihood",equal,5,6,94.0468,91.53,0.3
+"PPCA r=50, likelihood",equal,10,7,94.8407,91.54,0.3
+"PPCA r=50, likelihood",equal,5,7,94.6723,91.52,0.3
+"PPCA r=50, likelihood",equal,10,8,94.396,91.53,0.3
+"PPCA r=50, likelihood",equal,5,8,93.8827,91.53,0.3
+"PPCA r=50, likelihood",equal,10,9,94.21,91.54,0.3
+"PPCA r=50, likelihood",equal,5,9,93.5982,91.52,0.3
+"PPCA r=50, likelihood",equal,10,10,93.6882,91.53,0.3
+"PPCA r=50, likelihood",equal,5,10,93.2523,91.52,0.3
+"PPCA r=50, likelihood",equal,10,11,94.3816,91.52,0.3
+"PPCA r=50, likelihood",equal,5,11,94.1572,91.54,0.3
+"PPCA r=50, likelihood",equal,10,12,94.1405,91.58,0.3
+"PPCA r=50, likelihood",equal,5,12,93.7755,91.54,0.3
+"PPCA r=50, likelihood",equal,10,13,93.9191,91.54,0.3
+"PPCA r=50, likelihood",equal,5,13,93.3413,91.54,0.3
+"PPCA r=50, likelihood",equal,10,14,94.2812,91.52,0.3
+"PPCA r=50, likelihood",equal,5,14,93.7363,91.54,0.3
+"PPCA r=50, likelihood",equal,10,15,94.6455,91.54,0.3
+"PPCA r=50, likelihood",equal,5,15,94.3068,91.53,0.3
+"PPCA r=50, likelihood",equal,10,16,94.0061,91.54,0.3
+"PPCA r=50, likelihood",equal,5,16,93.7755,91.54,0.3
+"PPCA r=50, likelihood",equal,10,17,94.1584,91.54,0.3
+"PPCA r=50, likelihood",equal,5,17,93.9612,91.51,0.3
+"PPCA r=50, likelihood",equal,10,18,95.1271,91.53,0.3
+"PPCA r=50, likelihood",equal,5,18,94.654,91.52,0.3
+"PPCA r=50, likelihood",equal,10,19,94.7437,91.54,0.3
+"PPCA r=50, likelihood",equal,5,19,94.3443,91.53,0.3
+PPCA r=100,half-base,10,0,93.6248,92.31,10.0
+PPCA r=100,half-base,5,0,93.678,92.31,10.0
+PPCA r=100,half-base,10,1,93.3044,92.31,10.0
+PPCA r=100,half-base,5,1,93.2935,92.31,10.0
+PPCA r=100,half-base,10,2,93.3745,92.33,10.0
+PPCA r=100,half-base,5,2,93.3673,92.33,10.0
+PPCA r=100,half-base,10,3,93.9794,92.33,10.0
+PPCA r=100,half-base,5,3,93.997,92.33,10.0
+PPCA r=100,half-base,10,4,93.002,92.31,10.0
+PPCA r=100,half-base,5,4,93.0259,92.31,10.0
+PPCA r=100,half-base,10,5,93.7198,92.32,10.0
+PPCA r=100,half-base,5,5,93.6928,92.32,10.0
+PPCA r=100,half-base,10,6,93.7529,92.33,10.0
+PPCA r=100,half-base,5,6,93.8473,92.33,10.0
+PPCA r=100,half-base,10,7,93.9689,92.28,10.0
+PPCA r=100,half-base,5,7,94.0371,92.28,10.0
+PPCA r=100,half-base,10,8,93.3916,92.33,10.0
+PPCA r=100,half-base,5,8,93.4111,92.33,10.0
+PPCA r=100,half-base,10,9,93.8469,92.32,10.0
+PPCA r=100,half-base,5,9,93.8635,92.32,10.0
+PPCA r=100,half-base,10,10,93.0442,92.33,10.0
+PPCA r=100,half-base,5,10,93.084,92.33,10.0
+PPCA r=100,half-base,10,11,93.7379,92.31,10.0
+PPCA r=100,half-base,5,11,93.7188,92.31,10.0
+PPCA r=100,half-base,10,12,92.8369,92.31,10.0
+PPCA r=100,half-base,5,12,92.8188,92.31,10.0
+PPCA r=100,half-base,10,13,93.4115,92.31,10.0
+PPCA r=100,half-base,5,13,93.4574,92.31,10.0
+PPCA r=100,half-base,10,14,93.6687,92.33,10.0
+PPCA r=100,half-base,5,14,93.6365,92.33,10.0
+PPCA r=100,half-base,10,15,94.1973,92.33,10.0
+PPCA r=100,half-base,5,15,94.1715,92.33,10.0
+PPCA r=100,half-base,10,16,93.7198,92.31,10.0
+PPCA r=100,half-base,5,16,93.6675,92.31,10.0
+PPCA r=100,half-base,10,17,93.8208,92.33,10.0
+PPCA r=100,half-base,5,17,93.847,92.33,10.0
+PPCA r=100,half-base,10,18,93.8657,92.33,10.0
+PPCA r=100,half-base,5,18,93.8018,92.33,10.0
+PPCA r=100,half-base,10,19,93.827,92.33,10.0
+PPCA r=100,half-base,5,19,93.7716,92.33,10.0
+PPCA r=100,equal,10,-1,95.1938,92.33,10.0
+PPCA r=100,equal,5,-1,94.6757,92.32,10.0
+PPCA r=100,equal,10,0,95.3421,92.33,10.0
+PPCA r=100,equal,5,0,94.7893,92.33,10.0
+PPCA r=100,equal,10,1,94.559,92.33,10.0
+PPCA r=100,equal,5,1,94.1423,92.32,10.0
+PPCA r=100,equal,10,2,94.5304,92.35,10.0
+PPCA r=100,equal,5,2,94.0995,92.31,10.0
+PPCA r=100,equal,10,3,95.1175,92.33,10.0
+PPCA r=100,equal,5,3,94.8452,92.33,10.0
+PPCA r=100,equal,10,4,94.4639,92.31,10.0
+PPCA r=100,equal,5,4,94.1907,92.32,10.0
+PPCA r=100,equal,10,5,95.3577,92.34,10.0
+PPCA r=100,equal,5,5,94.8427,92.33,10.0
+PPCA r=100,equal,10,6,95.4456,92.28,10.0
+PPCA r=100,equal,5,6,94.9178,92.31,10.0
+PPCA r=100,equal,10,7,95.5181,92.28,10.0
+PPCA r=100,equal,5,7,95.3292,92.3,10.0
+PPCA r=100,equal,10,8,94.7915,92.3,10.0
+PPCA r=100,equal,5,8,94.3985,92.33,10.0
+PPCA r=100,equal,10,9,94.9109,92.34,10.0
+PPCA r=100,equal,5,9,94.3252,92.33,10.0
+PPCA r=100,equal,10,10,94.3524,92.33,10.0
+PPCA r=100,equal,5,10,93.9693,92.33,10.0
+PPCA r=100,equal,10,11,94.8723,92.29,10.0
+PPCA r=100,equal,5,11,94.6678,92.31,10.0
+PPCA r=100,equal,10,12,94.6025,92.32,10.0
+PPCA r=100,equal,5,12,94.2672,92.29,10.0
+PPCA r=100,equal,10,13,94.5132,92.35,10.0
+PPCA r=100,equal,5,13,94.0003,92.31,10.0
+PPCA r=100,equal,10,14,94.8893,92.32,10.0
+PPCA r=100,equal,5,14,94.341,92.33,10.0
+PPCA r=100,equal,10,15,95.2033,92.31,10.0
+PPCA r=100,equal,5,15,94.9148,92.32,10.0
+PPCA r=100,equal,10,16,94.9061,92.34,10.0
+PPCA r=100,equal,5,16,94.6487,92.31,10.0
+PPCA r=100,equal,10,17,94.7009,92.31,10.0
+PPCA r=100,equal,5,17,94.5127,92.33,10.0
+PPCA r=100,equal,10,18,95.3754,92.32,10.0
+PPCA r=100,equal,5,18,94.991,92.33,10.0
+PPCA r=100,equal,10,19,95.2651,92.31,10.0
+PPCA r=100,equal,5,19,94.8898,92.32,10.0
+"PPCA r=100, likelihood",half-base,10,0,92.7421,91.58,0.3
+"PPCA r=100, likelihood",half-base,5,0,92.8082,91.58,0.3
+"PPCA r=100, likelihood",half-base,10,1,92.5201,91.56,0.3
+"PPCA r=100, likelihood",half-base,5,1,92.5272,91.56,0.3
+"PPCA r=100, likelihood",half-base,10,2,92.7337,91.57,0.3
+"PPCA r=100, likelihood",half-base,5,2,92.7219,91.57,0.3
+"PPCA r=100, likelihood",half-base,10,3,93.3674,91.57,0.3
+"PPCA r=100, likelihood",half-base,5,3,93.4124,91.57,0.3
+"PPCA r=100, likelihood",half-base,10,4,92.2468,91.58,0.3
+"PPCA r=100, likelihood",half-base,5,4,92.281,91.58,0.3
+"PPCA r=100, likelihood",half-base,10,5,93.177,91.54,0.3
+"PPCA r=100, likelihood",half-base,5,5,93.1474,91.54,0.3
+"PPCA r=100, likelihood",half-base,10,6,92.9851,91.57,0.3
+"PPCA r=100, likelihood",half-base,5,6,93.0846,91.57,0.3
+"PPCA r=100, likelihood",half-base,10,7,93.1247,91.59,0.3
+"PPCA r=100, likelihood",half-base,5,7,93.1853,91.59,0.3
+"PPCA r=100, likelihood",half-base,10,8,92.6385,91.57,0.3
+"PPCA r=100, likelihood",half-base,5,8,92.6918,91.57,0.3
+"PPCA r=100, likelihood",half-base,10,9,92.9814,91.55,0.3
+"PPCA r=100, likelihood",half-base,5,9,93.0128,91.55,0.3
+"PPCA r=100, likelihood",half-base,10,10,92.2897,91.57,0.3
+"PPCA r=100, likelihood",half-base,5,10,92.3405,91.57,0.3
+"PPCA r=100, likelihood",half-base,10,11,93.0087,91.57,0.3
+"PPCA r=100, likelihood",half-base,5,11,92.9926,91.57,0.3
+"PPCA r=100, likelihood",half-base,10,12,92.2457,91.56,0.3
+"PPCA r=100, likelihood",half-base,5,12,92.2078,91.56,0.3
+"PPCA r=100, likelihood",half-base,10,13,92.7516,91.58,0.3
+"PPCA r=100, likelihood",half-base,5,13,92.7805,91.58,0.3
+"PPCA r=100, likelihood",half-base,10,14,93.0741,91.57,0.3
+"PPCA r=100, likelihood",half-base,5,14,93.0304,91.57,0.3
+"PPCA r=100, likelihood",half-base,10,15,93.4844,91.57,0.3
+"PPCA r=100, likelihood",half-base,5,15,93.4597,91.57,0.3
+"PPCA r=100, likelihood",half-base,10,16,93.0565,91.56,0.3
+"PPCA r=100, likelihood",half-base,5,16,92.988,91.56,0.3
+"PPCA r=100, likelihood",half-base,10,17,93.0006,91.57,0.3
+"PPCA r=100, likelihood",half-base,5,17,93.0436,91.57,0.3
+"PPCA r=100, likelihood",half-base,10,18,93.3771,91.55,0.3
+"PPCA r=100, likelihood",half-base,5,18,93.3234,91.55,0.3
+"PPCA r=100, likelihood",half-base,10,19,93.1498,91.56,0.3
+"PPCA r=100, likelihood",half-base,5,19,93.0763,91.56,0.3
+"PPCA r=100, likelihood",equal,10,-1,94.6247,91.56,0.3
+"PPCA r=100, likelihood",equal,5,-1,94.1283,91.55,0.3
+"PPCA r=100, likelihood",equal,10,0,94.5387,91.57,0.3
+"PPCA r=100, likelihood",equal,5,0,93.9682,91.57,0.3
+"PPCA r=100, likelihood",equal,10,1,94.045,91.54,0.3
+"PPCA r=100, likelihood",equal,5,1,93.5947,91.54,0.3
+"PPCA r=100, likelihood",equal,10,2,93.9726,91.54,0.3
+"PPCA r=100, likelihood",equal,5,2,93.5768,91.58,0.3
+"PPCA r=100, likelihood",equal,10,3,94.7396,91.54,0.3
+"PPCA r=100, likelihood",equal,5,3,94.4298,91.57,0.3
+"PPCA r=100, likelihood",equal,10,4,93.9578,91.56,0.3
+"PPCA r=100, likelihood",equal,5,4,93.5765,91.57,0.3
+"PPCA r=100, likelihood",equal,10,5,95.0006,91.53,0.3
+"PPCA r=100, likelihood",equal,5,5,94.4917,91.55,0.3
+"PPCA r=100, likelihood",equal,10,6,94.761,91.58,0.3
+"PPCA r=100, likelihood",equal,5,6,94.1368,91.58,0.3
+"PPCA r=100, likelihood",equal,10,7,94.8616,91.6,0.3
+"PPCA r=100, likelihood",equal,5,7,94.6682,91.57,0.3
+"PPCA r=100, likelihood",equal,10,8,94.3421,91.58,0.3
+"PPCA r=100, likelihood",equal,5,8,93.864,91.57,0.3
+"PPCA r=100, likelihood",equal,10,9,94.1588,91.53,0.3
+"PPCA r=100, likelihood",equal,5,9,93.6598,91.57,0.3
+"PPCA r=100, likelihood",equal,10,10,93.8072,91.55,0.3
+"PPCA r=100, likelihood",equal,5,10,93.3482,91.57,0.3
+"PPCA r=100, likelihood",equal,10,11,94.3456,91.56,0.3
+"PPCA r=100, likelihood",equal,5,11,94.1237,91.56,0.3
+"PPCA r=100, likelihood",equal,10,12,94.1211,91.56,0.3
+"PPCA r=100, likelihood",equal,5,12,93.781,91.58,0.3
+"PPCA r=100, likelihood",equal,10,13,93.9295,91.54,0.3
+"PPCA r=100, likelihood",equal,5,13,93.4407,91.57,0.3
+"PPCA r=100, likelihood",equal,10,14,94.3521,91.55,0.3
+"PPCA r=100, likelihood",equal,5,14,93.7447,91.54,0.3
+"PPCA r=100, likelihood",equal,10,15,94.7302,91.57,0.3
+"PPCA r=100, likelihood",equal,5,15,94.353,91.54,0.3
+"PPCA r=100, likelihood",equal,10,16,94.1827,91.54,0.3
+"PPCA r=100, likelihood",equal,5,16,93.8632,91.57,0.3
+"PPCA r=100, likelihood",equal,10,17,94.0502,91.58,0.3
+"PPCA r=100, likelihood",equal,5,17,93.8553,91.56,0.3
+"PPCA r=100, likelihood",equal,10,18,95.1307,91.55,0.3
+"PPCA r=100, likelihood",equal,5,18,94.6583,91.55,0.3
+"PPCA r=100, likelihood",equal,10,19,94.7125,91.56,0.3
+"PPCA r=100, likelihood",equal,5,19,94.33,91.55,0.3
+full covariance,half-base,10,0,93.5508,92.31,10.0
+full covariance,half-base,5,0,93.6085,92.31,10.0
+full covariance,half-base,10,1,93.2949,92.32,10.0
+full covariance,half-base,5,1,93.2861,92.32,10.0
+full covariance,half-base,10,2,93.3714,92.3,10.0
+full covariance,half-base,5,2,93.3632,92.3,10.0
+full covariance,half-base,10,3,93.9461,92.3,10.0
+full covariance,half-base,5,3,93.9635,92.3,10.0
+full covariance,half-base,10,4,92.9777,92.31,10.0
+full covariance,half-base,5,4,93.0031,92.31,10.0
+full covariance,half-base,10,5,93.7076,92.3,10.0
+full covariance,half-base,5,5,93.6812,92.3,10.0
+full covariance,half-base,10,6,93.7079,92.3,10.0
+full covariance,half-base,5,6,93.8108,92.3,10.0
+full covariance,half-base,10,7,93.9918,92.32,10.0
+full covariance,half-base,5,7,94.0604,92.32,10.0
+full covariance,half-base,10,8,93.3303,92.3,10.0
+full covariance,half-base,5,8,93.3495,92.3,10.0
+full covariance,half-base,10,9,93.793,92.29,10.0
+full covariance,half-base,5,9,93.8118,92.29,10.0
+full covariance,half-base,10,10,93.0243,92.3,10.0
+full covariance,half-base,5,10,93.0741,92.3,10.0
+full covariance,half-base,10,11,93.6729,92.3,10.0
+full covariance,half-base,5,11,93.6557,92.3,10.0
+full covariance,half-base,10,12,92.886,92.32,10.0
+full covariance,half-base,5,12,92.8635,92.32,10.0
+full covariance,half-base,10,13,93.4028,92.31,10.0
+full covariance,half-base,5,13,93.447,92.31,10.0
+full covariance,half-base,10,14,93.6331,92.31,10.0
+full covariance,half-base,5,14,93.5958,92.31,10.0
+full covariance,half-base,10,15,94.2268,92.3,10.0
+full covariance,half-base,5,15,94.1975,92.3,10.0
+full covariance,half-base,10,16,93.6642,92.3,10.0
+full covariance,half-base,5,16,93.6167,92.3,10.0
+full covariance,half-base,10,17,93.7706,92.3,10.0
+full covariance,half-base,5,17,93.7942,92.3,10.0
+full covariance,half-base,10,18,93.7779,92.3,10.0
+full covariance,half-base,5,18,93.7174,92.3,10.0
+full covariance,half-base,10,19,93.7601,92.3,10.0
+full covariance,half-base,5,19,93.7017,92.3,10.0
+full covariance,equal,10,-1,95.1491,92.3,10.0
+full covariance,equal,5,-1,94.6425,92.3,10.0
+full covariance,equal,10,0,95.2751,92.3,10.0
+full covariance,equal,5,0,94.7283,92.3,10.0
+full covariance,equal,10,1,94.5794,92.31,10.0
+full covariance,equal,5,1,94.13,92.3,10.0
+full covariance,equal,10,2,94.4981,92.3,10.0
+full covariance,equal,5,2,94.0945,92.31,10.0
+full covariance,equal,10,3,95.0604,92.3,10.0
+full covariance,equal,5,3,94.785,92.3,10.0
+full covariance,equal,10,4,94.4583,92.32,10.0
+full covariance,equal,5,4,94.1667,92.3,10.0
+full covariance,equal,10,5,95.336,92.31,10.0
+full covariance,equal,5,5,94.8083,92.3,10.0
+full covariance,equal,10,6,95.455,92.38,10.0
+full covariance,equal,5,6,94.882,92.31,10.0
+full covariance,equal,10,7,95.5502,92.33,10.0
+full covariance,equal,5,7,95.3428,92.31,10.0
+full covariance,equal,10,8,94.7873,92.31,10.0
+full covariance,equal,5,8,94.3783,92.3,10.0
+full covariance,equal,10,9,94.852,92.31,10.0
+full covariance,equal,5,9,94.3158,92.3,10.0
+full covariance,equal,10,10,94.377,92.3,10.0
+full covariance,equal,5,10,93.982,92.31,10.0
+full covariance,equal,10,11,94.8736,92.32,10.0
+full covariance,equal,5,11,94.649,92.32,10.0
+full covariance,equal,10,12,94.6229,92.37,10.0
+full covariance,equal,5,12,94.3008,92.35,10.0
+full covariance,equal,10,13,94.4952,92.3,10.0
+full covariance,equal,5,13,94.01,92.3,10.0
+full covariance,equal,10,14,94.8212,92.3,10.0
+full covariance,equal,5,14,94.2633,92.3,10.0
+full covariance,equal,10,15,95.2213,92.3,10.0
+full covariance,equal,5,15,94.9392,92.3,10.0
+full covariance,equal,10,16,94.8409,92.3,10.0
+full covariance,equal,5,16,94.5967,92.3,10.0
+full covariance,equal,10,17,94.6518,92.31,10.0
+full covariance,equal,5,17,94.4508,92.3,10.0
+full covariance,equal,10,18,95.3061,92.29,10.0
+full covariance,equal,5,18,94.925,92.3,10.0
+full covariance,equal,10,19,95.1992,92.31,10.0
+full covariance,equal,5,19,94.8317,92.3,10.0
+"full covariance, likelihood",half-base,10,0,92.7437,91.63,0.3
+"full covariance, likelihood",half-base,5,0,92.8219,91.63,0.3
+"full covariance, likelihood",half-base,10,1,92.5282,91.63,0.3
+"full covariance, likelihood",half-base,5,1,92.5201,91.63,0.3
+"full covariance, likelihood",half-base,10,2,92.7888,91.64,0.3
+"full covariance, likelihood",half-base,5,2,92.7681,91.64,0.3
+"full covariance, likelihood",half-base,10,3,93.2109,91.64,0.3
+"full covariance, likelihood",half-base,5,3,93.2674,91.64,0.3
+"full covariance, likelihood",half-base,10,4,92.2175,91.63,0.3
+"full covariance, likelihood",half-base,5,4,92.2477,91.63,0.3
+"full covariance, likelihood",half-base,10,5,93.2063,91.62,0.3
+"full covariance, likelihood",half-base,5,5,93.1668,91.62,0.3
+"full covariance, likelihood",half-base,10,6,93.0041,91.64,0.3
+"full covariance, likelihood",half-base,5,6,93.0886,91.64,0.3
+"full covariance, likelihood",half-base,10,7,93.1102,91.63,0.3
+"full covariance, likelihood",half-base,5,7,93.1699,91.63,0.3
+"full covariance, likelihood",half-base,10,8,92.6406,91.64,0.3
+"full covariance, likelihood",half-base,5,8,92.6772,91.64,0.3
+"full covariance, likelihood",half-base,10,9,93.0064,91.62,0.3
+"full covariance, likelihood",half-base,5,9,93.0464,91.62,0.3
+"full covariance, likelihood",half-base,10,10,92.2881,91.63,0.3
+"full covariance, likelihood",half-base,5,10,92.3298,91.63,0.3
+"full covariance, likelihood",half-base,10,11,93.1151,91.64,0.3
+"full covariance, likelihood",half-base,5,11,93.0944,91.64,0.3
+"full covariance, likelihood",half-base,10,12,92.0646,91.63,0.3
+"full covariance, likelihood",half-base,5,12,92.0335,91.63,0.3
+"full covariance, likelihood",half-base,10,13,92.8211,91.63,0.3
+"full covariance, likelihood",half-base,5,13,92.8473,91.63,0.3
+"full covariance, likelihood",half-base,10,14,93.1264,91.64,0.3
+"full covariance, likelihood",half-base,5,14,93.09,91.64,0.3
+"full covariance, likelihood",half-base,10,15,93.4937,91.64,0.3
+"full covariance, likelihood",half-base,5,15,93.4632,91.64,0.3
+"full covariance, likelihood",half-base,10,16,93.1168,91.64,0.3
+"full covariance, likelihood",half-base,5,16,93.0564,91.64,0.3
+"full covariance, likelihood",half-base,10,17,93.0438,91.64,0.3
+"full covariance, likelihood",half-base,5,17,93.0725,91.64,0.3
+"full covariance, likelihood",half-base,10,18,93.3084,91.62,0.3
+"full covariance, likelihood",half-base,5,18,93.2581,91.62,0.3
+"full covariance, likelihood",half-base,10,19,93.162,91.63,0.3
+"full covariance, likelihood",half-base,5,19,93.1106,91.63,0.3
+"full covariance, likelihood",equal,10,-1,94.701,91.63,0.3
+"full covariance, likelihood",equal,5,-1,94.1973,91.62,0.3
+"full covariance, likelihood",equal,10,0,94.5912,91.64,0.3
+"full covariance, likelihood",equal,5,0,94.0413,91.64,0.3
+"full covariance, likelihood",equal,10,1,94.0185,91.62,0.3
+"full covariance, likelihood",equal,5,1,93.5523,91.62,0.3
+"full covariance, likelihood",equal,10,2,94.0485,91.61,0.3
+"full covariance, likelihood",equal,5,2,93.6127,91.63,0.3
+"full covariance, likelihood",equal,10,3,94.6085,91.62,0.3
+"full covariance, likelihood",equal,5,3,94.313,91.64,0.3
+"full covariance, likelihood",equal,10,4,93.8878,91.63,0.3
+"full covariance, likelihood",equal,5,4,93.5188,91.64,0.3
+"full covariance, likelihood",equal,10,5,95.0088,91.61,0.3
+"full covariance, likelihood",equal,5,5,94.4952,91.63,0.3
+"full covariance, likelihood",equal,10,6,94.7485,91.59,0.3
+"full covariance, likelihood",equal,5,6,94.166,91.63,0.3
+"full covariance, likelihood",equal,10,7,94.8417,91.61,0.3
+"full covariance, likelihood",equal,5,7,94.6693,91.63,0.3
+"full covariance, likelihood",equal,10,8,94.2659,91.63,0.3
+"full covariance, likelihood",equal,5,8,93.7888,91.64,0.3
+"full covariance, likelihood",equal,10,9,94.1485,91.61,0.3
+"full covariance, likelihood",equal,5,9,93.6222,91.64,0.3
+"full covariance, likelihood",equal,10,10,93.8166,91.62,0.3
+"full covariance, likelihood",equal,5,10,93.3747,91.64,0.3
+"full covariance, likelihood",equal,10,11,94.4377,91.63,0.3
+"full covariance, likelihood",equal,5,11,94.2285,91.63,0.3
+"full covariance, likelihood",equal,10,12,93.916,91.6,0.3
+"full covariance, likelihood",equal,5,12,93.6083,91.6,0.3
+"full covariance, likelihood",equal,10,13,93.9909,91.61,0.3
+"full covariance, likelihood",equal,5,13,93.4947,91.64,0.3
+"full covariance, likelihood",equal,10,14,94.4093,91.62,0.3
+"full covariance, likelihood",equal,5,14,93.8457,91.62,0.3
+"full covariance, likelihood",equal,10,15,94.6391,91.64,0.3
+"full covariance, likelihood",equal,5,15,94.2907,91.62,0.3
+"full covariance, likelihood",equal,10,16,94.231,91.6,0.3
+"full covariance, likelihood",equal,5,16,93.9497,91.64,0.3
+"full covariance, likelihood",equal,10,17,94.0773,91.63,0.3
+"full covariance, likelihood",equal,5,17,93.8935,91.63,0.3
+"full covariance, likelihood",equal,10,18,95.0207,91.62,0.3
+"full covariance, likelihood",equal,5,18,94.554,91.62,0.3
+"full covariance, likelihood",equal,10,19,94.6761,91.63,0.3
+"full covariance, likelihood",equal,5,19,94.314,91.62,0.3
+FeCAM,half-base,10,0,93.6016,92.36,10.0
+FeCAM,half-base,5,0,93.6468,92.36,10.0
+FeCAM,half-base,10,1,93.331,92.36,10.0
+FeCAM,half-base,5,1,93.3185,92.36,10.0
+FeCAM,half-base,10,2,93.4523,92.36,10.0
+FeCAM,half-base,5,2,93.4361,92.36,10.0
+FeCAM,half-base,10,3,93.8629,92.36,10.0
+FeCAM,half-base,5,3,93.8892,92.36,10.0
+FeCAM,half-base,10,4,93.0132,92.36,10.0
+FeCAM,half-base,5,4,93.0285,92.36,10.0
+FeCAM,half-base,10,5,93.7775,92.36,10.0
+FeCAM,half-base,5,5,93.7494,92.36,10.0
+FeCAM,half-base,10,6,93.7263,92.36,10.0
+FeCAM,half-base,5,6,93.8179,92.36,10.0
+FeCAM,half-base,10,7,94.0096,92.36,10.0
+FeCAM,half-base,5,7,94.0705,92.36,10.0
+FeCAM,half-base,10,8,93.3321,92.36,10.0
+FeCAM,half-base,5,8,93.358,92.36,10.0
+FeCAM,half-base,10,9,93.8497,92.36,10.0
+FeCAM,half-base,5,9,93.8698,92.36,10.0
+FeCAM,half-base,10,10,93.056,92.36,10.0
+FeCAM,half-base,5,10,93.0896,92.36,10.0
+FeCAM,half-base,10,11,93.7005,92.36,10.0
+FeCAM,half-base,5,11,93.6855,92.36,10.0
+FeCAM,half-base,10,12,92.7928,92.36,10.0
+FeCAM,half-base,5,12,92.7816,92.36,10.0
+FeCAM,half-base,10,13,93.4754,92.36,10.0
+FeCAM,half-base,5,13,93.518,92.36,10.0
+FeCAM,half-base,10,14,93.7688,92.36,10.0
+FeCAM,half-base,5,14,93.7207,92.36,10.0
+FeCAM,half-base,10,15,94.1765,92.36,10.0
+FeCAM,half-base,5,15,94.1463,92.36,10.0
+FeCAM,half-base,10,16,93.7156,92.36,10.0
+FeCAM,half-base,5,16,93.6588,92.36,10.0
+FeCAM,half-base,10,17,93.8856,92.36,10.0
+FeCAM,half-base,5,17,93.9005,92.36,10.0
+FeCAM,half-base,10,18,93.9075,92.36,10.0
+FeCAM,half-base,5,18,93.8532,92.36,10.0
+FeCAM,half-base,10,19,93.7519,92.36,10.0
+FeCAM,half-base,5,19,93.7035,92.36,10.0
+FeCAM,equal,10,-1,95.2517,92.36,10.0
+FeCAM,equal,5,-1,94.767,92.36,10.0
+FeCAM,equal,10,0,95.2506,92.36,10.0
+FeCAM,equal,5,0,94.717,92.36,10.0
+FeCAM,equal,10,1,94.5519,92.36,10.0
+FeCAM,equal,5,1,94.1387,92.36,10.0
+FeCAM,equal,10,2,94.6225,92.36,10.0
+FeCAM,equal,5,2,94.1928,92.36,10.0
+FeCAM,equal,10,3,95.0402,92.36,10.0
+FeCAM,equal,5,3,94.7945,92.36,10.0
+FeCAM,equal,10,4,94.4988,92.36,10.0
+FeCAM,equal,5,4,94.197,92.36,10.0
+FeCAM,equal,10,5,95.4279,92.36,10.0
+FeCAM,equal,5,5,94.9337,92.36,10.0
+FeCAM,equal,10,6,95.3707,92.36,10.0
+FeCAM,equal,5,6,94.8187,92.36,10.0
+FeCAM,equal,10,7,95.5481,92.36,10.0
+FeCAM,equal,5,7,95.3612,92.36,10.0
+FeCAM,equal,10,8,94.7464,92.36,10.0
+FeCAM,equal,5,8,94.3395,92.36,10.0
+FeCAM,equal,10,9,94.9027,92.36,10.0
+FeCAM,equal,5,9,94.3703,92.36,10.0
+FeCAM,equal,10,10,94.3871,92.36,10.0
+FeCAM,equal,5,10,93.9928,92.36,10.0
+FeCAM,equal,10,11,94.8663,92.36,10.0
+FeCAM,equal,5,11,94.6328,92.36,10.0
+FeCAM,equal,10,12,94.5923,92.36,10.0
+FeCAM,equal,5,12,94.2878,92.36,10.0
+FeCAM,equal,10,13,94.5333,92.36,10.0
+FeCAM,equal,5,13,94.0478,92.36,10.0
+FeCAM,equal,10,14,94.9633,92.36,10.0
+FeCAM,equal,5,14,94.4287,92.36,10.0
+FeCAM,equal,10,15,95.1261,92.36,10.0
+FeCAM,equal,5,15,94.877,92.36,10.0
+FeCAM,equal,10,16,94.8553,92.36,10.0
+FeCAM,equal,5,16,94.5903,92.36,10.0
+FeCAM,equal,10,17,94.7403,92.36,10.0
+FeCAM,equal,5,17,94.5403,92.36,10.0
+FeCAM,equal,10,18,95.4611,92.36,10.0
+FeCAM,equal,5,18,95.0728,92.36,10.0
+FeCAM,equal,10,19,95.2154,92.36,10.0
+FeCAM,equal,5,19,94.8403,92.36,10.0
+shared covariance,half-base,10,0,92.2681,90.67,0.3
+shared covariance,half-base,5,0,92.3284,90.67,0.3
+shared covariance,half-base,10,1,92.2585,90.67,0.3
+shared covariance,half-base,5,1,92.2504,90.67,0.3
+shared covariance,half-base,10,2,92.1955,90.67,0.3
+shared covariance,half-base,5,2,92.2116,90.67,0.3
+shared covariance,half-base,10,3,92.7632,90.67,0.3
+shared covariance,half-base,5,3,92.752,90.67,0.3
+shared covariance,half-base,10,4,91.7183,90.67,0.3
+shared covariance,half-base,5,4,91.7293,90.67,0.3
+shared covariance,half-base,10,5,92.3983,90.67,0.3
+shared covariance,half-base,5,5,92.3791,90.67,0.3
+shared covariance,half-base,10,6,92.3787,90.67,0.3
+shared covariance,half-base,5,6,92.488,90.67,0.3
+shared covariance,half-base,10,7,92.9532,90.67,0.3
+shared covariance,half-base,5,7,92.9825,90.67,0.3
+shared covariance,half-base,10,8,92.1795,90.67,0.3
+shared covariance,half-base,5,8,92.2158,90.67,0.3
+shared covariance,half-base,10,9,92.8422,90.67,0.3
+shared covariance,half-base,5,9,92.8333,90.67,0.3
+shared covariance,half-base,10,10,91.6896,90.67,0.3
+shared covariance,half-base,5,10,91.7294,90.67,0.3
+shared covariance,half-base,10,11,92.5398,90.67,0.3
+shared covariance,half-base,5,11,92.5413,90.67,0.3
+shared covariance,half-base,10,12,91.8037,90.67,0.3
+shared covariance,half-base,5,12,91.7771,90.67,0.3
+shared covariance,half-base,10,13,92.0071,90.67,0.3
+shared covariance,half-base,5,13,92.0412,90.67,0.3
+shared covariance,half-base,10,14,92.42,90.67,0.3
+shared covariance,half-base,5,14,92.3554,90.67,0.3
+shared covariance,half-base,10,15,93.1449,90.67,0.3
+shared covariance,half-base,5,15,93.1177,90.67,0.3
+shared covariance,half-base,10,16,92.8405,90.67,0.3
+shared covariance,half-base,5,16,92.7595,90.67,0.3
+shared covariance,half-base,10,17,92.3539,90.67,0.3
+shared covariance,half-base,5,17,92.3792,90.67,0.3
+shared covariance,half-base,10,18,92.7688,90.67,0.3
+shared covariance,half-base,5,18,92.6838,90.67,0.3
+shared covariance,half-base,10,19,92.5628,90.67,0.3
+shared covariance,half-base,5,19,92.4607,90.67,0.3
+shared covariance,equal,10,-1,94.2636,90.67,0.3
+shared covariance,equal,5,-1,93.7507,90.67,0.3
+shared covariance,equal,10,0,94.2537,90.67,0.3
+shared covariance,equal,5,0,93.6007,90.67,0.3
+shared covariance,equal,10,1,93.9686,90.67,0.3
+shared covariance,equal,5,1,93.5215,90.67,0.3
+shared covariance,equal,10,2,93.7336,90.67,0.3
+shared covariance,equal,5,2,93.1473,90.67,0.3
+shared covariance,equal,10,3,94.1429,90.67,0.3
+shared covariance,equal,5,3,93.724,90.67,0.3
+shared covariance,equal,10,4,93.6443,90.67,0.3
+shared covariance,equal,5,4,93.2173,90.67,0.3
+shared covariance,equal,10,5,94.3575,90.67,0.3
+shared covariance,equal,5,5,93.7757,90.67,0.3
+shared covariance,equal,10,6,94.3961,90.67,0.3
+shared covariance,equal,5,6,93.759,90.67,0.3
+shared covariance,equal,10,7,94.8178,90.67,0.3
+shared covariance,equal,5,7,94.5182,90.67,0.3
+shared covariance,equal,10,8,93.8978,90.67,0.3
+shared covariance,equal,5,8,93.3748,90.67,0.3
+shared covariance,equal,10,9,94.1608,90.67,0.3
+shared covariance,equal,5,9,93.559,90.67,0.3
+shared covariance,equal,10,10,93.5018,90.67,0.3
+shared covariance,equal,5,10,93.0115,90.67,0.3
+shared covariance,equal,10,11,94.0115,90.67,0.3
+shared covariance,equal,5,11,93.7623,90.67,0.3
+shared covariance,equal,10,12,93.8713,90.67,0.3
+shared covariance,equal,5,12,93.4148,90.67,0.3
+shared covariance,equal,10,13,93.3489,90.67,0.3
+shared covariance,equal,5,13,92.7048,90.67,0.3
+shared covariance,equal,10,14,93.8882,90.67,0.3
+shared covariance,equal,5,14,93.2348,90.67,0.3
+shared covariance,equal,10,15,94.4556,90.67,0.3
+shared covariance,equal,5,15,94.019,90.67,0.3
+shared covariance,equal,10,16,94.2707,90.67,0.3
+shared covariance,equal,5,16,93.8782,90.67,0.3
+shared covariance,equal,10,17,93.6792,90.67,0.3
+shared covariance,equal,5,17,93.384,90.67,0.3
+shared covariance,equal,10,18,94.5711,90.67,0.3
+shared covariance,equal,5,18,94.0865,90.67,0.3
+shared covariance,equal,10,19,94.3639,90.67,0.3
+shared covariance,equal,5,19,93.8948,90.67,0.3
+ridge,half-base,10,0,93.2541,91.79,0.3
+ridge,half-base,5,0,93.3176,91.79,0.3
+ridge,half-base,10,1,93.1526,91.79,0.3
+ridge,half-base,5,1,93.1433,91.79,0.3
+ridge,half-base,10,2,93.0018,91.79,0.3
+ridge,half-base,5,2,93.0096,91.79,0.3
+ridge,half-base,10,3,93.644,91.79,0.3
+ridge,half-base,5,3,93.635,91.79,0.3
+ridge,half-base,10,4,92.624,91.79,0.3
+ridge,half-base,5,4,92.6368,91.79,0.3
+ridge,half-base,10,5,93.4163,91.79,0.3
+ridge,half-base,5,5,93.3673,91.79,0.3
+ridge,half-base,10,6,93.1699,91.79,0.3
+ridge,half-base,5,6,93.2659,91.79,0.3
+ridge,half-base,10,7,93.7568,91.79,0.3
+ridge,half-base,5,7,93.7974,91.79,0.3
+ridge,half-base,10,8,92.9443,91.79,0.3
+ridge,half-base,5,8,92.9728,91.79,0.3
+ridge,half-base,10,9,93.5939,91.79,0.3
+ridge,half-base,5,9,93.6145,91.79,0.3
+ridge,half-base,10,10,92.5522,91.79,0.3
+ridge,half-base,5,10,92.6214,91.79,0.3
+ridge,half-base,10,11,93.5065,91.79,0.3
+ridge,half-base,5,11,93.4996,91.79,0.3
+ridge,half-base,10,12,92.7991,91.79,0.3
+ridge,half-base,5,12,92.781,91.79,0.3
+ridge,half-base,10,13,93.0334,91.79,0.3
+ridge,half-base,5,13,93.0879,91.79,0.3
+ridge,half-base,10,14,93.3804,91.79,0.3
+ridge,half-base,5,14,93.3549,91.79,0.3
+ridge,half-base,10,15,94.0079,91.79,0.3
+ridge,half-base,5,15,93.9778,91.79,0.3
+ridge,half-base,10,16,93.7123,91.79,0.3
+ridge,half-base,5,16,93.6355,91.79,0.3
+ridge,half-base,10,17,93.437,91.79,0.3
+ridge,half-base,5,17,93.4642,91.79,0.3
+ridge,half-base,10,18,93.5898,91.79,0.3
+ridge,half-base,5,18,93.5336,91.79,0.3
+ridge,half-base,10,19,93.5237,91.79,0.3
+ridge,half-base,5,19,93.4441,91.79,0.3
+ridge,equal,10,-1,95.1594,91.79,0.3
+ridge,equal,5,-1,94.6588,91.79,0.3
+ridge,equal,10,0,95.1139,91.79,0.3
+ridge,equal,5,0,94.5363,91.79,0.3
+ridge,equal,10,1,94.6252,91.79,0.3
+ridge,equal,5,1,94.198,91.79,0.3
+ridge,equal,10,2,94.3925,91.79,0.3
+ridge,equal,5,2,93.9172,91.79,0.3
+ridge,equal,10,3,94.9027,91.79,0.3
+ridge,equal,5,3,94.5938,91.79,0.3
+ridge,equal,10,4,94.3187,91.79,0.3
+ridge,equal,5,4,93.9697,91.79,0.3
+ridge,equal,10,5,95.1454,91.79,0.3
+ridge,equal,5,5,94.623,91.79,0.3
+ridge,equal,10,6,95.0595,91.79,0.3
+ridge,equal,5,6,94.493,91.79,0.3
+ridge,equal,10,7,95.4668,91.79,0.3
+ridge,equal,5,7,95.2447,91.79,0.3
+ridge,equal,10,8,94.5704,91.79,0.3
+ridge,equal,5,8,94.0972,91.79,0.3
+ridge,equal,10,9,94.7195,91.79,0.3
+ridge,equal,5,9,94.1713,91.79,0.3
+ridge,equal,10,10,94.1645,91.79,0.3
+ridge,equal,5,10,93.7622,91.79,0.3
+ridge,equal,10,11,94.7797,91.79,0.3
+ridge,equal,5,11,94.5988,91.79,0.3
+ridge,equal,10,12,94.6778,91.79,0.3
+ridge,equal,5,12,94.2822,91.79,0.3
+ridge,equal,10,13,94.3202,91.79,0.3
+ridge,equal,5,13,93.7505,91.79,0.3
+ridge,equal,10,14,94.7021,91.79,0.3
+ridge,equal,5,14,94.1305,91.79,0.3
+ridge,equal,10,15,95.1325,91.79,0.3
+ridge,equal,5,15,94.7672,91.79,0.3
+ridge,equal,10,16,94.9721,91.79,0.3
+ridge,equal,5,16,94.6372,91.79,0.3
+ridge,equal,10,17,94.6352,91.79,0.3
+ridge,equal,5,17,94.3872,91.79,0.3
+ridge,equal,10,18,95.2194,91.79,0.3
+ridge,equal,5,18,94.7855,91.79,0.3
+ridge,equal,10,19,95.1198,91.79,0.3
+ridge,equal,5,19,94.8005,91.79,0.3
+LFA r=20,half-base,10,0,93.6817,92.37,10.0
+LFA r=20,half-base,5,0,93.7313,92.37,10.0
+LFA r=20,half-base,10,1,93.3699,92.37,10.0
+LFA r=20,half-base,5,1,93.3561,92.37,10.0
+LFA r=20,half-base,10,2,93.4273,92.37,10.0
+LFA r=20,half-base,5,2,93.4255,92.37,10.0
+LFA r=20,half-base,10,3,93.9643,92.38,10.0
+LFA r=20,half-base,5,3,93.9903,92.38,10.0
+LFA r=20,half-base,10,4,93.0532,92.37,10.0
+LFA r=20,half-base,5,4,93.0722,92.37,10.0
+LFA r=20,half-base,10,5,93.7307,92.36,10.0
+LFA r=20,half-base,5,5,93.7016,92.36,10.0
+LFA r=20,half-base,10,6,93.6966,92.37,10.0
+LFA r=20,half-base,5,6,93.7858,92.37,10.0
+LFA r=20,half-base,10,7,94.1028,92.36,10.0
+LFA r=20,half-base,5,7,94.1813,92.36,10.0
+LFA r=20,half-base,10,8,93.391,92.37,10.0
+LFA r=20,half-base,5,8,93.4111,92.37,10.0
+LFA r=20,half-base,10,9,93.8612,92.37,10.0
+LFA r=20,half-base,5,9,93.8825,92.37,10.0
+LFA r=20,half-base,10,10,93.0969,92.38,10.0
+LFA r=20,half-base,5,10,93.1351,92.38,10.0
+LFA r=20,half-base,10,11,93.8082,92.37,10.0
+LFA r=20,half-base,5,11,93.7861,92.37,10.0
+LFA r=20,half-base,10,12,92.7683,92.37,10.0
+LFA r=20,half-base,5,12,92.7441,92.37,10.0
+LFA r=20,half-base,10,13,93.534,92.37,10.0
+LFA r=20,half-base,5,13,93.5802,92.37,10.0
+LFA r=20,half-base,10,14,93.7483,92.37,10.0
+LFA r=20,half-base,5,14,93.7078,92.37,10.0
+LFA r=20,half-base,10,15,94.2543,92.38,10.0
+LFA r=20,half-base,5,15,94.2286,92.38,10.0
+LFA r=20,half-base,10,16,93.8197,92.37,10.0
+LFA r=20,half-base,5,16,93.7595,92.37,10.0
+LFA r=20,half-base,10,17,93.9487,92.37,10.0
+LFA r=20,half-base,5,17,93.9587,92.37,10.0
+LFA r=20,half-base,10,18,93.8078,92.37,10.0
+LFA r=20,half-base,5,18,93.7537,92.37,10.0
+LFA r=20,half-base,10,19,93.9126,92.37,10.0
+LFA r=20,half-base,5,19,93.8607,92.37,10.0
+LFA r=20,equal,10,-1,95.2521,92.37,10.0
+LFA r=20,equal,5,-1,94.7373,92.37,10.0
+LFA r=20,equal,10,0,95.3276,92.38,10.0
+LFA r=20,equal,5,0,94.819,92.37,10.0
+LFA r=20,equal,10,1,94.569,92.35,10.0
+LFA r=20,equal,5,1,94.1303,92.36,10.0
+LFA r=20,equal,10,2,94.5142,92.36,10.0
+LFA r=20,equal,5,2,94.0915,92.37,10.0
+LFA r=20,equal,10,3,95.089,92.36,10.0
+LFA r=20,equal,5,3,94.8057,92.37,10.0
+LFA r=20,equal,10,4,94.5258,92.37,10.0
+LFA r=20,equal,5,4,94.2482,92.37,10.0
+LFA r=20,equal,10,5,95.3914,92.35,10.0
+LFA r=20,equal,5,5,94.9023,92.37,10.0
+LFA r=20,equal,10,6,95.3662,92.36,10.0
+LFA r=20,equal,5,6,94.8223,92.37,10.0
+LFA r=20,equal,10,7,95.6335,92.36,10.0
+LFA r=20,equal,5,7,95.4332,92.37,10.0
+LFA r=20,equal,10,8,94.7908,92.37,10.0
+LFA r=20,equal,5,8,94.4098,92.37,10.0
+LFA r=20,equal,10,9,94.8843,92.35,10.0
+LFA r=20,equal,5,9,94.3618,92.38,10.0
+LFA r=20,equal,10,10,94.4694,92.37,10.0
+LFA r=20,equal,5,10,94.079,92.37,10.0
+LFA r=20,equal,10,11,94.9515,92.36,10.0
+LFA r=20,equal,5,11,94.709,92.37,10.0
+LFA r=20,equal,10,12,94.5531,92.34,10.0
+LFA r=20,equal,5,12,94.2678,92.36,10.0
+LFA r=20,equal,10,13,94.5203,92.36,10.0
+LFA r=20,equal,5,13,94.0732,92.37,10.0
+LFA r=20,equal,10,14,94.9462,92.37,10.0
+LFA r=20,equal,5,14,94.4362,92.36,10.0
+LFA r=20,equal,10,15,95.2449,92.37,10.0
+LFA r=20,equal,5,15,94.9545,92.36,10.0
+LFA r=20,equal,10,16,94.8954,92.36,10.0
+LFA r=20,equal,5,16,94.694,92.37,10.0
+LFA r=20,equal,10,17,94.8927,92.37,10.0
+LFA r=20,equal,5,17,94.6948,92.37,10.0
+LFA r=20,equal,10,18,95.3389,92.37,10.0
+LFA r=20,equal,5,18,94.9593,92.38,10.0
+LFA r=20,equal,10,19,95.3504,92.37,10.0
+LFA r=20,equal,5,19,94.979,92.37,10.0
+"LFA r=20, likelihood",half-base,10,0,92.9546,91.65,0.3
+"LFA r=20, likelihood",half-base,5,0,93.0117,91.65,0.3
+"LFA r=20, likelihood",half-base,10,1,92.5887,91.65,0.3
+"LFA r=20, likelihood",half-base,5,1,92.5999,91.65,0.3
+"LFA r=20, likelihood",half-base,10,2,92.8119,91.65,0.3
+"LFA r=20, likelihood",half-base,5,2,92.8078,91.65,0.3
+"LFA r=20, likelihood",half-base,10,3,93.3926,91.66,0.3
+"LFA r=20, likelihood",half-base,5,3,93.4431,91.66,0.3
+"LFA r=20, likelihood",half-base,10,4,92.4952,91.65,0.3
+"LFA r=20, likelihood",half-base,5,4,92.5321,91.65,0.3
+"LFA r=20, likelihood",half-base,10,5,93.1951,91.63,0.3
+"LFA r=20, likelihood",half-base,5,5,93.1669,91.63,0.3
+"LFA r=20, likelihood",half-base,10,6,93.0611,91.65,0.3
+"LFA r=20, likelihood",half-base,5,6,93.1568,91.65,0.3
+"LFA r=20, likelihood",half-base,10,7,93.3487,91.66,0.3
+"LFA r=20, likelihood",half-base,5,7,93.4205,91.66,0.3
+"LFA r=20, likelihood",half-base,10,8,92.6392,91.65,0.3
+"LFA r=20, likelihood",half-base,5,8,92.6894,91.65,0.3
+"LFA r=20, likelihood",half-base,10,9,93.1267,91.66,0.3
+"LFA r=20, likelihood",half-base,5,9,93.1392,91.66,0.3
+"LFA r=20, likelihood",half-base,10,10,92.3833,91.66,0.3
+"LFA r=20, likelihood",half-base,5,10,92.4373,91.66,0.3
+"LFA r=20, likelihood",half-base,10,11,93.1418,91.64,0.3
+"LFA r=20, likelihood",half-base,5,11,93.1083,91.64,0.3
+"LFA r=20, likelihood",half-base,10,12,92.2127,91.65,0.3
+"LFA r=20, likelihood",half-base,5,12,92.1917,91.65,0.3
+"LFA r=20, likelihood",half-base,10,13,92.8809,91.65,0.3
+"LFA r=20, likelihood",half-base,5,13,92.9288,91.65,0.3
+"LFA r=20, likelihood",half-base,10,14,93.1007,91.65,0.3
+"LFA r=20, likelihood",half-base,5,14,93.0512,91.65,0.3
+"LFA r=20, likelihood",half-base,10,15,93.5748,91.66,0.3
+"LFA r=20, likelihood",half-base,5,15,93.535,91.66,0.3
+"LFA r=20, likelihood",half-base,10,16,93.2519,91.64,0.3
+"LFA r=20, likelihood",half-base,5,16,93.177,91.64,0.3
+"LFA r=20, likelihood",half-base,10,17,93.2373,91.65,0.3
+"LFA r=20, likelihood",half-base,5,17,93.2474,91.65,0.3
+"LFA r=20, likelihood",half-base,10,18,93.3602,91.66,0.3
+"LFA r=20, likelihood",half-base,5,18,93.317,91.66,0.3
+"LFA r=20, likelihood",half-base,10,19,93.2869,91.66,0.3
+"LFA r=20, likelihood",half-base,5,19,93.2305,91.66,0.3
+"LFA r=20, likelihood",equal,10,-1,94.7294,91.66,0.3
+"LFA r=20, likelihood",equal,5,-1,94.2403,91.66,0.3
+"LFA r=20, likelihood",equal,10,0,94.8192,91.66,0.3
+"LFA r=20, likelihood",equal,5,0,94.3108,91.65,0.3
+"LFA r=20, likelihood",equal,10,1,93.9908,91.63,0.3
+"LFA r=20, likelihood",equal,5,1,93.536,91.63,0.3
+"LFA r=20, likelihood",equal,10,2,94.036,91.61,0.3
+"LFA r=20, likelihood",equal,5,2,93.6467,91.65,0.3
+"LFA r=20, likelihood",equal,10,3,94.7411,91.62,0.3
+"LFA r=20, likelihood",equal,5,3,94.4567,91.65,0.3
+"LFA r=20, likelihood",equal,10,4,94.2292,91.65,0.3
+"LFA r=20, likelihood",equal,5,4,93.8513,91.64,0.3
+"LFA r=20, likelihood",equal,10,5,95.0293,91.62,0.3
+"LFA r=20, likelihood",equal,5,5,94.5195,91.66,0.3
+"LFA r=20, likelihood",equal,10,6,94.8051,91.68,0.3
+"LFA r=20, likelihood",equal,5,6,94.13,91.65,0.3
+"LFA r=20, likelihood",equal,10,7,95.0543,91.66,0.3
+"LFA r=20, likelihood",equal,5,7,94.8292,91.65,0.3
+"LFA r=20, likelihood",equal,10,8,94.2409,91.66,0.3
+"LFA r=20, likelihood",equal,5,8,93.7912,91.66,0.3
+"LFA r=20, likelihood",equal,10,9,94.2789,91.61,0.3
+"LFA r=20, likelihood",equal,5,9,93.7495,91.66,0.3
+"LFA r=20, likelihood",equal,10,10,93.8765,91.66,0.3
+"LFA r=20, likelihood",equal,5,10,93.4433,91.65,0.3
+"LFA r=20, likelihood",equal,10,11,94.5111,91.66,0.3
+"LFA r=20, likelihood",equal,5,11,94.2327,91.63,0.3
+"LFA r=20, likelihood",equal,10,12,94.1263,91.69,0.3
+"LFA r=20, likelihood",equal,5,12,93.8277,91.68,0.3
+"LFA r=20, likelihood",equal,10,13,94.0185,91.64,0.3
+"LFA r=20, likelihood",equal,5,13,93.4913,91.64,0.3
+"LFA r=20, likelihood",equal,10,14,94.4807,91.65,0.3
+"LFA r=20, likelihood",equal,5,14,93.8915,91.62,0.3
+"LFA r=20, likelihood",equal,10,15,94.6592,91.64,0.3
+"LFA r=20, likelihood",equal,5,15,94.3808,91.65,0.3
+"LFA r=20, likelihood",equal,10,16,94.3713,91.63,0.3
+"LFA r=20, likelihood",equal,5,16,94.0955,91.64,0.3
+"LFA r=20, likelihood",equal,10,17,94.3082,91.65,0.3
+"LFA r=20, likelihood",equal,5,17,94.0578,91.66,0.3
+"LFA r=20, likelihood",equal,10,18,95.0519,91.66,0.3
+"LFA r=20, likelihood",equal,5,18,94.6345,91.66,0.3
+"LFA r=20, likelihood",equal,10,19,94.8999,91.65,0.3
+"LFA r=20, likelihood",equal,5,19,94.527,91.66,0.3
+"PPCA r=20, 100 features, separate",half-base,10,0,86.8588,85.63,1.0
+"PPCA r=20, 100 features, shared",half-base,10,0,91.3536,89.92,3.0
+"PPCA r=20, 100 features, separate",half-base,5,0,86.9039,85.63,1.0
+"PPCA r=20, 100 features, shared",half-base,5,0,91.4232,89.92,3.0
+"PPCA r=20, 100 features, separate",half-base,10,1,86.8576,85.63,1.0
+"PPCA r=20, 100 features, shared",half-base,10,1,91.014,89.94,3.0
+"PPCA r=20, 100 features, separate",half-base,5,1,86.8541,85.63,1.0
+"PPCA r=20, 100 features, shared",half-base,5,1,91.0356,89.94,3.0
+"PPCA r=20, 100 features, separate",half-base,10,2,87.4276,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,10,2,91.1937,89.86,3.0
+"PPCA r=20, 100 features, separate",half-base,5,2,87.4343,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,5,2,91.2024,89.86,3.0
+"PPCA r=20, 100 features, separate",half-base,10,3,87.9943,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,10,3,92.0117,90.09,3.0
+"PPCA r=20, 100 features, separate",half-base,5,3,88.0404,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,5,3,92.0342,90.09,3.0
+"PPCA r=20, 100 features, separate",half-base,10,4,86.8828,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,10,4,91.0217,90.12,3.0
+"PPCA r=20, 100 features, separate",half-base,5,4,86.9235,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,5,4,91.0633,90.12,3.0
+"PPCA r=20, 100 features, separate",half-base,10,5,87.3354,85.65,1.0
+"PPCA r=20, 100 features, shared",half-base,10,5,91.7889,90.07,3.0
+"PPCA r=20, 100 features, separate",half-base,5,5,87.3039,85.65,1.0
+"PPCA r=20, 100 features, shared",half-base,5,5,91.7628,90.07,3.0
+"PPCA r=20, 100 features, separate",half-base,10,6,87.7604,85.65,1.0
+"PPCA r=20, 100 features, shared",half-base,10,6,91.7421,90.05,3.0
+"PPCA r=20, 100 features, separate",half-base,5,6,87.891,85.65,1.0
+"PPCA r=20, 100 features, shared",half-base,5,6,91.8592,90.05,3.0
+"PPCA r=20, 100 features, separate",half-base,10,7,87.7004,85.66,1.0
+"PPCA r=20, 100 features, shared",half-base,10,7,92.0602,89.95,3.0
+"PPCA r=20, 100 features, separate",half-base,5,7,87.7865,85.66,1.0
+"PPCA r=20, 100 features, shared",half-base,5,7,92.1331,89.95,3.0
+"PPCA r=20, 100 features, separate",half-base,10,8,86.9514,85.65,1.0
+"PPCA r=20, 100 features, shared",half-base,10,8,91.2545,89.97,3.0
+"PPCA r=20, 100 features, separate",half-base,5,8,87.0279,85.65,1.0
+"PPCA r=20, 100 features, shared",half-base,5,8,91.2979,89.97,3.0
+"PPCA r=20, 100 features, separate",half-base,10,9,87.9842,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,10,9,91.7209,89.92,3.0
+"PPCA r=20, 100 features, separate",half-base,5,9,87.9648,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,5,9,91.7434,89.92,3.0
+"PPCA r=20, 100 features, separate",half-base,10,10,86.5764,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,10,10,90.9593,90.08,3.0
+"PPCA r=20, 100 features, separate",half-base,5,10,86.6565,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,5,10,91.0365,90.08,3.0
+"PPCA r=20, 100 features, separate",half-base,10,11,87.9537,85.65,1.0
+"PPCA r=20, 100 features, shared",half-base,10,11,91.5856,89.97,3.0
+"PPCA r=20, 100 features, separate",half-base,5,11,87.9305,85.65,1.0
+"PPCA r=20, 100 features, shared",half-base,5,11,91.571,89.97,3.0
+"PPCA r=20, 100 features, separate",half-base,10,12,86.5414,85.63,1.0
+"PPCA r=20, 100 features, shared",half-base,10,12,90.8917,90.05,3.0
+"PPCA r=20, 100 features, separate",half-base,5,12,86.4946,85.63,1.0
+"PPCA r=20, 100 features, shared",half-base,5,12,90.8506,90.05,3.0
+"PPCA r=20, 100 features, separate",half-base,10,13,87.3133,85.63,1.0
+"PPCA r=20, 100 features, shared",half-base,10,13,91.4308,89.99,3.0
+"PPCA r=20, 100 features, separate",half-base,5,13,87.334,85.63,1.0
+"PPCA r=20, 100 features, shared",half-base,5,13,91.4815,89.99,3.0
+"PPCA r=20, 100 features, separate",half-base,10,14,87.6319,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,10,14,91.657,90.06,3.0
+"PPCA r=20, 100 features, separate",half-base,5,14,87.5928,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,5,14,91.6388,90.06,3.0
+"PPCA r=20, 100 features, separate",half-base,10,15,87.7036,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,10,15,92.2002,89.9,3.0
+"PPCA r=20, 100 features, separate",half-base,5,15,87.7109,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,5,15,92.1952,89.9,3.0
+"PPCA r=20, 100 features, separate",half-base,10,16,87.9105,85.65,1.0
+"PPCA r=20, 100 features, shared",half-base,10,16,91.6614,89.87,3.0
+"PPCA r=20, 100 features, separate",half-base,5,16,87.8503,85.65,1.0
+"PPCA r=20, 100 features, shared",half-base,5,16,91.5843,89.87,3.0
+"PPCA r=20, 100 features, separate",half-base,10,17,87.3405,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,10,17,91.5336,89.96,3.0
+"PPCA r=20, 100 features, separate",half-base,5,17,87.4215,85.64,1.0
+"PPCA r=20, 100 features, shared",half-base,5,17,91.5661,89.96,3.0
+"PPCA r=20, 100 features, separate",half-base,10,18,88.0164,85.63,1.0
+"PPCA r=20, 100 features, shared",half-base,10,18,91.611,90.01,3.0
+"PPCA r=20, 100 features, separate",half-base,5,18,87.9845,85.63,1.0
+"PPCA r=20, 100 features, shared",half-base,5,18,91.5474,90.01,3.0
+"PPCA r=20, 100 features, separate",half-base,10,19,88.0185,85.65,1.0
+"PPCA r=20, 100 features, shared",half-base,10,19,91.5892,89.85,3.0
+"PPCA r=20, 100 features, separate",half-base,5,19,87.9457,85.65,1.0
+"PPCA r=20, 100 features, shared",half-base,5,19,91.5196,89.85,3.0
+"PPCA r=20, 100 features, separate",equal,10,-1,89.8543,85.65,1.0
+"PPCA r=20, 100 features, shared",equal,10,-1,93.4106,89.98,3.0
+"PPCA r=20, 100 features, separate",equal,5,-1,89.2088,85.64,1.0
+"PPCA r=20, 100 features, shared",equal,5,-1,92.9515,89.92,3.0
+"PPCA r=20, 100 features, separate",equal,10,0,89.1982,85.64,1.0
+"PPCA r=20, 100 features, shared",equal,10,0,93.5331,90.18,3.0
+"PPCA r=20, 100 features, separate",equal,5,0,88.535,85.65,1.0
+"PPCA r=20, 100 features, shared",equal,5,0,92.8202,89.88,3.0
+"PPCA r=20, 100 features, separate",equal,10,1,88.5745,85.6,1.0
+"PPCA r=20, 100 features, shared",equal,10,1,92.4098,89.91,3.0
+"PPCA r=20, 100 features, separate",equal,5,1,87.9935,85.63,1.0
+"PPCA r=20, 100 features, shared",equal,5,1,92.0037,89.91,3.0
+"PPCA r=20, 100 features, separate",equal,10,2,89.4091,85.61,1.0
+"PPCA r=20, 100 features, shared",equal,10,2,92.9986,90.25,3.0
+"PPCA r=20, 100 features, separate",equal,5,2,88.811,85.63,1.0
+"PPCA r=20, 100 features, shared",equal,5,2,92.3132,89.92,3.0
+"PPCA r=20, 100 features, separate",equal,10,3,90.4603,85.62,1.0
+"PPCA r=20, 100 features, shared",equal,10,3,93.54,90.22,3.0
+"PPCA r=20, 100 features, separate",equal,5,3,89.9747,85.64,1.0
+"PPCA r=20, 100 features, shared",equal,5,3,93.0855,90.14,3.0
+"PPCA r=20, 100 features, separate",equal,10,4,89.1176,85.63,1.0
+"PPCA r=20, 100 features, shared",equal,10,4,92.6627,89.86,3.0
+"PPCA r=20, 100 features, separate",equal,5,4,88.7025,85.65,1.0
+"PPCA r=20, 100 features, shared",equal,5,4,92.4655,89.94,3.0
+"PPCA r=20, 100 features, separate",equal,10,5,89.9531,85.61,1.0
+"PPCA r=20, 100 features, shared",equal,10,5,93.4963,90.06,3.0
+"PPCA r=20, 100 features, separate",equal,5,5,89.21,85.65,1.0
+"PPCA r=20, 100 features, shared",equal,5,5,92.8125,89.85,3.0
+"PPCA r=20, 100 features, separate",equal,10,6,90.2194,85.68,1.0
+"PPCA r=20, 100 features, shared",equal,10,6,93.82,90.11,3.0
+"PPCA r=20, 100 features, separate",equal,5,6,89.3563,85.64,1.0
+"PPCA r=20, 100 features, shared",equal,5,6,93.238,90.04,3.0
+"PPCA r=20, 100 features, separate",equal,10,7,89.7709,85.64,1.0
+"PPCA r=20, 100 features, shared",equal,10,7,94.0242,89.96,3.0
+"PPCA r=20, 100 features, separate",equal,5,7,89.5403,85.66,1.0
+"PPCA r=20, 100 features, shared",equal,5,7,93.6735,90.03,3.0
+"PPCA r=20, 100 features, separate",equal,10,8,89.1708,85.66,1.0
+"PPCA r=20, 100 features, shared",equal,10,8,92.8963,89.96,3.0
+"PPCA r=20, 100 features, separate",equal,5,8,88.5405,85.64,1.0
+"PPCA r=20, 100 features, shared",equal,5,8,92.1308,89.7,3.0
+"PPCA r=20, 100 features, separate",equal,10,9,90.1803,85.61,1.0
+"PPCA r=20, 100 features, shared",equal,10,9,92.9224,89.77,3.0
+"PPCA r=20, 100 features, separate",equal,5,9,89.313,85.64,1.0
+"PPCA r=20, 100 features, shared",equal,5,9,92.2023,89.82,3.0
+"PPCA r=20, 100 features, separate",equal,10,10,88.7908,85.63,1.0
+"PPCA r=20, 100 features, shared",equal,10,10,92.8425,90.09,3.0
+"PPCA r=20, 100 features, separate",equal,5,10,88.0938,85.64,1.0
+"PPCA r=20, 100 features, shared",equal,5,10,92.1403,89.81,3.0
+"PPCA r=20, 100 features, separate",equal,10,11,90.269,85.67,1.0
+"PPCA r=20, 100 features, shared",equal,10,11,93.1248,90.11,3.0
+"PPCA r=20, 100 features, separate",equal,5,11,89.7513,85.64,1.0
+"PPCA r=20, 100 features, shared",equal,5,11,92.8282,89.92,3.0
+"PPCA r=20, 100 features, separate",equal,10,12,89.3237,85.66,1.0
+"PPCA r=20, 100 features, shared",equal,10,12,92.9385,89.92,3.0
+"PPCA r=20, 100 features, separate",equal,5,12,88.7778,85.66,1.0
+"PPCA r=20, 100 features, shared",equal,5,12,92.5577,89.98,3.0
+"PPCA r=20, 100 features, separate",equal,10,13,88.6202,85.59,1.0
+"PPCA r=20, 100 features, shared",equal,10,13,92.5882,89.84,3.0
+"PPCA r=20, 100 features, separate",equal,5,13,87.8442,85.65,1.0
+"PPCA r=20, 100 features, shared",equal,5,13,92.057,89.91,3.0
+"PPCA r=20, 100 features, separate",equal,10,14,89.4639,85.65,1.0
+"PPCA r=20, 100 features, shared",equal,10,14,92.9079,89.91,3.0
+"PPCA r=20, 100 features, separate",equal,5,14,88.5315,85.62,1.0
+"PPCA r=20, 100 features, shared",equal,5,14,92.3177,89.98,3.0
+"PPCA r=20, 100 features, separate",equal,10,15,89.5153,85.65,1.0
+"PPCA r=20, 100 features, shared",equal,10,15,93.7074,90.17,3.0
+"PPCA r=20, 100 features, separate",equal,5,15,88.9858,85.65,1.0
+"PPCA r=20, 100 features, shared",equal,5,15,93.155,89.9,3.0
+"PPCA r=20, 100 features, separate",equal,10,16,90.0089,85.58,1.0
+"PPCA r=20, 100 features, shared",equal,10,16,93.3048,90.23,3.0
+"PPCA r=20, 100 features, separate",equal,5,16,89.3558,85.65,1.0
+"PPCA r=20, 100 features, shared",equal,5,16,92.8595,90.16,3.0
+"PPCA r=20, 100 features, separate",equal,10,17,89.0933,85.63,1.0
+"PPCA r=20, 100 features, shared",equal,10,17,92.9979,89.87,3.0
+"PPCA r=20, 100 features, separate",equal,5,17,88.7425,85.65,1.0
+"PPCA r=20, 100 features, shared",equal,5,17,92.7065,90.02,3.0
+"PPCA r=20, 100 features, separate",equal,10,18,90.5954,85.63,1.0
+"PPCA r=20, 100 features, shared",equal,10,18,93.5043,90.06,3.0
+"PPCA r=20, 100 features, separate",equal,5,18,89.9188,85.64,1.0
+"PPCA r=20, 100 features, shared",equal,5,18,93.0647,89.94,3.0
+"PPCA r=20, 100 features, separate",equal,10,19,90.4055,85.63,1.0
+"PPCA r=20, 100 features, shared",equal,10,19,93.4802,90.09,3.0
+"PPCA r=20, 100 features, separate",equal,5,19,89.8127,85.63,1.0
+"PPCA r=20, 100 features, shared",equal,5,19,93.136,89.93,3.0
+"PPCA r=20, 200 features, separate",half-base,10,0,91.138,89.95,3.0
+"PPCA r=20, 200 features, shared",half-base,10,0,92.5952,91.32,3.0
+"PPCA r=20, 200 features, separate",half-base,5,0,91.1868,89.95,3.0
+"PPCA r=20, 200 features, shared",half-base,5,0,92.652,91.32,3.0
+"PPCA r=20, 200 features, separate",half-base,10,1,90.843,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,10,1,92.2427,91.29,3.0
+"PPCA r=20, 200 features, separate",half-base,5,1,90.8331,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,5,1,92.258,91.29,3.0
+"PPCA r=20, 200 features, separate",half-base,10,2,91.1872,89.93,3.0
+"PPCA r=20, 200 features, shared",half-base,10,2,92.3972,91.34,3.0
+"PPCA r=20, 200 features, separate",half-base,5,2,91.1767,89.93,3.0
+"PPCA r=20, 200 features, shared",half-base,5,2,92.3988,91.34,3.0
+"PPCA r=20, 200 features, separate",half-base,10,3,91.8849,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,10,3,93.0549,91.28,3.0
+"PPCA r=20, 200 features, separate",half-base,5,3,91.9017,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,5,3,93.0859,91.28,3.0
+"PPCA r=20, 200 features, separate",half-base,10,4,90.5912,89.95,3.0
+"PPCA r=20, 200 features, shared",half-base,10,4,91.9768,91.4,3.0
+"PPCA r=20, 200 features, separate",half-base,5,4,90.6407,89.95,3.0
+"PPCA r=20, 200 features, shared",half-base,5,4,92.0194,91.4,3.0
+"PPCA r=20, 200 features, separate",half-base,10,5,91.2396,89.95,3.0
+"PPCA r=20, 200 features, shared",half-base,10,5,92.768,91.29,3.0
+"PPCA r=20, 200 features, separate",half-base,5,5,91.2247,89.95,3.0
+"PPCA r=20, 200 features, shared",half-base,5,5,92.7329,91.29,3.0
+"PPCA r=20, 200 features, separate",half-base,10,6,91.3587,89.94,3.0
+"PPCA r=20, 200 features, shared",half-base,10,6,92.892,91.48,3.0
+"PPCA r=20, 200 features, separate",half-base,5,6,91.4626,89.94,3.0
+"PPCA r=20, 200 features, shared",half-base,5,6,92.9867,91.48,3.0
+"PPCA r=20, 200 features, separate",half-base,10,7,91.6462,89.97,3.0
+"PPCA r=20, 200 features, shared",half-base,10,7,93.1573,91.43,3.0
+"PPCA r=20, 200 features, separate",half-base,5,7,91.7099,89.97,3.0
+"PPCA r=20, 200 features, shared",half-base,5,7,93.2375,91.43,3.0
+"PPCA r=20, 200 features, separate",half-base,10,8,91.0641,89.94,3.0
+"PPCA r=20, 200 features, shared",half-base,10,8,92.5768,91.47,3.0
+"PPCA r=20, 200 features, separate",half-base,5,8,91.1226,89.94,3.0
+"PPCA r=20, 200 features, shared",half-base,5,8,92.6052,91.47,3.0
+"PPCA r=20, 200 features, separate",half-base,10,9,91.7536,89.95,3.0
+"PPCA r=20, 200 features, shared",half-base,10,9,92.7735,91.36,3.0
+"PPCA r=20, 200 features, separate",half-base,5,9,91.7506,89.95,3.0
+"PPCA r=20, 200 features, shared",half-base,5,9,92.8094,91.36,3.0
+"PPCA r=20, 200 features, separate",half-base,10,10,90.7236,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,10,10,92.1324,91.44,3.0
+"PPCA r=20, 200 features, separate",half-base,5,10,90.7994,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,5,10,92.1977,91.44,3.0
+"PPCA r=20, 200 features, separate",half-base,10,11,91.5953,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,10,11,92.7519,91.3,3.0
+"PPCA r=20, 200 features, separate",half-base,5,11,91.6044,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,5,11,92.7458,91.3,3.0
+"PPCA r=20, 200 features, separate",half-base,10,12,90.5741,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,10,12,91.9366,91.39,3.0
+"PPCA r=20, 200 features, separate",half-base,5,12,90.5424,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,5,12,91.9197,91.39,3.0
+"PPCA r=20, 200 features, separate",half-base,10,13,91.1184,89.95,3.0
+"PPCA r=20, 200 features, shared",half-base,10,13,92.6774,91.48,3.0
+"PPCA r=20, 200 features, separate",half-base,5,13,91.1491,89.95,3.0
+"PPCA r=20, 200 features, shared",half-base,5,13,92.7403,91.48,3.0
+"PPCA r=20, 200 features, separate",half-base,10,14,91.5375,89.94,3.0
+"PPCA r=20, 200 features, shared",half-base,10,14,92.7136,91.26,3.0
+"PPCA r=20, 200 features, separate",half-base,5,14,91.5092,89.94,3.0
+"PPCA r=20, 200 features, shared",half-base,5,14,92.6792,91.26,3.0
+"PPCA r=20, 200 features, separate",half-base,10,15,91.9467,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,10,15,93.3489,91.33,3.0
+"PPCA r=20, 200 features, separate",half-base,5,15,91.9183,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,5,15,93.3247,91.33,3.0
+"PPCA r=20, 200 features, separate",half-base,10,16,91.7135,89.95,3.0
+"PPCA r=20, 200 features, shared",half-base,10,16,92.8804,91.35,3.0
+"PPCA r=20, 200 features, separate",half-base,5,16,91.6724,89.95,3.0
+"PPCA r=20, 200 features, shared",half-base,5,16,92.8171,91.35,3.0
+"PPCA r=20, 200 features, separate",half-base,10,17,91.4231,89.93,3.0
+"PPCA r=20, 200 features, shared",half-base,10,17,92.8551,91.33,3.0
+"PPCA r=20, 200 features, separate",half-base,5,17,91.4716,89.93,3.0
+"PPCA r=20, 200 features, shared",half-base,5,17,92.8747,91.33,3.0
+"PPCA r=20, 200 features, separate",half-base,10,18,91.9073,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,10,18,92.9547,91.44,3.0
+"PPCA r=20, 200 features, separate",half-base,5,18,91.8463,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,5,18,92.8972,91.44,3.0
+"PPCA r=20, 200 features, separate",half-base,10,19,91.6363,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,10,19,93.0056,91.44,3.0
+"PPCA r=20, 200 features, separate",half-base,5,19,91.5764,89.96,3.0
+"PPCA r=20, 200 features, shared",half-base,5,19,92.9437,91.44,3.0
+"PPCA r=20, 200 features, separate",equal,10,-1,93.1915,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,10,-1,94.3583,91.41,3.0
+"PPCA r=20, 200 features, separate",equal,5,-1,92.6667,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,5,-1,93.813,91.39,3.0
+"PPCA r=20, 200 features, separate",equal,10,0,93.0313,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,10,0,94.5758,91.49,3.0
+"PPCA r=20, 200 features, separate",equal,5,0,92.4147,89.94,3.0
+"PPCA r=20, 200 features, shared",equal,5,0,93.8297,91.29,3.0
+"PPCA r=20, 200 features, separate",equal,10,1,92.2293,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,10,1,93.6449,91.25,3.0
+"PPCA r=20, 200 features, separate",equal,5,1,91.7995,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,5,1,93.2455,91.34,3.0
+"PPCA r=20, 200 features, separate",equal,10,2,92.5952,89.93,3.0
+"PPCA r=20, 200 features, shared",equal,10,2,93.8287,91.55,3.0
+"PPCA r=20, 200 features, separate",equal,5,2,92.1308,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,5,2,93.1333,91.3,3.0
+"PPCA r=20, 200 features, separate",equal,10,3,93.3524,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,10,3,94.4188,91.45,3.0
+"PPCA r=20, 200 features, separate",equal,5,3,93.0302,89.93,3.0
+"PPCA r=20, 200 features, shared",equal,5,3,94.0758,91.5,3.0
+"PPCA r=20, 200 features, separate",equal,10,4,92.3309,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,10,4,93.6088,91.41,3.0
+"PPCA r=20, 200 features, separate",equal,5,4,91.9783,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,5,4,93.3897,91.44,3.0
+"PPCA r=20, 200 features, separate",equal,10,5,93.1846,89.94,3.0
+"PPCA r=20, 200 features, shared",equal,10,5,94.6322,91.5,3.0
+"PPCA r=20, 200 features, separate",equal,5,5,92.6428,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,5,5,94.1148,91.52,3.0
+"PPCA r=20, 200 features, separate",equal,10,6,93.2965,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,10,6,94.8149,91.46,3.0
+"PPCA r=20, 200 features, separate",equal,5,6,92.5867,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,5,6,94.122,91.31,3.0
+"PPCA r=20, 200 features, separate",equal,10,7,93.378,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,10,7,94.8516,91.27,3.0
+"PPCA r=20, 200 features, separate",equal,5,7,93.1428,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,5,7,94.5402,91.43,3.0
+"PPCA r=20, 200 features, separate",equal,10,8,92.7315,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,10,8,93.9103,91.3,3.0
+"PPCA r=20, 200 features, separate",equal,5,8,92.3078,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,5,8,93.597,91.46,3.0
+"PPCA r=20, 200 features, separate",equal,10,9,93.1787,89.93,3.0
+"PPCA r=20, 200 features, shared",equal,10,9,93.8966,91.44,3.0
+"PPCA r=20, 200 features, separate",equal,5,9,92.5053,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,5,9,93.2655,91.34,3.0
+"PPCA r=20, 200 features, separate",equal,10,10,92.3988,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,10,10,93.4712,91.28,3.0
+"PPCA r=20, 200 features, separate",equal,5,10,91.8547,89.94,3.0
+"PPCA r=20, 200 features, shared",equal,5,10,93.1683,91.25,3.0
+"PPCA r=20, 200 features, separate",equal,10,11,93.2445,89.97,3.0
+"PPCA r=20, 200 features, shared",equal,10,11,94.0673,91.33,3.0
+"PPCA r=20, 200 features, separate",equal,5,11,92.9428,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,5,11,93.8278,91.36,3.0
+"PPCA r=20, 200 features, separate",equal,10,12,92.5977,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,10,12,93.7699,91.26,3.0
+"PPCA r=20, 200 features, separate",equal,5,12,92.1538,89.94,3.0
+"PPCA r=20, 200 features, shared",equal,5,12,93.6627,91.43,3.0
+"PPCA r=20, 200 features, separate",equal,10,13,92.2077,89.91,3.0
+"PPCA r=20, 200 features, shared",equal,10,13,93.5358,91.23,3.0
+"PPCA r=20, 200 features, separate",equal,5,13,91.645,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,5,13,93.0787,91.21,3.0
+"PPCA r=20, 200 features, separate",equal,10,14,92.9682,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,10,14,93.9786,91.34,3.0
+"PPCA r=20, 200 features, separate",equal,5,14,92.3125,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,5,14,93.4342,91.4,3.0
+"PPCA r=20, 200 features, separate",equal,10,15,93.2435,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,10,15,94.5658,91.41,3.0
+"PPCA r=20, 200 features, separate",equal,5,15,92.8692,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,5,15,94.291,91.48,3.0
+"PPCA r=20, 200 features, separate",equal,10,16,93.1976,89.91,3.0
+"PPCA r=20, 200 features, shared",equal,10,16,94.2922,91.47,3.0
+"PPCA r=20, 200 features, separate",equal,5,16,92.7992,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,5,16,93.8575,91.35,3.0
+"PPCA r=20, 200 features, separate",equal,10,17,92.7213,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,10,17,94.004,91.5,3.0
+"PPCA r=20, 200 features, separate",equal,5,17,92.4462,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,5,17,93.7522,91.44,3.0
+"PPCA r=20, 200 features, separate",equal,10,18,93.713,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,10,18,94.5752,91.34,3.0
+"PPCA r=20, 200 features, separate",equal,5,18,93.2503,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,5,18,94.064,91.27,3.0
+"PPCA r=20, 200 features, separate",equal,10,19,93.3449,89.95,3.0
+"PPCA r=20, 200 features, shared",equal,10,19,94.5725,91.39,3.0
+"PPCA r=20, 200 features, separate",equal,5,19,92.9512,89.96,3.0
+"PPCA r=20, 200 features, shared",equal,5,19,94.1868,91.48,3.0
+"PPCA r=20, 400 features, separate",half-base,10,0,92.7355,91.68,3.0
+"PPCA r=20, 400 features, shared",half-base,10,0,93.0879,91.88,3.0
+"PPCA r=20, 400 features, separate",half-base,5,0,92.7875,91.68,3.0
+"PPCA r=20, 400 features, shared",half-base,5,0,93.1497,91.88,3.0
+"PPCA r=20, 400 features, separate",half-base,10,1,92.6993,91.68,3.0
+"PPCA r=20, 400 features, shared",half-base,10,1,92.7471,91.85,3.0
+"PPCA r=20, 400 features, separate",half-base,5,1,92.6952,91.68,3.0
+"PPCA r=20, 400 features, shared",half-base,5,1,92.7474,91.85,3.0
+"PPCA r=20, 400 features, separate",half-base,10,2,92.8085,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,10,2,92.9403,91.8,3.0
+"PPCA r=20, 400 features, separate",half-base,5,2,92.8078,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,5,2,92.9325,91.8,3.0
+"PPCA r=20, 400 features, separate",half-base,10,3,93.4537,91.7,3.0
+"PPCA r=20, 400 features, shared",half-base,10,3,93.453,91.82,3.0
+"PPCA r=20, 400 features, separate",half-base,5,3,93.4787,91.7,3.0
+"PPCA r=20, 400 features, shared",half-base,5,3,93.4823,91.82,3.0
+"PPCA r=20, 400 features, separate",half-base,10,4,92.2167,91.68,3.0
+"PPCA r=20, 400 features, shared",half-base,10,4,92.4362,91.77,3.0
+"PPCA r=20, 400 features, separate",half-base,5,4,92.2521,91.68,3.0
+"PPCA r=20, 400 features, shared",half-base,5,4,92.4648,91.77,3.0
+"PPCA r=20, 400 features, separate",half-base,10,5,93.1042,91.71,3.0
+"PPCA r=20, 400 features, shared",half-base,10,5,93.1863,91.72,3.0
+"PPCA r=20, 400 features, separate",half-base,5,5,93.0538,91.71,3.0
+"PPCA r=20, 400 features, shared",half-base,5,5,93.1574,91.72,3.0
+"PPCA r=20, 400 features, separate",half-base,10,6,93.082,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,10,6,93.1808,91.8,3.0
+"PPCA r=20, 400 features, separate",half-base,5,6,93.1823,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,5,6,93.2751,91.8,3.0
+"PPCA r=20, 400 features, separate",half-base,10,7,93.4267,91.65,3.0
+"PPCA r=20, 400 features, shared",half-base,10,7,93.4093,91.73,3.0
+"PPCA r=20, 400 features, separate",half-base,5,7,93.4906,91.65,3.0
+"PPCA r=20, 400 features, shared",half-base,5,7,93.4769,91.73,3.0
+"PPCA r=20, 400 features, separate",half-base,10,8,92.7221,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,10,8,92.9822,91.84,3.0
+"PPCA r=20, 400 features, separate",half-base,5,8,92.7327,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,5,8,92.9998,91.84,3.0
+"PPCA r=20, 400 features, separate",half-base,10,9,93.1596,91.71,3.0
+"PPCA r=20, 400 features, shared",half-base,10,9,93.2213,91.79,3.0
+"PPCA r=20, 400 features, separate",half-base,5,9,93.1767,91.71,3.0
+"PPCA r=20, 400 features, shared",half-base,5,9,93.2448,91.79,3.0
+"PPCA r=20, 400 features, separate",half-base,10,10,92.3831,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,10,10,92.5031,91.82,3.0
+"PPCA r=20, 400 features, separate",half-base,5,10,92.442,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,5,10,92.5504,91.82,3.0
+"PPCA r=20, 400 features, separate",half-base,10,11,92.9904,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,10,11,93.197,91.78,3.0
+"PPCA r=20, 400 features, separate",half-base,5,11,92.9727,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,5,11,93.1699,91.78,3.0
+"PPCA r=20, 400 features, separate",half-base,10,12,91.9639,91.68,3.0
+"PPCA r=20, 400 features, shared",half-base,10,12,92.1791,91.69,3.0
+"PPCA r=20, 400 features, separate",half-base,5,12,91.9453,91.68,3.0
+"PPCA r=20, 400 features, shared",half-base,5,12,92.1582,91.69,3.0
+"PPCA r=20, 400 features, separate",half-base,10,13,92.7916,91.68,3.0
+"PPCA r=20, 400 features, shared",half-base,10,13,92.9832,91.85,3.0
+"PPCA r=20, 400 features, separate",half-base,5,13,92.8483,91.68,3.0
+"PPCA r=20, 400 features, shared",half-base,5,13,93.0341,91.85,3.0
+"PPCA r=20, 400 features, separate",half-base,10,14,93.0128,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,10,14,93.1923,91.88,3.0
+"PPCA r=20, 400 features, separate",half-base,5,14,92.984,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,5,14,93.1509,91.88,3.0
+"PPCA r=20, 400 features, separate",half-base,10,15,93.6834,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,10,15,93.7971,91.87,3.0
+"PPCA r=20, 400 features, separate",half-base,5,15,93.6633,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,5,15,93.7705,91.87,3.0
+"PPCA r=20, 400 features, separate",half-base,10,16,93.2244,91.68,3.0
+"PPCA r=20, 400 features, shared",half-base,10,16,93.3443,91.87,3.0
+"PPCA r=20, 400 features, separate",half-base,5,16,93.1655,91.68,3.0
+"PPCA r=20, 400 features, shared",half-base,5,16,93.2943,91.87,3.0
+"PPCA r=20, 400 features, separate",half-base,10,17,93.0621,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,10,17,93.3536,91.88,3.0
+"PPCA r=20, 400 features, separate",half-base,5,17,93.0791,91.69,3.0
+"PPCA r=20, 400 features, shared",half-base,5,17,93.373,91.88,3.0
+"PPCA r=20, 400 features, separate",half-base,10,18,93.1039,91.7,3.0
+"PPCA r=20, 400 features, shared",half-base,10,18,93.388,91.81,3.0
+"PPCA r=20, 400 features, separate",half-base,5,18,93.0619,91.7,3.0
+"PPCA r=20, 400 features, shared",half-base,5,18,93.333,91.81,3.0
+"PPCA r=20, 400 features, separate",half-base,10,19,93.0649,91.7,3.0
+"PPCA r=20, 400 features, shared",half-base,10,19,93.2481,91.81,3.0
+"PPCA r=20, 400 features, separate",half-base,5,19,92.9997,91.7,3.0
+"PPCA r=20, 400 features, shared",half-base,5,19,93.1896,91.81,3.0
+"PPCA r=20, 400 features, separate",equal,10,-1,94.6054,91.7,3.0
+"PPCA r=20, 400 features, shared",equal,10,-1,94.8383,91.93,3.0
+"PPCA r=20, 400 features, separate",equal,5,-1,94.097,91.71,3.0
+"PPCA r=20, 400 features, shared",equal,5,-1,94.215,91.85,3.0
+"PPCA r=20, 400 features, separate",equal,10,0,94.4723,91.7,3.0
+"PPCA r=20, 400 features, shared",equal,10,0,94.8077,91.86,3.0
+"PPCA r=20, 400 features, separate",equal,5,0,93.9513,91.69,3.0
+"PPCA r=20, 400 features, shared",equal,5,0,94.3308,91.85,3.0
+"PPCA r=20, 400 features, separate",equal,10,1,94.0397,91.72,3.0
+"PPCA r=20, 400 features, shared",equal,10,1,94.166,91.82,3.0
+"PPCA r=20, 400 features, separate",equal,5,1,93.5512,91.71,3.0
+"PPCA r=20, 400 features, shared",equal,5,1,93.6245,91.91,3.0
+"PPCA r=20, 400 features, separate",equal,10,2,93.9254,91.69,3.0
+"PPCA r=20, 400 features, shared",equal,10,2,94.1353,91.88,3.0
+"PPCA r=20, 400 features, separate",equal,5,2,93.4935,91.68,3.0
+"PPCA r=20, 400 features, shared",equal,5,2,93.6185,91.73,3.0
+"PPCA r=20, 400 features, separate",equal,10,3,94.7023,91.72,3.0
+"PPCA r=20, 400 features, shared",equal,10,3,94.8343,91.94,3.0
+"PPCA r=20, 400 features, separate",equal,5,3,94.368,91.69,3.0
+"PPCA r=20, 400 features, shared",equal,5,3,94.5653,91.91,3.0
+"PPCA r=20, 400 features, separate",equal,10,4,93.8488,91.68,3.0
+"PPCA r=20, 400 features, shared",equal,10,4,94.131,91.91,3.0
+"PPCA r=20, 400 features, separate",equal,5,4,93.5563,91.69,3.0
+"PPCA r=20, 400 features, shared",equal,5,4,93.9407,91.97,3.0
+"PPCA r=20, 400 features, separate",equal,10,5,94.7299,91.7,3.0
+"PPCA r=20, 400 features, shared",equal,10,5,95.0235,91.91,3.0
+"PPCA r=20, 400 features, separate",equal,5,5,94.1983,91.7,3.0
+"PPCA r=20, 400 features, shared",equal,5,5,94.5852,92.03,3.0
+"PPCA r=20, 400 features, separate",equal,10,6,94.8018,91.64,3.0
+"PPCA r=20, 400 features, shared",equal,10,6,95.0958,91.99,3.0
+"PPCA r=20, 400 features, separate",equal,5,6,94.2385,91.68,3.0
+"PPCA r=20, 400 features, shared",equal,5,6,94.3728,91.86,3.0
+"PPCA r=20, 400 features, separate",equal,10,7,95.126,91.66,3.0
+"PPCA r=20, 400 features, shared",equal,10,7,95.3286,92.11,3.0
+"PPCA r=20, 400 features, separate",equal,5,7,94.8818,91.68,3.0
+"PPCA r=20, 400 features, shared",equal,5,7,94.882,91.76,3.0
+"PPCA r=20, 400 features, separate",equal,10,8,94.1568,91.68,3.0
+"PPCA r=20, 400 features, shared",equal,10,8,94.5882,92.05,3.0
+"PPCA r=20, 400 features, separate",equal,5,8,93.72,91.7,3.0
+"PPCA r=20, 400 features, shared",equal,5,8,93.9432,91.72,3.0
+"PPCA r=20, 400 features, separate",equal,10,9,94.2514,91.7,3.0
+"PPCA r=20, 400 features, shared",equal,10,9,94.2223,91.74,3.0
+"PPCA r=20, 400 features, separate",equal,5,9,93.68,91.7,3.0
+"PPCA r=20, 400 features, shared",equal,5,9,93.7567,91.9,3.0
+"PPCA r=20, 400 features, separate",equal,10,10,93.861,91.71,3.0
+"PPCA r=20, 400 features, shared",equal,10,10,93.9422,91.84,3.0
+"PPCA r=20, 400 features, separate",equal,5,10,93.4513,91.69,3.0
+"PPCA r=20, 400 features, shared",equal,5,10,93.5427,91.93,3.0
+"PPCA r=20, 400 features, separate",equal,10,11,94.1359,91.66,3.0
+"PPCA r=20, 400 features, shared",equal,10,11,94.4699,91.85,3.0
+"PPCA r=20, 400 features, separate",equal,5,11,93.931,91.68,3.0
+"PPCA r=20, 400 features, shared",equal,5,11,94.343,91.84,3.0
+"PPCA r=20, 400 features, separate",equal,10,12,93.9053,91.67,3.0
+"PPCA r=20, 400 features, shared",equal,10,12,94.245,91.96,3.0
+"PPCA r=20, 400 features, separate",equal,5,12,93.5108,91.65,3.0
+"PPCA r=20, 400 features, shared",equal,5,12,93.8685,91.78,3.0
+"PPCA r=20, 400 features, separate",equal,10,13,93.7681,91.69,3.0
+"PPCA r=20, 400 features, shared",equal,10,13,94.105,91.93,3.0
+"PPCA r=20, 400 features, separate",equal,5,13,93.2672,91.69,3.0
+"PPCA r=20, 400 features, shared",equal,5,13,93.6172,91.94,3.0
+"PPCA r=20, 400 features, separate",equal,10,14,94.3286,91.71,3.0
+"PPCA r=20, 400 features, shared",equal,10,14,94.3144,91.79,3.0
+"PPCA r=20, 400 features, separate",equal,5,14,93.7407,91.72,3.0
+"PPCA r=20, 400 features, shared",equal,5,14,93.9442,91.85,3.0
+"PPCA r=20, 400 features, separate",equal,10,15,94.7121,91.69,3.0
+"PPCA r=20, 400 features, shared",equal,10,15,94.9309,91.85,3.0
+"PPCA r=20, 400 features, separate",equal,5,15,94.4078,91.71,3.0
+"PPCA r=20, 400 features, shared",equal,5,15,94.6213,91.84,3.0
+"PPCA r=20, 400 features, separate",equal,10,16,94.433,91.7,3.0
+"PPCA r=20, 400 features, shared",equal,10,16,94.5958,91.88,3.0
+"PPCA r=20, 400 features, separate",equal,5,16,94.0747,91.69,3.0
+"PPCA r=20, 400 features, shared",equal,5,16,94.358,91.84,3.0
+"PPCA r=20, 400 features, separate",equal,10,17,94.0657,91.68,3.0
+"PPCA r=20, 400 features, shared",equal,10,17,94.5713,92.01,3.0
+"PPCA r=20, 400 features, separate",equal,5,17,93.9117,91.7,3.0
+"PPCA r=20, 400 features, shared",equal,5,17,94.2863,91.94,3.0
+"PPCA r=20, 400 features, separate",equal,10,18,94.7128,91.71,3.0
+"PPCA r=20, 400 features, shared",equal,10,18,95.0049,92.05,3.0
+"PPCA r=20, 400 features, separate",equal,5,18,94.3042,91.7,3.0
+"PPCA r=20, 400 features, shared",equal,5,18,94.6023,91.97,3.0
+"PPCA r=20, 400 features, separate",equal,10,19,94.6032,91.68,3.0
+"PPCA r=20, 400 features, shared",equal,10,19,94.9463,92.09,3.0
+"PPCA r=20, 400 features, separate",equal,5,19,94.2295,91.71,3.0
+"PPCA r=20, 400 features, shared",equal,5,19,94.5065,91.92,3.0
